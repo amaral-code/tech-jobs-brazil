@@ -1,0 +1,84 @@
+family,state,workers,percent,low,high
+data,CE,235,-14.51,-27.73,-2.81
+data,DF,841,-9.59,-14.06,-5.02
+data,MG,1084,-14.77,-19.41,-9.44
+data,PR,537,-16.14,-22.53,-9.70
+data,RJ,1084,-10.35,-15.14,-4.81
+data,RS,944,-4.16,-11.91,3.45
+data,SC,576,-8.63,-14.22,-3.30
+development,AL,671,-31.65,-35.35,-27.71
+development,AM,3201,-8.97,-12.81,-5.33
+development,BA,6411,-22.35,-26.10,-18.90
+development,CE,6830,-17.01,-20.05,-13.75
+development,DF,16488,0.63,-3.10,4.39
+development,ES,5210,-4.84,-8.27,-2.06
+development,GO,4108,-19.30,-21.31,-17.23
+development,MA,845,-38.36,-41.78,-34.48
+development,MG,34361,-13.65,-15.93,-11.41
+development,MS,1638,-22.60,-25.82,-19.48
+development,MT,1981,-8.65,-14.85,-2.37
+development,PA,1682,-23.95,-29.21,-18.41
+development,PB,2292,-21.43,-25.35,-17.79
+development,PE,10208,-21.64,-24.64,-18.40
+development,PI,605,-28.69,-35.63,-21.13
+development,PR,24819,-5.83,-9.08,-2.69
+development,RJ,27135,-0.75,-4.98,4.40
+development,RN,1362,-21.50,-27.20,-15.66
+development,RO,370,-26.93,-32.41,-21.81
+development,RS,27168,3.17,-3.52,9.93
+development,SC,25691,3.97,-3.30,11.27
+development,SE,1384,-28.09,-33.07,-23.01
+development,TO,371,-27.93,-32.16,-24.06
+infrastructure and support,AC,239,-22.23,-28.08,-15.53
+infrastructure and support,AL,1281,-28.63,-30.99,-26.29
+infrastructure and support,AM,2178,-18.99,-21.17,-16.68
+infrastructure and support,AP,304,-44.81,-48.93,-40.09
+infrastructure and support,BA,6925,-27.19,-29.12,-24.96
+infrastructure and support,CE,8433,-25.96,-27.77,-24.11
+infrastructure and support,DF,9247,-9.77,-11.59,-7.90
+infrastructure and support,ES,4624,-12.44,-14.13,-10.84
+infrastructure and support,GO,5696,-16.75,-18.13,-15.42
+infrastructure and support,MA,1728,-28.02,-30.00,-25.84
+infrastructure and support,MG,25482,-13.79,-15.05,-12.50
+infrastructure and support,MS,2446,-19.68,-22.15,-17.51
+infrastructure and support,MT,3459,-9.80,-11.84,-7.84
+infrastructure and support,PA,3686,-27.69,-30.32,-24.53
+infrastructure and support,PB,2115,-32.03,-34.06,-30.08
+infrastructure and support,PE,6730,-24.87,-26.35,-23.57
+infrastructure and support,PI,1775,-40.41,-43.60,-37.10
+infrastructure and support,PR,16656,-9.59,-10.91,-8.24
+infrastructure and support,RJ,22345,-11.97,-13.90,-10.12
+infrastructure and support,RN,1672,-31.74,-33.41,-29.95
+infrastructure and support,RO,941,-23.15,-25.64,-20.39
+infrastructure and support,RS,18332,0.02,-4.87,5.51
+infrastructure and support,SC,19978,-3.59,-5.29,-2.05
+infrastructure and support,SE,1548,-32.41,-35.22,-29.53
+infrastructure and support,TO,857,-23.73,-27.01,-20.31
+management,AM,392,-21.86,-27.62,-16.01
+management,BA,1180,-39.08,-42.06,-35.92
+management,CE,1279,-34.07,-38.02,-29.36
+management,DF,2176,-22.44,-26.10,-18.64
+management,ES,888,-19.63,-23.07,-15.65
+management,GO,1078,-33.07,-35.85,-30.30
+management,MA,257,-51.32,-55.83,-46.31
+management,MG,6506,-20.71,-23.80,-17.42
+management,MS,314,-35.21,-39.42,-30.37
+management,MT,465,-31.89,-35.77,-27.93
+management,PA,433,-45.14,-49.87,-40.42
+management,PB,367,-38.56,-42.87,-33.84
+management,PE,1574,-31.26,-34.34,-28.42
+management,PR,4030,-15.12,-19.42,-10.48
+management,RJ,5301,-9.46,-11.96,-6.83
+management,RN,259,-43.77,-48.00,-39.16
+management,RS,3921,-10.39,-14.72,-5.98
+management,SC,3661,-15.64,-21.25,-8.91
+management,SE,241,-44.33,-48.68,-39.24
+security,CE,272,-24.50,-32.32,-17.53
+security,DF,618,-12.62,-16.52,-8.55
+security,ES,296,-13.52,-20.35,-7.57
+security,MG,831,-15.13,-18.69,-11.66
+security,PE,367,-10.62,-18.87,-2.46
+security,PR,486,-2.81,-9.84,5.21
+security,RJ,981,-11.66,-15.82,-7.35
+security,RS,888,-1.89,-8.85,3.92
+security,SC,1216,68.15,20.96,92.85

@@ -1,0 +1,281 @@
+{
+  "jobs": {
+    "all jobs": {
+      "2020": 46236176,
+      "2025": 60688704,
+      "growth": 31.258
+    },
+    "data": {
+      "2020": 8977,
+      "2025": 21959,
+      "growth": 144.614
+    },
+    "development": {
+      "2020": 329537,
+      "2025": 438560,
+      "growth": 33.084
+    },
+    "infrastructure and support": {
+      "2020": 245625,
+      "2025": 316611,
+      "growth": 28.9
+    },
+    "management": {
+      "2020": 47804,
+      "2025": 86415,
+      "growth": 80.769
+    },
+    "security": {
+      "2020": 5254,
+      "2025": 15129,
+      "growth": 187.952
+    },
+    "technology": {
+      "2020": 637197,
+      "2025": 878674,
+      "growth": 37.897
+    }
+  },
+  "net_same_months": {
+    "2021": {
+      "technology": 71332.0,
+      "data": 1250.0,
+      "development": 42504.0,
+      "infrastructure and support": 21735.0,
+      "management": 4159.0,
+      "security": 1684.0
+    },
+    "2022": {
+      "technology": 54495.0,
+      "data": 1255.0,
+      "development": 31875.0,
+      "infrastructure and support": 17019.0,
+      "management": 3077.0,
+      "security": 1269.0
+    },
+    "2023": {
+      "technology": 12540.0,
+      "data": 574.0,
+      "development": 4680.0,
+      "infrastructure and support": 10074.0,
+      "management": -3198.0,
+      "security": 410.0
+    },
+    "2024": {
+      "technology": 21648.0,
+      "data": 1122.0,
+      "development": 12456.0,
+      "infrastructure and support": 10495.0,
+      "management": -3120.0,
+      "security": 695.0
+    },
+    "2025": {
+      "technology": 16580.0,
+      "data": 335.0,
+      "development": 9805.0,
+      "infrastructure and support": 10210.0,
+      "management": -3955.0,
+      "security": 185.0
+    },
+    "2026": {
+      "technology": 3788.0,
+      "data": 194.0,
+      "development": 1148.0,
+      "infrastructure and support": 6816.0,
+      "management": -4570.0,
+      "security": 200.0
+    }
+  },
+  "hired_share_of_growth": {
+    "data": 54.56,
+    "development": 77.417
+  },
+  "stock_check": {
+    "expected": 45836601.0,
+    "found": 46832490
+  },
+  "pay": {
+    "data": {
+      "BR": {
+        "2020": 9840.096,
+        "2025": 10359.073,
+        "real_growth": 5.274
+      },
+      "SP": {
+        "2020": 10827.522,
+        "2025": 11502.957,
+        "real_growth": 6.238
+      }
+    },
+    "development": {
+      "BR": {
+        "2020": 8315.574,
+        "2025": 9150.779,
+        "real_growth": 10.044
+      },
+      "SP": {
+        "2020": 9431.343,
+        "2025": 10257.089,
+        "real_growth": 8.755
+      }
+    },
+    "infrastructure and support": {
+      "BR": {
+        "2020": 3951.755,
+        "2025": 3861.801,
+        "real_growth": -2.276
+      },
+      "SP": {
+        "2020": 4671.648,
+        "2025": 4615.68,
+        "real_growth": -1.198
+      }
+    },
+    "security": {
+      "BR": {
+        "2020": 8707.487,
+        "2025": 9426.282,
+        "real_growth": 8.255
+      },
+      "SP": {
+        "2020": 9961.018,
+        "2025": 9798.126,
+        "real_growth": -1.635
+      }
+    },
+    "management": {
+      "BR": {
+        "2020": 14518.161,
+        "2025": 17044.953,
+        "real_growth": 17.404
+      },
+      "SP": {
+        "2020": 18017.083,
+        "2025": 19778.401,
+        "real_growth": 9.776
+      }
+    }
+  },
+  "data_scientist": {
+    "people": 2805,
+    "BR": 10500.998,
+    "SP": 12697.193
+  },
+  "women": {
+    "raw": -10.699,
+    "percent": -10.355,
+    "low": -11.406,
+    "high": -9.003,
+    "people": 165618,
+    "cells": 17647,
+    "by_family": {
+      "data": {
+        "percent": -11.349,
+        "low": -13.852,
+        "high": -7.712,
+        "people": 3542,
+        "cells": 818
+      },
+      "development": {
+        "percent": -12.121,
+        "low": -12.816,
+        "high": -10.681,
+        "people": 80241,
+        "cells": 5596
+      },
+      "infrastructure and support": {
+        "percent": -8.121,
+        "low": -9.72,
+        "high": -6.72,
+        "people": 60196,
+        "cells": 7984
+      },
+      "management": {
+        "percent": -8.701,
+        "low": -10.176,
+        "high": -5.668,
+        "people": 18769,
+        "cells": 2853
+      },
+      "security": {
+        "percent": -16.045,
+        "low": -17.642,
+        "high": -11.152,
+        "people": 2870,
+        "cells": 396
+      }
+    }
+  },
+  "degree": {
+    "percent": 24.305,
+    "low": 19.922,
+    "high": 27.415,
+    "people": 65577,
+    "cells": 5675
+  },
+  "postgraduate": {
+    "percent": 35.684,
+    "low": 30.136,
+    "high": 42.001,
+    "people": 14940,
+    "cells": 4605
+  },
+  "same_profile": {
+    "PE": {
+      "workers": 10208.0,
+      "percent": -21.639,
+      "low": -24.645,
+      "high": -18.405
+    },
+    "MG": {
+      "workers": 34361.0,
+      "percent": -13.645,
+      "low": -15.933,
+      "high": -11.409
+    },
+    "BA": {
+      "workers": 6411.0,
+      "percent": -22.351,
+      "low": -26.1,
+      "high": -18.902
+    },
+    "CE": {
+      "workers": 6830.0,
+      "percent": -17.008,
+      "low": -20.046,
+      "high": -13.749
+    },
+    "RS": {
+      "workers": 27168.0,
+      "percent": 3.169,
+      "low": -3.522,
+      "high": 9.934
+    },
+    "SC": {
+      "workers": 25691.0,
+      "percent": 3.972,
+      "low": -3.304,
+      "high": 11.272
+    },
+    "RJ": {
+      "workers": 27135.0,
+      "percent": -0.749,
+      "low": -4.98,
+      "high": 4.405
+    }
+  },
+  "example": {
+    "state": "PE",
+    "team": 50,
+    "saving_million": 1.479
+  },
+  "cost": {
+    "rows_total": 433720622,
+    "queries": 9,
+    "gb": 79.306,
+    "gb_all": 715.157,
+    "usd": 0.451,
+    "usd_all": 4.065,
+    "seconds": 9.2
+  }
+}

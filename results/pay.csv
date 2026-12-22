@@ -1,0 +1,1178 @@
+year,state,family,name,workers,p25,median,p75
+2020,AC,development,Systems development analyst,35,5337.14,7755.89,14577.82
+2020,AC,development,all,62,2470.40,5440.21,9807.18
+2020,AC,infrastructure and support,Computer operator,45,2092.23,2904.56,3660.81
+2020,AC,infrastructure and support,Computer support analyst,45,2755.61,3676.27,4946.59
+2020,AC,infrastructure and support,Help desk technician,58,1770.35,2708.59,2848.27
+2020,AC,infrastructure and support,all,178,2078.89,2778.79,3857.30
+2020,AL,development,Information systems programmer,127,2330.27,3492.54,4906.87
+2020,AL,development,Internet programmer,33,1882.78,1882.78,2357.47
+2020,AL,development,Systems development analyst,456,2896.04,4997.41,7933.23
+2020,AL,development,all,620,2513.38,4247.76,6758.93
+2020,AL,infrastructure and support,Automation systems analyst,43,1498.62,2427.87,7782.57
+2020,AL,infrastructure and support,Computer operator,181,1707.40,2318.51,3049.04
+2020,AL,infrastructure and support,Computer support analyst,197,2043.51,3173.64,5175.34
+2020,AL,infrastructure and support,Help desk technician,392,1918.82,1956.79,3378.17
+2020,AL,infrastructure and support,Network administrator,43,1882.78,4313.37,7678.56
+2020,AL,infrastructure and support,Network analyst,124,2356.74,3723.60,5492.10
+2020,AL,infrastructure and support,all,997,1918.82,2494.67,4230.46
+2020,AL,management,IT technical support manager,47,2295.00,4282.52,8216.01
+2020,AL,management,all,118,3227.85,7261.14,10081.04
+2020,AM,development,Application engineer,40,8516.19,11076.26,16450.61
+2020,AM,development,Information systems programmer,532,4134.54,5805.04,8718.71
+2020,AM,development,Operating systems engineer,290,7299.11,8704.83,10961.69
+2020,AM,development,Systems development analyst,1085,4906.19,7951.14,12509.39
+2020,AM,development,all,1992,4932.52,7558.00,11430.34
+2020,AM,infrastructure and support,Automation systems analyst,83,4835.15,6261.89,9050.56
+2020,AM,infrastructure and support,Computer operator,178,1717.65,2298.33,3645.52
+2020,AM,infrastructure and support,Computer support analyst,468,3659.63,5463.80,8027.84
+2020,AM,infrastructure and support,Help desk technician,403,2018.78,2527.50,3700.43
+2020,AM,infrastructure and support,Network administrator,38,3487.62,5297.19,10341.80
+2020,AM,infrastructure and support,Network analyst,153,3842.42,5828.70,9365.98
+2020,AM,infrastructure and support,Operating systems administrator,63,2977.95,5267.50,7677.76
+2020,AM,infrastructure and support,all,1386,2472.87,3981.96,6741.61
+2020,AM,management,IT production manager,31,6625.66,11185.44,17175.69
+2020,AM,management,IT project manager,77,12153.21,19479.65,22809.85
+2020,AM,management,IT technical support manager,35,5208.18,7350.97,10489.87
+2020,AM,management,Systems development manager,30,11043.97,18058.65,23880.08
+2020,AM,management,all,201,6936.09,13364.53,20629.54
+2020,AP,development,Systems development analyst,43,2901.42,5122.13,8940.56
+2020,AP,development,all,61,2443.61,3506.62,7418.35
+2020,AP,infrastructure and support,Computer operator,39,1675.59,2375.05,2882.50
+2020,AP,infrastructure and support,Computer support analyst,31,2420.66,3898.19,6054.17
+2020,AP,infrastructure and support,Help desk technician,106,1591.69,1916.38,2206.01
+2020,AP,infrastructure and support,Network analyst,39,3020.67,3913.02,4679.75
+2020,AP,infrastructure and support,all,230,1747.92,2318.74,3710.82
+2020,AP,management,all,31,3416.54,4434.97,9268.98
+2020,BA,data,Database administrator,50,4565.71,6865.08,9725.38
+2020,BA,data,all,81,4893.17,5944.29,8703.83
+2020,BA,development,Application engineer,49,7230.03,10935.02,15174.34
+2020,BA,development,Information systems programmer,827,2087.21,3100.28,5544.84
+2020,BA,development,Internet programmer,116,1882.78,1981.88,2685.58
+2020,BA,development,Systems development analyst,3156,4292.40,6929.64,11364.96
+2020,BA,development,all,4186,3426.94,6002.08,10051.58
+2020,BA,infrastructure and support,Automation systems analyst,127,3218.13,5999.22,8781.27
+2020,BA,infrastructure and support,Computer operator,906,1586.89,1882.78,2771.86
+2020,BA,infrastructure and support,Computer support analyst,1526,2397.66,3721.20,5712.11
+2020,BA,infrastructure and support,Help desk technician,1740,1691.89,2169.89,2962.85
+2020,BA,infrastructure and support,Network administrator,108,3074.93,4682.64,8975.52
+2020,BA,infrastructure and support,Network analyst,632,2342.22,3895.63,6427.12
+2020,BA,infrastructure and support,Operating systems administrator,100,3377.66,5982.56,13388.81
+2020,BA,infrastructure and support,all,5139,1821.82,2685.22,4434.97
+2020,BA,management,IT director,40,2413.99,8575.44,15909.77
+2020,BA,management,IT production manager,72,4133.46,9910.24,16006.66
+2020,BA,management,IT project manager,148,7088.61,11110.27,16512.66
+2020,BA,management,IT technical support manager,151,2967.55,4682.24,9732.29
+2020,BA,management,Network manager,92,3446.81,5628.41,10681.52
+2020,BA,management,Systems development manager,95,5633.80,12579.87,18039.04
+2020,BA,management,all,616,3931.40,8480.35,14779.63
+2020,BR,data,Applied statistician,143,5527.69,7147.73,11008.09
+2020,BR,data,Database administrator,4564,5746.02,9956.15,15192.81
+2020,BR,data,Statistician,1494,6506.26,9869.79,14718.38
+2020,BR,data,Theoretical statistician,34,5358.74,7121.23,11343.93
+2020,BR,data,all,6235,5902.03,9840.10,14917.64
+2020,BR,development,Application engineer,4744,8643.71,12910.26,18547.74
+2020,BR,development,Computer equipment engineer,1001,8279.42,11421.70,16053.96
+2020,BR,development,IT solutions architect,147,9613.84,13900.79,20892.87
+2020,BR,development,IT test analyst,447,4343.92,6192.14,8304.32
+2020,BR,development,Information systems programmer,63230,3557.26,5753.50,9466.26
+2020,BR,development,Internet programmer,3779,2439.10,3963.76,6921.66
+2020,BR,development,Multimedia programmer,1677,2881.07,4850.75,8217.37
+2020,BR,development,Operating systems engineer,3101,8793.55,13453.88,20521.48
+2020,BR,development,Systems development analyst,174994,5605.26,9264.97,14177.33
+2020,BR,development,all,253120,4850.75,8315.57,13157.97
+2020,BR,infrastructure and support,Automation systems analyst,7729,3983.69,6706.26,10853.17
+2020,BR,infrastructure and support,Computer operator,26453,2013.71,2593.63,3843.65
+2020,BR,infrastructure and support,Computer support analyst,85101,2960.32,4534.14,7707.98
+2020,BR,infrastructure and support,Help desk technician,48215,2163.13,2789.54,3892.28
+2020,BR,infrastructure and support,Network administrator,6899,4017.81,7051.01,12992.67
+2020,BR,infrastructure and support,Network analyst,29852,3677.65,5905.98,9701.50
+2020,BR,infrastructure and support,Operating systems administrator,7616,4573.64,8847.77,15824.81
+2020,BR,infrastructure and support,all,211865,2572.59,3951.75,7051.95
+2020,BR,management,IT director,1965,9000.76,26332.65,48412.47
+2020,BR,management,IT production manager,4532,8481.78,14893.07,24122.01
+2020,BR,management,IT project manager,12446,8772.90,14485.42,21313.06
+2020,BR,management,IT security manager,946,9754.93,18091.14,26813.74
+2020,BR,management,IT technical support manager,6517,4695.86,8767.94,16631.15
+2020,BR,management,Network manager,4157,5896.16,13135.83,21922.50
+2020,BR,management,Systems development manager,7630,11159.65,17933.89,25414.62
+2020,BR,management,all,38193,7743.88,14518.16,22957.30
+2020,BR,security,Information security administrator,4845,5231.78,8707.49,13859.29
+2020,BR,security,all,4845,5231.78,8707.49,13859.29
+2020,CE,data,Database administrator,64,4088.31,9760.13,13183.62
+2020,CE,data,all,91,3865.54,8268.65,12512.22
+2020,CE,development,Application engineer,47,3693.08,4850.75,7785.59
+2020,CE,development,Information systems programmer,1723,2548.70,4163.33,6281.32
+2020,CE,development,Internet programmer,101,2217.49,3464.82,4850.75
+2020,CE,development,Multimedia programmer,172,4157.79,5543.72,6537.07
+2020,CE,development,Systems development analyst,3094,4339.52,8023.93,11853.75
+2020,CE,development,all,5189,3464.82,6098.09,9734.42
+2020,CE,infrastructure and support,Automation systems analyst,238,2547.30,3813.42,5507.87
+2020,CE,infrastructure and support,Computer operator,1569,1896.67,2174.36,2704.97
+2020,CE,infrastructure and support,Computer support analyst,1788,2530.67,3798.36,7350.47
+2020,CE,infrastructure and support,Help desk technician,1842,1996.83,2675.54,3647.10
+2020,CE,infrastructure and support,Network administrator,140,3431.70,6236.68,8588.58
+2020,CE,infrastructure and support,Network analyst,577,2522.97,4034.19,6680.86
+2020,CE,infrastructure and support,Operating systems administrator,161,3664.59,4221.89,7788.44
+2020,CE,infrastructure and support,all,6315,2078.89,2870.77,4425.96
+2020,CE,management,IT production manager,128,6236.09,10924.65,16855.73
+2020,CE,management,IT project manager,186,5543.72,8700.81,14012.43
+2020,CE,management,IT technical support manager,173,3689.66,6292.06,10820.32
+2020,CE,management,Network manager,68,4386.86,7905.03,14738.00
+2020,CE,management,Systems development manager,115,7791.35,14851.61,20104.78
+2020,CE,management,all,707,5005.80,9008.54,15818.92
+2020,CE,security,Information security administrator,121,4849.63,5822.65,8826.46
+2020,CE,security,all,121,4849.63,5822.65,8826.46
+2020,DF,data,Database administrator,316,6929.64,10027.18,13465.28
+2020,DF,data,Statistician,57,7613.98,12149.84,17186.39
+2020,DF,data,all,378,7270.92,10188.49,14082.65
+2020,DF,development,Application engineer,82,11780.40,14888.35,19306.51
+2020,DF,development,Information systems programmer,1763,4303.31,7599.77,11748.91
+2020,DF,development,Internet programmer,60,2401.47,3523.16,6963.61
+2020,DF,development,Operating systems engineer,48,9403.53,12592.25,14605.27
+2020,DF,development,Systems development analyst,7151,6929.64,11126.31,16288.03
+2020,DF,development,all,9155,6146.41,10344.50,15352.16
+2020,DF,infrastructure and support,Automation systems analyst,178,3719.36,5611.81,8344.26
+2020,DF,infrastructure and support,Computer operator,634,2355.99,3261.01,4981.91
+2020,DF,infrastructure and support,Computer support analyst,2182,2831.66,5666.66,12256.93
+2020,DF,infrastructure and support,Help desk technician,1573,2107.01,2771.86,3848.74
+2020,DF,infrastructure and support,Network administrator,376,6154.31,11495.57,22494.38
+2020,DF,infrastructure and support,Network analyst,1321,4240.65,7032.69,11942.62
+2020,DF,infrastructure and support,Operating systems administrator,378,8010.27,15943.91,22357.62
+2020,DF,infrastructure and support,all,6642,2641.24,4760.69,10989.53
+2020,DF,management,IT director,43,3913.06,6646.79,25024.10
+2020,DF,management,IT production manager,128,6547.29,15648.23,22703.97
+2020,DF,management,IT project manager,338,9826.64,14226.55,18736.20
+2020,DF,management,IT technical support manager,131,4998.58,8991.63,17655.86
+2020,DF,management,Network manager,89,5658.33,10959.14,15976.25
+2020,DF,management,Systems development manager,172,9570.83,15673.82,25375.87
+2020,DF,management,all,912,7430.36,13691.88,20322.53
+2020,DF,security,Information security administrator,154,6015.43,9608.09,14749.29
+2020,DF,security,all,154,6015.43,9608.09,14749.29
+2020,ES,data,Database administrator,37,5063.08,9179.42,12514.98
+2020,ES,data,all,55,5082.40,7860.21,11649.67
+2020,ES,development,Information systems programmer,851,3195.28,4501.59,7206.83
+2020,ES,development,Internet programmer,33,2771.86,3683.01,4807.26
+2020,ES,development,Systems development analyst,2247,4834.02,7761.24,11980.86
+2020,ES,development,all,3159,4138.97,6586.11,10394.47
+2020,ES,infrastructure and support,Automation systems analyst,114,4559.71,8487.92,15024.74
+2020,ES,infrastructure and support,Computer operator,519,1799.63,2429.52,3513.72
+2020,ES,infrastructure and support,Computer support analyst,991,2690.89,3855.65,5969.09
+2020,ES,infrastructure and support,Help desk technician,1024,1906.59,2596.46,3624.42
+2020,ES,infrastructure and support,Network administrator,85,3171.09,4250.19,6929.64
+2020,ES,infrastructure and support,Network analyst,328,2932.36,4737.75,6937.61
+2020,ES,infrastructure and support,Operating systems administrator,89,3193.62,5530.56,10118.06
+2020,ES,infrastructure and support,all,3150,2217.38,3224.94,5195.39
+2020,ES,management,IT production manager,45,6860.35,11276.47,18017.08
+2020,ES,management,IT project manager,129,6719.61,11641.80,17324.11
+2020,ES,management,IT technical support manager,116,3442.65,5352.55,9758.36
+2020,ES,management,Network manager,55,3710.56,7452.94,13596.44
+2020,ES,management,Systems development manager,61,6240.70,11763.14,17372.62
+2020,ES,management,all,433,4578.78,9008.54,15031.79
+2020,ES,security,Information security administrator,344,2350.54,2509.26,3211.22
+2020,ES,security,all,344,2350.54,2509.26,3211.22
+2020,GO,data,Database administrator,69,3703.20,5982.43,10702.09
+2020,GO,data,all,81,3703.20,5692.72,10702.09
+2020,GO,development,Information systems programmer,963,2920.04,4575.26,7139.47
+2020,GO,development,Internet programmer,64,2471.46,2983.77,4191.25
+2020,GO,development,Systems development analyst,1726,4040.52,6463.06,9937.41
+2020,GO,development,all,2825,3464.82,5608.01,8763.80
+2020,GO,infrastructure and support,Automation systems analyst,152,3876.12,6123.98,7860.73
+2020,GO,infrastructure and support,Computer operator,531,1944.72,2487.58,3437.40
+2020,GO,infrastructure and support,Computer support analyst,1773,2561.52,3595.82,5238.81
+2020,GO,infrastructure and support,Help desk technician,997,1864.07,2503.75,3326.85
+2020,GO,infrastructure and support,Network administrator,138,2594.06,4530.68,8191.89
+2020,GO,infrastructure and support,Network analyst,457,2817.11,4220.04,6923.96
+2020,GO,infrastructure and support,Operating systems administrator,114,3623.55,4582.35,7104.02
+2020,GO,infrastructure and support,all,4162,2263.48,3225.77,5046.37
+2020,GO,management,IT production manager,91,5436.40,8898.13,13601.84
+2020,GO,management,IT project manager,175,6875.72,10820.07,14552.25
+2020,GO,management,IT technical support manager,198,3475.24,6032.45,9640.88
+2020,GO,management,Network manager,104,2771.86,5923.35,11154.14
+2020,GO,management,Systems development manager,106,6176.48,10208.91,15871.48
+2020,GO,management,all,718,4631.90,8513.25,13575.47
+2020,GO,security,Information security administrator,35,5846.67,9978.69,13803.29
+2020,GO,security,all,35,5846.67,9978.69,13803.29
+2020,MA,development,Information systems programmer,328,2212.40,4892.33,8866.20
+2020,MA,development,Systems development analyst,327,3187.64,5335.83,9082.51
+2020,MA,development,all,689,2714.41,4989.34,8854.74
+2020,MA,infrastructure and support,Computer operator,540,2083.69,2292.27,2457.81
+2020,MA,infrastructure and support,Computer support analyst,169,2078.89,2998.73,4269.63
+2020,MA,infrastructure and support,Help desk technician,331,1773.99,2323.07,3449.92
+2020,MA,infrastructure and support,Network administrator,34,2099.68,3649.06,4799.93
+2020,MA,infrastructure and support,Network analyst,120,2078.89,3912.17,6971.10
+2020,MA,infrastructure and support,Operating systems administrator,44,2159.97,4483.23,8208.19
+2020,MA,infrastructure and support,all,1265,1976.92,2354.42,3436.81
+2020,MA,management,IT technical support manager,45,2997.97,4970.33,7584.05
+2020,MA,management,all,130,3114.26,5240.22,9189.25
+2020,MG,data,Database administrator,405,5465.34,8788.58,13160.78
+2020,MG,data,Statistician,50,3763.40,4614.43,5666.82
+2020,MG,data,all,472,4841.94,8415.90,12549.93
+2020,MG,development,Application engineer,596,9917.71,13121.58,22198.99
+2020,MG,development,Computer equipment engineer,65,5605.32,6406.08,7761.20
+2020,MG,development,Information systems programmer,4633,2803.26,4526.67,7516.28
+2020,MG,development,Internet programmer,339,2792.52,4699.41,7894.65
+2020,MG,development,Multimedia programmer,103,2958.67,4157.79,7071.47
+2020,MG,development,Operating systems engineer,249,9617.88,12573.73,17198.60
+2020,MG,development,Systems development analyst,16398,4989.34,7835.27,11700.99
+2020,MG,development,all,22418,4305.26,7241.48,11167.14
+2020,MG,infrastructure and support,Automation systems analyst,1141,4146.34,7898.26,12318.01
+2020,MG,infrastructure and support,Computer operator,2699,1881.79,2352.21,3302.09
+2020,MG,infrastructure and support,Computer support analyst,7368,2535.98,3685.15,5761.79
+2020,MG,infrastructure and support,Help desk technician,4092,2078.89,2769.09,3729.12
+2020,MG,infrastructure and support,Network administrator,583,3042.56,5539.03,9900.00
+2020,MG,infrastructure and support,Network analyst,3147,3503.88,5491.40,8537.66
+2020,MG,infrastructure and support,Operating systems administrator,609,3300.73,5669.54,10402.52
+2020,MG,infrastructure and support,all,19639,2384.45,3508.37,5904.28
+2020,MG,management,IT director,162,5259.22,10218.79,28245.07
+2020,MG,management,IT production manager,345,6248.72,11739.58,19074.51
+2020,MG,management,IT project manager,994,6870.23,10661.13,17247.45
+2020,MG,management,IT security manager,53,7964.28,14006.68,25284.53
+2020,MG,management,IT technical support manager,590,3586.85,5944.65,10694.73
+2020,MG,management,Network manager,382,4750.85,10118.94,18584.25
+2020,MG,management,Systems development manager,648,8600.23,15172.42,20788.93
+2020,MG,management,all,3174,5715.09,10314.29,17991.42
+2020,MG,security,Information security administrator,255,4732.67,7899.80,11257.26
+2020,MG,security,all,255,4732.67,7899.80,11257.26
+2020,MS,development,Information systems programmer,455,2503.02,3417.73,5010.24
+2020,MS,development,Systems development analyst,829,4432.66,6253.17,8991.12
+2020,MS,development,all,1315,3373.09,5106.39,7944.21
+2020,MS,infrastructure and support,Computer operator,426,1663.11,1971.68,2506.36
+2020,MS,infrastructure and support,Computer support analyst,579,2640.65,3638.12,5244.75
+2020,MS,infrastructure and support,Help desk technician,494,2104.28,2819.89,3897.23
+2020,MS,infrastructure and support,Network administrator,43,4961.64,6338.09,8464.12
+2020,MS,infrastructure and support,Network analyst,168,3513.19,5098.47,7971.59
+2020,MS,infrastructure and support,Operating systems administrator,36,2570.00,5090.61,9442.43
+2020,MS,infrastructure and support,all,1775,2078.89,3049.04,4612.32
+2020,MS,management,IT project manager,34,6219.07,9885.55,14984.90
+2020,MS,management,IT technical support manager,47,4347.89,6448.73,9747.77
+2020,MS,management,Systems development manager,39,4092.07,5227.18,11646.80
+2020,MS,management,all,188,4537.37,6929.64,11670.20
+2020,MT,development,Information systems programmer,398,3004.69,4438.25,7337.51
+2020,MT,development,Internet programmer,42,2346.05,3107.25,4129.75
+2020,MT,development,Systems development analyst,1232,4316.68,6967.74,11306.37
+2020,MT,development,all,1682,3807.35,6231.59,10150.79
+2020,MT,infrastructure and support,Automation systems analyst,85,2356.08,3826.66,5737.75
+2020,MT,infrastructure and support,Computer operator,327,1960.38,2625.78,3390.45
+2020,MT,infrastructure and support,Computer support analyst,833,2826.87,3983.10,5779.93
+2020,MT,infrastructure and support,Help desk technician,690,2135.82,2907.93,3828.87
+2020,MT,infrastructure and support,Network administrator,59,4249.38,7503.89,12030.54
+2020,MT,infrastructure and support,Network analyst,227,2974.20,4346.26,7715.70
+2020,MT,infrastructure and support,Operating systems administrator,41,4224.10,5214.75,7704.67
+2020,MT,infrastructure and support,all,2262,2377.58,3354.90,5032.08
+2020,MT,management,IT production manager,50,4697.19,7204.93,9710.86
+2020,MT,management,IT project manager,48,5712.11,9906.97,13937.84
+2020,MT,management,IT technical support manager,88,3885.86,6175.26,8263.76
+2020,MT,management,Network manager,41,3643.65,5913.30,12755.76
+2020,MT,management,Systems development manager,35,5025.38,8019.83,13985.93
+2020,MT,management,all,284,4390.67,7231.78,11433.46
+2020,PA,data,Database administrator,36,4263.06,6874.98,9043.54
+2020,PA,data,all,45,3435.52,6236.68,8434.46
+2020,PA,development,Information systems programmer,239,2190.00,3193.50,5520.27
+2020,PA,development,Systems development analyst,768,4118.18,6652.47,13165.79
+2020,PA,development,all,1050,3198.55,5462.23,10710.81
+2020,PA,infrastructure and support,Automation systems analyst,56,3374.52,9527.05,13719.56
+2020,PA,infrastructure and support,Computer operator,527,1957.74,2305.10,2727.23
+2020,PA,infrastructure and support,Computer support analyst,631,2582.10,3671.80,6022.19
+2020,PA,infrastructure and support,Help desk technician,729,1843.29,2360.71,3187.64
+2020,PA,infrastructure and support,Network administrator,86,2719.89,3976.93,6561.92
+2020,PA,infrastructure and support,Network analyst,238,2264.25,4094.27,7676.09
+2020,PA,infrastructure and support,Operating systems administrator,53,2307.46,2943.03,6607.46
+2020,PA,infrastructure and support,all,2320,2078.89,2743.93,4332.89
+2020,PA,management,IT production manager,46,4480.28,8526.57,14978.79
+2020,PA,management,IT project manager,60,5447.15,6919.42,8497.04
+2020,PA,management,IT technical support manager,67,3410.83,5160.35,7740.97
+2020,PA,management,Network manager,57,2641.00,3986.76,7529.41
+2020,PA,management,all,278,3680.39,6589.71,9831.57
+2020,PB,data,Database administrator,37,2836.44,4222.36,7710.28
+2020,PB,data,all,42,2684.06,4110.10,7710.28
+2020,PB,development,Application engineer,32,4792.23,6439.21,8755.31
+2020,PB,development,Information systems programmer,334,2702.38,3603.42,5296.44
+2020,PB,development,Systems development analyst,943,4271.43,6779.40,11113.74
+2020,PB,development,all,1360,3566.69,5706.70,9679.49
+2020,PB,infrastructure and support,Automation systems analyst,138,2486.69,4565.33,6644.00
+2020,PB,infrastructure and support,Computer operator,368,1492.74,1922.70,2437.85
+2020,PB,infrastructure and support,Computer support analyst,332,1850.91,2958.65,4543.34
+2020,PB,infrastructure and support,Help desk technician,411,1741.84,2040.32,2730.36
+2020,PB,infrastructure and support,Network administrator,58,2135.76,3025.34,4620.02
+2020,PB,infrastructure and support,Network analyst,130,2364.06,3640.21,6714.20
+2020,PB,infrastructure and support,Operating systems administrator,58,3988.08,5584.93,8576.16
+2020,PB,infrastructure and support,all,1495,1741.84,2311.24,3888.10
+2020,PB,management,IT project manager,48,4208.39,9632.33,13661.88
+2020,PB,management,IT technical support manager,41,2382.68,4802.73,8733.90
+2020,PB,management,all,181,3643.97,7358.70,12889.14
+2020,PE,data,Database administrator,64,4785.74,7666.60,9782.32
+2020,PE,data,all,92,4142.64,6554.11,9782.32
+2020,PE,development,Application engineer,700,6253.54,9148.23,13003.88
+2020,PE,development,Computer equipment engineer,36,7014.84,7729.19,8862.45
+2020,PE,development,Information systems programmer,1553,3326.23,5365.72,8820.92
+2020,PE,development,Internet programmer,45,2494.67,2822.94,4031.79
+2020,PE,development,Multimedia programmer,62,2926.39,3855.40,6660.58
+2020,PE,development,Operating systems engineer,127,4371.84,6709.28,9638.03
+2020,PE,development,Systems development analyst,2920,4850.75,7775.97,11835.45
+2020,PE,development,all,5447,4274.76,7133.67,10957.92
+2020,PE,infrastructure and support,Automation systems analyst,306,7514.50,10171.07,12425.63
+2020,PE,infrastructure and support,Computer operator,727,1642.69,2035.94,2877.03
+2020,PE,infrastructure and support,Computer support analyst,1329,2499.56,3495.99,5374.94
+2020,PE,infrastructure and support,Help desk technician,1127,1941.52,2460.43,3438.45
+2020,PE,infrastructure and support,Network administrator,185,3228.02,4850.75,8923.53
+2020,PE,infrastructure and support,Network analyst,481,2896.59,4702.28,7137.53
+2020,PE,infrastructure and support,Operating systems administrator,126,2937.66,4699.34,7770.65
+2020,PE,infrastructure and support,all,4281,2089.43,3091.73,5405.12
+2020,PE,management,IT director,41,4690.34,11202.48,21355.57
+2020,PE,management,IT production manager,95,5125.55,8510.99,16941.29
+2020,PE,management,IT project manager,253,5588.69,12114.65,16788.26
+2020,PE,management,IT technical support manager,195,3069.83,5539.82,10178.04
+2020,PE,management,Network manager,82,3051.95,5782.97,10043.72
+2020,PE,management,Systems development manager,100,8330.13,13458.33,18301.84
+2020,PE,management,all,787,4435.71,8834.92,15706.33
+2020,PE,security,Information security administrator,123,4157.79,6423.78,9313.13
+2020,PE,security,all,123,4157.79,6423.78,9313.13
+2020,PI,development,Information systems programmer,172,2173.97,3257.29,6054.47
+2020,PI,development,Systems development analyst,206,2731.63,4319.93,7478.28
+2020,PI,development,all,392,2254.44,3858.14,6056.27
+2020,PI,infrastructure and support,Computer operator,347,1896.41,2000.74,2539.29
+2020,PI,infrastructure and support,Computer support analyst,258,1995.74,2628.58,3805.08
+2020,PI,infrastructure and support,Help desk technician,283,1788.25,2125.92,2660.82
+2020,PI,infrastructure and support,Network analyst,101,2152.94,2771.86,4571.71
+2020,PI,infrastructure and support,all,1046,1882.78,2294.96,3049.12
+2020,PI,management,IT technical support manager,35,2428.74,4785.60,7313.51
+2020,PI,management,all,104,3240.30,6033.82,9857.50
+2020,PR,data,Database administrator,196,5397.05,8070.32,13153.13
+2020,PR,data,Statistician,52,4480.29,6423.01,10383.19
+2020,PR,data,all,250,5205.27,7457.73,12632.05
+2020,PR,development,Application engineer,165,8315.57,11433.91,16836.69
+2020,PR,development,Information systems programmer,5060,3333.24,4992.18,7619.83
+2020,PR,development,Internet programmer,615,2078.89,2771.86,5549.72
+2020,PR,development,Multimedia programmer,107,2771.86,3924.58,6467.35
+2020,PR,development,Operating systems engineer,122,6198.02,9314.58,13831.31
+2020,PR,development,Systems development analyst,12046,5374.11,8545.32,12728.75
+2020,PR,development,all,18164,4280.54,7213.97,11200.30
+2020,PR,infrastructure and support,Automation systems analyst,406,4570.08,6770.51,10302.45
+2020,PR,infrastructure and support,Computer operator,1082,2078.89,2617.02,3808.31
+2020,PR,infrastructure and support,Computer support analyst,5120,2774.60,4107.92,6327.11
+2020,PR,infrastructure and support,Help desk technician,2718,2183.52,2836.93,3933.56
+2020,PR,infrastructure and support,Network administrator,441,3306.01,5716.79,11297.50
+2020,PR,infrastructure and support,Network analyst,1484,3576.65,5215.23,8304.87
+2020,PR,infrastructure and support,Operating systems administrator,443,3735.64,6769.90,11571.33
+2020,PR,infrastructure and support,all,11694,2579.62,3825.45,6236.68
+2020,PR,management,IT director,86,6582.96,16418.80,37538.85
+2020,PR,management,IT production manager,249,9356.61,12502.77,20196.55
+2020,PR,management,IT project manager,607,8086.74,12449.05,18352.82
+2020,PR,management,IT security manager,38,9747.96,16146.98,24590.42
+2020,PR,management,IT technical support manager,429,5125.53,8523.46,13590.42
+2020,PR,management,Network manager,252,5793.25,11436.15,20246.76
+2020,PR,management,Systems development manager,380,9015.71,13237.63,18865.62
+2020,PR,management,all,2041,7171.93,11858.12,18283.16
+2020,PR,security,Information security administrator,180,5447.33,9124.81,12282.13
+2020,PR,security,all,180,5447.33,9124.81,12282.13
+2020,RJ,data,Database administrator,426,5579.10,9404.81,13859.29
+2020,RJ,data,Statistician,146,8126.38,10961.74,18429.89
+2020,RJ,data,all,578,6135.51,9929.66,15103.31
+2020,RJ,development,Application engineer,208,11166.89,13166.33,16587.21
+2020,RJ,development,Information systems programmer,4483,4134.77,6929.64,10970.53
+2020,RJ,development,Internet programmer,203,3053.13,5811.37,11035.72
+2020,RJ,development,Multimedia programmer,67,2848.99,4279.33,7022.88
+2020,RJ,development,Operating systems engineer,124,9737.34,14227.86,18986.69
+2020,RJ,development,Systems development analyst,17109,6804.59,11181.87,16856.67
+2020,RJ,development,all,22239,6089.77,10184.72,15517.17
+2020,RJ,infrastructure and support,Automation systems analyst,473,3568.14,7205.58,11962.74
+2020,RJ,infrastructure and support,Computer operator,2597,2046.77,2578.13,3792.22
+2020,RJ,infrastructure and support,Computer support analyst,5705,3292.15,5178.33,8968.86
+2020,RJ,infrastructure and support,Help desk technician,4432,2109.74,2740.94,4019.49
+2020,RJ,infrastructure and support,Network administrator,636,4353.69,7852.81,13885.20
+2020,RJ,infrastructure and support,Network analyst,3170,4966.42,7622.61,11480.60
+2020,RJ,infrastructure and support,Operating systems administrator,769,6236.68,11690.80,18179.23
+2020,RJ,infrastructure and support,all,17782,2612.09,4306.81,8387.38
+2020,RJ,management,IT director,157,9008.54,25651.73,45122.63
+2020,RJ,management,IT production manager,360,10631.46,17837.90,24686.51
+2020,RJ,management,IT project manager,957,9239.53,13859.29,20947.35
+2020,RJ,management,IT security manager,76,13376.85,18739.22,28065.06
+2020,RJ,management,IT technical support manager,417,4578.76,11087.43,21489.33
+2020,RJ,management,Network manager,395,4157.79,11595.49,20965.56
+2020,RJ,management,Systems development manager,550,11289.27,17571.85,22635.69
+2020,RJ,management,all,2912,8315.57,15245.22,23293.46
+2020,RJ,security,Information security administrator,344,5928.04,9208.05,13246.58
+2020,RJ,security,all,344,5928.04,9208.05,13246.58
+2020,RN,data,all,35,3622.16,5643.17,8847.37
+2020,RN,development,Information systems programmer,411,2231.74,3648.72,4903.60
+2020,RN,development,Systems development analyst,547,3656.63,6987.19,11021.89
+2020,RN,development,all,1018,2921.22,4612.56,8522.77
+2020,RN,infrastructure and support,Automation systems analyst,32,4323.92,4949.43,7632.31
+2020,RN,infrastructure and support,Computer operator,192,1476.01,2014.79,2584.16
+2020,RN,infrastructure and support,Computer support analyst,323,2119.61,3245.54,4814.54
+2020,RN,infrastructure and support,Help desk technician,482,1783.38,2458.16,3313.76
+2020,RN,infrastructure and support,Network administrator,68,2897.22,4636.11,6085.12
+2020,RN,infrastructure and support,Network analyst,130,2207.50,3916.43,5217.27
+2020,RN,infrastructure and support,all,1251,1850.11,2738.86,4139.03
+2020,RN,management,IT project manager,47,4414.42,7942.37,12280.74
+2020,RN,management,IT technical support manager,59,3577.53,5197.23,7722.15
+2020,RN,management,Systems development manager,33,5652.34,6687.88,11241.31
+2020,RN,management,all,192,3602.51,6018.91,10628.13
+2020,RO,development,Information systems programmer,277,2473.00,3865.87,5776.12
+2020,RO,development,Systems development analyst,98,3114.88,5109.22,8863.36
+2020,RO,development,all,420,2300.73,3689.50,6036.82
+2020,RO,infrastructure and support,Computer operator,159,2106.03,2706.44,3598.77
+2020,RO,infrastructure and support,Computer support analyst,250,1937.98,2710.47,4162.17
+2020,RO,infrastructure and support,Help desk technician,165,2083.55,2639.90,3253.98
+2020,RO,infrastructure and support,Network analyst,64,2702.37,4516.91,7301.83
+2020,RO,infrastructure and support,all,678,2115.11,2818.34,4162.17
+2020,RO,management,all,92,3193.00,5317.41,8593.86
+2020,RR,development,all,42,2189.26,3161.99,4256.90
+2020,RR,infrastructure and support,all,96,1915.09,2954.09,4341.63
+2020,RS,data,Database administrator,240,6701.87,12500.74,18610.38
+2020,RS,data,Statistician,51,5865.25,8079.30,12349.31
+2020,RS,data,all,311,5949.22,10936.63,17225.88
+2020,RS,development,Application engineer,85,8290.74,16096.47,23912.37
+2020,RS,development,IT test analyst,229,5082.13,6286.67,7660.35
+2020,RS,development,Information systems programmer,7246,3581.05,5543.72,8441.03
+2020,RS,development,Internet programmer,426,3055.97,4992.19,9008.54
+2020,RS,development,Multimedia programmer,66,2281.78,3462.06,5490.69
+2020,RS,development,Operating systems engineer,235,13322.85,19875.15,34237.95
+2020,RS,development,Systems development analyst,7837,5744.43,9495.60,14325.09
+2020,RS,development,all,16162,4350.33,7227.43,11547.60
+2020,RS,infrastructure and support,Automation systems analyst,400,4001.17,5543.72,8502.95
+2020,RS,infrastructure and support,Computer operator,1784,2377.31,3134.17,5054.73
+2020,RS,infrastructure and support,Computer support analyst,5390,3464.67,5275.81,8918.84
+2020,RS,infrastructure and support,Help desk technician,4105,2325.80,2964.56,3994.72
+2020,RS,infrastructure and support,Network administrator,269,4151.12,6063.55,10940.26
+2020,RS,infrastructure and support,Network analyst,1634,3883.50,5663.09,8843.54
+2020,RS,infrastructure and support,Operating systems administrator,360,4586.43,8764.25,14325.48
+2020,RS,infrastructure and support,all,13942,2771.86,4133.01,7082.60
+2020,RS,management,IT director,96,7961.52,21065.55,48084.21
+2020,RS,management,IT production manager,287,8041.50,14703.60,26112.42
+2020,RS,management,IT project manager,558,6589.54,11730.19,20225.61
+2020,RS,management,IT security manager,37,7223.00,13126.48,21964.76
+2020,RS,management,IT technical support manager,562,4982.71,8174.04,12686.06
+2020,RS,management,Network manager,202,6839.32,11276.97,19371.47
+2020,RS,management,Systems development manager,352,10386.34,17463.13,26425.73
+2020,RS,management,all,2094,6626.54,11533.95,21377.99
+2020,RS,security,Information security administrator,163,5728.95,8032.18,12984.05
+2020,RS,security,all,163,5728.95,8032.18,12984.05
+2020,SC,data,Database administrator,165,6947.87,9701.50,13185.17
+2020,SC,data,Statistician,32,6928.34,9464.24,12213.50
+2020,SC,data,all,200,7009.44,9730.87,13171.04
+2020,SC,development,Application engineer,120,9627.93,12103.41,14973.94
+2020,SC,development,Computer equipment engineer,60,9981.43,11881.57,15827.06
+2020,SC,development,Information systems programmer,6345,3980.69,5628.63,7968.61
+2020,SC,development,Internet programmer,193,2770.79,4157.79,6019.19
+2020,SC,development,Multimedia programmer,168,3070.85,4458.99,5777.56
+2020,SC,development,Operating systems engineer,145,9819.51,12486.58,15846.89
+2020,SC,development,Systems development analyst,7046,5111.68,7871.98,11252.60
+2020,SC,development,all,14103,4427.88,6609.40,9901.57
+2020,SC,infrastructure and support,Automation systems analyst,447,5058.01,7517.97,11026.55
+2020,SC,infrastructure and support,Computer operator,2062,2031.95,2409.97,3199.65
+2020,SC,infrastructure and support,Computer support analyst,5194,3166.46,4485.46,6396.09
+2020,SC,infrastructure and support,Help desk technician,4313,2520.78,3354.17,4508.80
+2020,SC,infrastructure and support,Network administrator,176,4746.26,7280.72,10875.49
+2020,SC,infrastructure and support,Network analyst,1111,3500.86,5791.80,8965.57
+2020,SC,infrastructure and support,Operating systems administrator,300,3830.82,5592.22,9514.42
+2020,SC,infrastructure and support,all,13603,2633.27,3809.92,5768.49
+2020,SC,management,IT director,60,4733.70,7965.23,21771.28
+2020,SC,management,IT production manager,173,7320.55,10751.98,14677.06
+2020,SC,management,IT project manager,476,6519.33,9632.05,14159.02
+2020,SC,management,IT technical support manager,411,5550.52,8592.76,13866.66
+2020,SC,management,Network manager,159,4162.75,7054.35,13215.48
+2020,SC,management,Systems development manager,314,9919.07,14632.62,19622.39
+2020,SC,management,all,1614,6236.68,10234.52,15730.67
+2020,SC,security,Information security administrator,103,5720.94,12319.37,18962.34
+2020,SC,security,all,103,5720.94,12319.37,18962.34
+2020,SE,development,Information systems programmer,275,2217.94,3320.44,4725.18
+2020,SE,development,Systems development analyst,505,4257.57,6929.64,11798.65
+2020,SE,development,all,806,2801.72,5002.05,9068.01
+2020,SE,infrastructure and support,Computer operator,202,1545.12,2028.65,3106.79
+2020,SE,infrastructure and support,Computer support analyst,266,2180.23,3459.21,4908.03
+2020,SE,infrastructure and support,Help desk technician,307,2047.79,2567.48,3329.90
+2020,SE,infrastructure and support,Network administrator,42,1732.79,1732.79,3099.76
+2020,SE,infrastructure and support,Network analyst,79,3236.63,4642.86,7257.05
+2020,SE,infrastructure and support,Operating systems administrator,96,4467.15,9007.82,12115.34
+2020,SE,infrastructure and support,all,1006,1952.39,2850.96,4642.86
+2020,SE,management,IT technical support manager,52,3513.64,4904.12,7082.69
+2020,SE,management,all,124,3922.18,5656.54,9486.87
+2020,SP,data,Applied statistician,75,6202.29,9033.46,13621.67
+2020,SP,data,Database administrator,2330,6246.33,11018.50,16731.74
+2020,SP,data,Statistician,969,7843.54,10810.25,15245.22
+2020,SP,data,all,3392,6740.28,10827.52,16182.98
+2020,SP,development,Application engineer,2567,9947.63,14518.08,20292.41
+2020,SP,development,Computer equipment engineer,692,8990.10,11958.77,17159.25
+2020,SP,development,IT solutions architect,84,11060.55,15712.27,22261.48
+2020,SP,development,IT test analyst,118,4111.70,6776.83,11633.51
+2020,SP,development,Information systems programmer,24119,4157.79,6929.64,11439.83
+2020,SP,development,Internet programmer,1348,2859.95,4536.46,7628.14
+2020,SP,development,Multimedia programmer,724,3331.83,6967.76,12968.92
+2020,SP,development,Operating systems engineer,1652,10394.47,16406.30,25055.96
+2020,SP,development,Systems development analyst,87083,6006.92,9938.50,15060.92
+2020,SP,development,all,118387,5543.72,9431.34,14532.22
+2020,SP,infrastructure and support,Automation systems analyst,3185,4157.79,6801.14,11087.43
+2020,SP,infrastructure and support,Computer operator,7690,2376.00,3277.98,5094.09
+2020,SP,infrastructure and support,Computer support analyst,42114,3146.10,4959.08,8760.85
+2020,SP,infrastructure and support,Help desk technician,15271,2352.74,2891.05,4104.19
+2020,SP,infrastructure and support,Network administrator,3229,4847.48,8468.33,14621.16
+2020,SP,infrastructure and support,Network analyst,13822,3920.98,6309.21,10394.47
+2020,SP,infrastructure and support,Operating systems administrator,3680,5925.47,10788.27,17069.02
+2020,SP,infrastructure and support,all,88991,2918.07,4671.65,8506.04
+2020,SP,management,IT director,1095,18929.74,36696.63,55437.16
+2020,SP,management,IT production manager,2279,10924.95,18017.08,27166.81
+2020,SP,management,IT project manager,7200,11028.63,16631.15,23376.66
+2020,SP,management,IT security manager,566,12858.37,20844.37,28111.85
+2020,SP,management,IT technical support manager,2545,6919.76,13859.29,22721.65
+2020,SP,management,Network manager,2011,10401.79,18250.66,26083.83
+2020,SP,management,Systems development manager,4468,13859.29,20778.75,27734.19
+2020,SP,management,all,20164,11087.43,18017.08,26416.69
+2020,SP,security,Information security administrator,2911,6285.21,9961.02,15245.22
+2020,SP,security,all,2911,6285.21,9961.02,15245.22
+2020,TO,development,Information systems programmer,76,2231.30,2914.18,4182.23
+2020,TO,development,Systems development analyst,79,2889.25,4145.51,6030.44
+2020,TO,development,all,177,2174.52,3175.01,5164.41
+2020,TO,infrastructure and support,Computer operator,100,1661.41,2213.05,2902.41
+2020,TO,infrastructure and support,Computer support analyst,216,2531.98,3056.29,4162.34
+2020,TO,infrastructure and support,Help desk technician,106,2019.96,2401.03,3574.39
+2020,TO,infrastructure and support,Network analyst,72,2636.73,4881.30,7523.43
+2020,TO,infrastructure and support,all,540,2161.14,2917.49,4404.57
+2020,TO,management,all,57,3236.85,4638.27,7775.71
+2025,AC,development,Systems development analyst,73,3862.92,5798.80,11006.28
+2025,AC,development,all,109,3122.91,4740.57,8753.05
+2025,AC,infrastructure and support,Computer operator,46,1970.34,2491.44,5456.96
+2025,AC,infrastructure and support,Computer support analyst,59,2758.56,3245.17,5290.90
+2025,AC,infrastructure and support,Help desk technician,98,1874.60,2254.95,3167.31
+2025,AC,infrastructure and support,Network analyst,35,2518.49,3375.39,6196.07
+2025,AC,infrastructure and support,all,243,2095.54,2732.54,3990.73
+2025,AC,management,all,32,2618.04,3648.31,6822.20
+2025,AL,development,Information systems programmer,256,2089.74,3324.22,6108.28
+2025,AL,development,Systems development analyst,366,3410.65,5488.73,9523.24
+2025,AL,development,all,676,2540.08,4520.97,7385.29
+2025,AL,infrastructure and support,Automation systems analyst,31,1974.73,2965.49,5102.99
+2025,AL,infrastructure and support,Computer operator,160,1962.52,2512.62,2683.98
+2025,AL,infrastructure and support,Computer support analyst,290,2059.56,3217.25,4686.15
+2025,AL,infrastructure and support,Help desk technician,505,1952.63,2376.95,3528.07
+2025,AL,infrastructure and support,Network administrator,61,2311.37,2699.74,5498.40
+2025,AL,infrastructure and support,Network analyst,218,2890.58,4437.34,7385.29
+2025,AL,infrastructure and support,all,1289,2054.25,2686.25,4225.38
+2025,AL,management,IT project manager,33,4144.86,7716.70,13846.96
+2025,AL,management,IT technical support manager,50,3186.46,4823.03,8250.97
+2025,AL,management,Network manager,33,3331.10,4297.88,9521.27
+2025,AL,management,Systems development manager,30,4680.21,7623.15,11003.04
+2025,AL,management,all,185,3804.30,6017.54,11462.66
+2025,AM,data,Data scientist,60,3643.39,6506.05,12605.77
+2025,AM,data,all,98,3365.15,5370.17,10225.95
+2025,AM,development,Application engineer,107,6974.73,9912.29,12370.38
+2025,AM,development,IT solutions architect,35,13042.09,15614.53,18915.54
+2025,AM,development,IT test analyst,228,6568.16,7709.14,9406.88
+2025,AM,development,Information systems programmer,748,3660.30,5552.71,8337.70
+2025,AM,development,Operating systems engineer,112,6001.78,8602.47,11954.63
+2025,AM,development,Systems development analyst,1931,5631.75,8049.96,11231.67
+2025,AM,development,all,3213,5011.85,7536.13,10850.53
+2025,AM,infrastructure and support,Automation systems analyst,94,4335.88,6219.77,9177.87
+2025,AM,infrastructure and support,Computer operator,175,1909.45,2418.06,2923.99
+2025,AM,infrastructure and support,Computer support analyst,618,2916.22,4583.67,6979.18
+2025,AM,infrastructure and support,Help desk technician,836,2021.63,2602.42,3303.03
+2025,AM,infrastructure and support,Network administrator,47,3156.85,4310.36,8104.65
+2025,AM,infrastructure and support,Network analyst,357,3706.71,5128.05,6496.08
+2025,AM,infrastructure and support,Operating systems administrator,57,2255.97,4009.80,7618.17
+2025,AM,infrastructure and support,all,2184,2388.12,3305.44,5204.84
+2025,AM,management,IT production manager,40,7698.27,11882.01,19606.63
+2025,AM,management,IT project manager,175,9838.47,17233.97,22927.33
+2025,AM,management,IT technical support manager,67,4100.21,7723.31,15683.97
+2025,AM,management,Network manager,56,5097.86,8083.53,14243.05
+2025,AM,management,Systems development manager,40,11672.97,17178.98,23579.49
+2025,AM,management,all,396,7870.92,14308.31,21369.17
+2025,AM,security,Information security administrator,42,3939.58,7142.08,9276.54
+2025,AM,security,all,42,3939.58,7142.08,9276.54
+2025,AP,development,Information systems programmer,45,2081.94,3272.35,4785.93
+2025,AP,development,Systems development analyst,63,3278.58,4802.03,6880.49
+2025,AP,development,all,120,2715.34,3797.27,6735.07
+2025,AP,infrastructure and support,Computer operator,34,1799.62,2377.04,2656.47
+2025,AP,infrastructure and support,Computer support analyst,73,2045.16,2399.43,2954.90
+2025,AP,infrastructure and support,Help desk technician,108,1702.09,2031.81,2761.08
+2025,AP,infrastructure and support,Network analyst,74,2135.93,2682.54,3481.76
+2025,AP,infrastructure and support,all,307,1912.71,2399.43,3121.81
+2025,AP,management,all,48,3288.32,6482.00,8857.66
+2025,BA,data,Database administrator,97,4998.34,8342.13,13174.20
+2025,BA,data,all,145,3852.09,6841.21,11319.04
+2025,BA,development,Application engineer,219,7727.52,15036.22,19662.74
+2025,BA,development,IT solutions architect,128,10181.27,12078.11,15038.94
+2025,BA,development,IT test analyst,53,2602.42,3837.22,5789.04
+2025,BA,development,Information systems programmer,1234,2165.68,3257.01,4930.02
+2025,BA,development,Internet programmer,111,2101.65,2854.96,4684.39
+2025,BA,development,Operating systems engineer,264,9368.72,11441.22,14080.21
+2025,BA,development,Systems development analyst,4410,4350.45,7391.40,12860.02
+2025,BA,development,all,6442,3607.39,6604.58,11981.23
+2025,BA,infrastructure and support,Automation systems analyst,151,2779.71,4684.36,8273.04
+2025,BA,infrastructure and support,Computer operator,1094,1580.19,2169.18,2845.47
+2025,BA,infrastructure and support,Computer support analyst,2025,2404.64,3567.87,5598.21
+2025,BA,infrastructure and support,Help desk technician,2516,1769.65,2190.51,2953.67
+2025,BA,infrastructure and support,Network administrator,119,2526.71,3855.39,6272.31
+2025,BA,infrastructure and support,Network analyst,880,2822.68,4110.63,6641.43
+2025,BA,infrastructure and support,Operating systems administrator,175,2958.31,6493.94,12779.19
+2025,BA,infrastructure and support,all,6960,1966.17,2706.52,4328.89
+2025,BA,management,IT production manager,175,5081.45,8976.93,15546.71
+2025,BA,management,IT project manager,253,5145.01,9202.16,17466.92
+2025,BA,management,IT technical support manager,333,3579.12,5116.33,8306.93
+2025,BA,management,Network manager,196,3561.56,6857.31,13965.53
+2025,BA,management,Systems development manager,180,6317.49,9906.55,14381.93
+2025,BA,management,all,1187,4200.04,7667.14,13532.59
+2025,BA,security,Information security administrator,154,3786.33,5429.31,10549.27
+2025,BA,security,all,154,3786.33,5429.31,10549.27
+2025,BR,data,Applied statistician,336,4674.57,7807.26,15086.24
+2025,BR,data,Data scientist,2805,6595.58,10501.00,15614.53
+2025,BR,data,Database administrator,9137,6345.58,10569.96,15527.90
+2025,BR,data,Statistician,3466,6399.17,9993.08,16081.67
+2025,BR,data,Theoretical statistician,118,5552.99,7705.25,10339.42
+2025,BR,data,all,15862,6342.88,10359.07,15614.53
+2025,BR,development,Application engineer,11825,9615.61,14880.95,22994.49
+2025,BR,development,Computer equipment engineer,812,9467.44,13651.77,20623.59
+2025,BR,development,IT solutions architect,6832,11923.03,16349.44,21155.24
+2025,BR,development,IT test analyst,13379,4476.16,6619.43,9387.33
+2025,BR,development,Information systems programmer,81899,3643.39,6013.90,9848.42
+2025,BR,development,Internet programmer,4646,3030.89,4741.38,7974.34
+2025,BR,development,Multimedia programmer,1897,3122.91,5195.14,9060.26
+2025,BR,development,Operating systems engineer,12398,9548.13,15310.63,23389.86
+2025,BR,development,Systems development analyst,274471,6078.93,9938.13,14917.63
+2025,BR,development,all,408159,5340.03,9150.78,14339.43
+2025,BR,infrastructure and support,Automation systems analyst,10641,4368.29,6998.24,10779.79
+2025,BR,infrastructure and support,Computer operator,24647,2045.15,2585.28,3526.74
+2025,BR,infrastructure and support,Computer support analyst,105133,2983.08,4372.07,7091.47
+2025,BR,infrastructure and support,Help desk technician,77776,2186.03,2755.42,3694.69
+2025,BR,infrastructure and support,Network administrator,6499,3919.12,6439.38,11403.83
+2025,BR,infrastructure and support,Network analyst,49235,3860.73,6011.86,9897.99
+2025,BR,infrastructure and support,Operating systems administrator,9789,5238.86,10405.91,16996.96
+2025,BR,infrastructure and support,all,283720,2602.42,3861.80,6748.22
+2025,BR,management,IT director,3751,25008.37,40114.46,56286.78
+2025,BR,management,IT production manager,8119,9407.67,17243.36,24815.44
+2025,BR,management,IT project manager,28597,10365.48,15526.23,22276.74
+2025,BR,management,IT security manager,2191,14365.60,20364.06,27295.92
+2025,BR,management,IT technical support manager,11289,5391.12,9687.25,17696.46
+2025,BR,management,Network manager,8394,7286.98,14573.56,22453.32
+2025,BR,management,Systems development manager,19925,15345.96,20819.37,27245.86
+2025,BR,management,all,82266,9971.94,17044.95,24834.23
+2025,BR,security,Information security administrator,14585,5848.85,9426.28,15273.09
+2025,BR,security,all,14585,5848.85,9426.28,15273.09
+2025,CE,data,Data scientist,34,5070.91,7003.66,8515.02
+2025,CE,data,Database administrator,157,6457.98,12801.24,14814.03
+2025,CE,data,Statistician,41,3525.97,4334.95,8442.03
+2025,CE,data,all,244,4674.51,8764.33,14322.72
+2025,CE,development,Application engineer,132,11665.24,17661.43,20587.45
+2025,CE,development,IT solutions architect,150,11678.20,14590.34,18958.10
+2025,CE,development,IT test analyst,130,3619.65,6675.42,9625.54
+2025,CE,development,Information systems programmer,1943,2602.42,4333.14,6452.07
+2025,CE,development,Internet programmer,74,2307.25,3228.90,5028.20
+2025,CE,development,Multimedia programmer,52,2927.14,4163.87,5171.54
+2025,CE,development,Operating systems engineer,52,13161.49,15860.52,19358.96
+2025,CE,development,Systems development analyst,4315,4877.55,8327.75,12565.94
+2025,CE,development,all,6855,3863.03,6905.27,11449.90
+2025,CE,infrastructure and support,Automation systems analyst,253,3088.01,4015.91,5464.80
+2025,CE,infrastructure and support,Computer operator,1270,1731.35,2148.37,2635.90
+2025,CE,infrastructure and support,Computer support analyst,1900,2413.36,3687.38,6134.73
+2025,CE,infrastructure and support,Help desk technician,3511,1925.55,2484.23,3492.55
+2025,CE,infrastructure and support,Network administrator,162,3565.79,6248.39,7212.28
+2025,CE,infrastructure and support,Network analyst,1296,2709.16,3932.49,6631.20
+2025,CE,infrastructure and support,Operating systems administrator,106,2532.09,5455.99,10820.12
+2025,CE,infrastructure and support,all,8498,2054.25,2874.94,4192.47
+2025,CE,management,IT director,36,7101.39,29997.22,48420.12
+2025,CE,management,IT production manager,149,6004.31,10365.64,16239.11
+2025,CE,management,IT project manager,464,7860.58,12433.53,16046.97
+2025,CE,management,IT security manager,35,4699.79,16904.65,21624.56
+2025,CE,management,IT technical support manager,226,3213.23,4861.30,8401.98
+2025,CE,management,Network manager,162,4401.31,7572.09,12945.68
+2025,CE,management,Systems development manager,213,7581.39,14376.82,21086.48
+2025,CE,management,all,1285,5357.79,10305.59,16427.44
+2025,CE,security,Information security administrator,272,5331.50,7259.21,11227.64
+2025,CE,security,all,272,5331.50,7259.21,11227.64
+2025,DF,data,Data scientist,86,6346.50,10835.38,14779.86
+2025,DF,data,Database administrator,607,7466.56,10582.44,14046.30
+2025,DF,data,Statistician,156,8231.30,10091.02,11212.25
+2025,DF,data,all,855,7483.11,10091.02,13915.68
+2025,DF,development,Application engineer,214,8962.98,13187.62,17351.89
+2025,DF,development,IT solutions architect,605,12491.62,16283.45,19870.59
+2025,DF,development,IT test analyst,1113,5627.79,7878.90,10258.50
+2025,DF,development,Information systems programmer,3149,4999.83,8003.54,11450.65
+2025,DF,development,Internet programmer,77,3919.20,5799.77,8563.36
+2025,DF,development,Multimedia programmer,60,4778.85,11085.48,11882.82
+2025,DF,development,Operating systems engineer,191,11216.31,14416.56,17787.14
+2025,DF,development,Systems development analyst,11136,7278.80,10587.78,14937.48
+2025,DF,development,all,16562,6663.47,10159.29,14410.60
+2025,DF,infrastructure and support,Automation systems analyst,170,4629.50,6650.02,9994.20
+2025,DF,infrastructure and support,Computer operator,734,2094.07,2914.71,4297.82
+2025,DF,infrastructure and support,Computer support analyst,3284,3189.69,5209.36,9142.38
+2025,DF,infrastructure and support,Help desk technician,2754,2045.75,2660.47,3682.75
+2025,DF,infrastructure and support,Network administrator,209,6245.81,10634.11,21176.47
+2025,DF,infrastructure and support,Network analyst,1836,4327.50,7240.75,11468.54
+2025,DF,infrastructure and support,Operating systems administrator,352,7019.20,9827.86,13388.34
+2025,DF,infrastructure and support,all,9339,2602.42,4322.19,8338.04
+2025,DF,management,IT director,71,12551.28,27955.69,46935.16
+2025,DF,management,IT production manager,199,10496.91,14959.08,18663.36
+2025,DF,management,IT project manager,1128,8162.47,11775.46,15747.88
+2025,DF,management,IT security manager,52,15366.53,18656.17,23243.09
+2025,DF,management,IT technical support manager,287,5646.95,9377.27,14233.07
+2025,DF,management,Network manager,219,6420.80,13515.07,20965.96
+2025,DF,management,Systems development manager,229,12731.04,17696.46,23838.32
+2025,DF,management,all,2185,8020.65,12641.24,18120.43
+2025,DF,security,Information security administrator,621,5178.11,7824.10,11872.04
+2025,DF,security,all,621,5178.11,7824.10,11872.04
+2025,ES,data,Data scientist,49,10192.92,14573.56,18737.43
+2025,ES,data,Database administrator,86,4516.37,8104.57,17009.43
+2025,ES,data,all,155,4839.75,10542.69,16704.59
+2025,ES,development,Application engineer,61,8766.22,13686.48,16905.15
+2025,ES,development,IT solutions architect,104,10769.39,15081.51,17570.83
+2025,ES,development,IT test analyst,130,3567.94,4960.43,8036.58
+2025,ES,development,Information systems programmer,1322,3314.70,5142.98,7903.03
+2025,ES,development,Internet programmer,67,2420.63,4408.50,7990.78
+2025,ES,development,Operating systems engineer,88,13289.83,16353.80,16353.80
+2025,ES,development,Systems development analyst,3445,5822.85,8851.14,13504.05
+2025,ES,development,all,5228,4744.46,7905.19,12200.66
+2025,ES,infrastructure and support,Automation systems analyst,188,4380.25,6939.55,10566.96
+2025,ES,infrastructure and support,Computer operator,521,1871.12,2145.81,3089.59
+2025,ES,infrastructure and support,Computer support analyst,1292,2728.13,3802.06,5483.79
+2025,ES,infrastructure and support,Help desk technician,1674,2141.49,2699.81,3527.52
+2025,ES,infrastructure and support,Network administrator,116,4353.59,6472.14,10268.64
+2025,ES,infrastructure and support,Network analyst,732,3694.18,5082.86,7940.05
+2025,ES,infrastructure and support,Operating systems administrator,125,2890.56,4684.36,7903.03
+2025,ES,infrastructure and support,all,4648,2394.23,3319.58,5181.22
+2025,ES,management,IT director,30,12412.62,27116.69,40080.22
+2025,ES,management,IT production manager,101,9867.13,14528.02,20473.72
+2025,ES,management,IT project manager,283,9231.44,12850.30,16833.33
+2025,ES,management,IT security manager,30,9532.05,17284.39,19991.45
+2025,ES,management,IT technical support manager,186,4240.09,6771.44,10516.05
+2025,ES,management,Network manager,118,5088.93,9251.90,17613.13
+2025,ES,management,Systems development manager,147,9056.86,14822.63,23096.21
+2025,ES,management,all,895,6947.28,12053.58,18666.31
+2025,ES,security,Information security administrator,296,4978.36,7945.57,11429.83
+2025,ES,security,all,296,4978.36,7945.57,11429.83
+2025,GO,data,Data scientist,32,6556.63,10195.77,15575.14
+2025,GO,data,Database administrator,116,4032.09,6183.23,10263.20
+2025,GO,data,all,191,4174.52,6044.69,10215.74
+2025,GO,development,Application engineer,31,4852.92,11354.88,18577.64
+2025,GO,development,IT solutions architect,41,10133.84,14934.64,17916.79
+2025,GO,development,IT test analyst,133,3665.07,4729.95,6795.42
+2025,GO,development,Information systems programmer,1331,2914.71,4508.87,7241.84
+2025,GO,development,Internet programmer,102,2689.26,3703.20,5685.55
+2025,GO,development,Multimedia programmer,45,2559.86,3643.39,5204.84
+2025,GO,development,Operating systems engineer,47,7080.39,10891.63,13618.28
+2025,GO,development,Systems development analyst,2404,4006.88,6245.81,10104.63
+2025,GO,development,all,4135,3500.20,5524.48,9050.31
+2025,GO,infrastructure and support,Automation systems analyst,210,3754.52,5864.69,8889.05
+2025,GO,infrastructure and support,Computer operator,506,1973.43,2512.18,3207.41
+2025,GO,infrastructure and support,Computer support analyst,1822,2706.52,3927.68,5624.10
+2025,GO,infrastructure and support,Help desk technician,2152,1996.55,2467.26,3269.89
+2025,GO,infrastructure and support,Network administrator,128,3540.48,5462.99,9193.68
+2025,GO,infrastructure and support,Network analyst,775,3158.26,4612.10,6658.90
+2025,GO,infrastructure and support,Operating systems administrator,142,3376.64,5565.54,12944.32
+2025,GO,infrastructure and support,all,5735,2252.33,3160.38,4854.02
+2025,GO,management,IT production manager,143,6269.95,10009.34,17321.79
+2025,GO,management,IT project manager,374,7157.11,10414.37,15010.77
+2025,GO,management,IT technical support manager,235,3912.44,6712.65,9659.35
+2025,GO,management,Network manager,165,5009.14,7674.44,13426.02
+2025,GO,management,Systems development manager,119,5642.89,11076.19,20225.98
+2025,GO,management,all,1083,5462.63,8970.10,14651.32
+2025,GO,security,Information security administrator,77,4997.58,7975.44,11439.20
+2025,GO,security,all,77,4997.58,7975.44,11439.20
+2025,MA,data,Statistician,30,8985.03,8985.03,8985.03
+2025,MA,data,all,65,5689.85,8296.74,8985.03
+2025,MA,development,Information systems programmer,364,1896.23,3106.92,6277.03
+2025,MA,development,Internet programmer,34,2054.25,2484.83,2932.09
+2025,MA,development,Systems development analyst,414,3057.74,4610.55,8093.79
+2025,MA,development,all,849,2281.78,4077.85,7366.93
+2025,MA,infrastructure and support,Automation systems analyst,61,4808.30,7763.51,12179.33
+2025,MA,infrastructure and support,Computer operator,454,1767.21,2133.83,2566.99
+2025,MA,infrastructure and support,Computer support analyst,306,2081.94,2743.74,4118.73
+2025,MA,infrastructure and support,Help desk technician,615,1860.52,2283.03,3057.10
+2025,MA,infrastructure and support,Network administrator,38,3253.37,4382.64,6205.07
+2025,MA,infrastructure and support,Network analyst,224,2939.11,3890.54,5998.61
+2025,MA,infrastructure and support,Operating systems administrator,48,2493.92,4757.53,11182.99
+2025,MA,infrastructure and support,all,1746,1948.07,2503.01,3707.83
+2025,MA,management,IT project manager,60,3122.91,4455.65,9515.64
+2025,MA,management,IT technical support manager,63,3068.36,4491.22,6623.96
+2025,MA,management,Network manager,49,3218.33,4708.27,7947.82
+2025,MA,management,Systems development manager,41,6474.82,13532.59,17691.79
+2025,MA,management,all,257,3467.88,5584.53,10409.68
+2025,MG,data,Applied statistician,31,4163.87,6825.63,9585.19
+2025,MG,data,Data scientist,256,5410.20,8295.85,12380.98
+2025,MG,data,Database administrator,681,6175.99,10409.68,14418.25
+2025,MG,data,Statistician,136,4430.42,6595.20,10452.55
+2025,MG,data,all,1110,5526.81,9143.07,13679.28
+2025,MG,development,Application engineer,986,9582.27,14158.47,33546.08
+2025,MG,development,Computer equipment engineer,65,6992.13,10570.91,13935.28
+2025,MG,development,IT solutions architect,518,9857.03,14576.68,19084.89
+2025,MG,development,IT test analyst,1272,4233.03,5713.21,8189.92
+2025,MG,development,Information systems programmer,6158,3122.91,4942.92,8327.75
+2025,MG,development,Internet programmer,352,2561.94,3904.23,6357.60
+2025,MG,development,Multimedia programmer,130,2492.73,3512.47,6292.18
+2025,MG,development,Operating systems engineer,806,5204.84,10751.04,17158.53
+2025,MG,development,Systems development analyst,24183,5204.84,8327.75,12488.03
+2025,MG,development,all,34470,4617.09,7730.76,12106.58
+2025,MG,infrastructure and support,Automation systems analyst,1499,4480.59,7863.88,12133.47
+2025,MG,infrastructure and support,Computer operator,2079,2000.52,2544.22,3459.33
+2025,MG,infrastructure and support,Computer support analyst,9337,2726.32,3907.63,6062.51
+2025,MG,infrastructure and support,Help desk technician,6798,2172.93,2657.64,3541.80
+2025,MG,infrastructure and support,Network administrator,480,3743.12,5640.26,9093.88
+2025,MG,infrastructure and support,Network analyst,4607,3643.39,5405.91,8327.75
+2025,MG,infrastructure and support,Operating systems administrator,819,4340.63,7392.96,13391.31
+2025,MG,infrastructure and support,all,25619,2502.07,3658.48,6083.12
+2025,MG,management,IT director,232,11764.12,32014.92,47192.64
+2025,MG,management,IT production manager,903,6502.57,15815.41,22572.37
+2025,MG,management,IT project manager,2314,9075.89,13077.16,18402.34
+2025,MG,management,IT security manager,129,10930.17,16561.81,23823.92
+2025,MG,management,IT technical support manager,1004,4579.40,7413.13,12693.89
+2025,MG,management,Network manager,677,5669.11,10803.17,18412.20
+2025,MG,management,Systems development manager,1292,11699.87,18010.62,23622.17
+2025,MG,management,all,6551,7485.72,13351.69,20469.01
+2025,MG,security,Information security administrator,834,5194.47,7654.87,11833.79
+2025,MG,security,all,834,5194.47,7654.87,11833.79
+2025,MS,data,all,43,4336.10,8925.58,13366.89
+2025,MS,development,IT test analyst,39,3081.92,4100.67,8078.17
+2025,MS,development,Information systems programmer,533,2638.86,3958.42,5634.76
+2025,MS,development,Internet programmer,31,2762.80,3649.58,4914.06
+2025,MS,development,Systems development analyst,1012,4593.68,7027.58,10904.16
+2025,MS,development,all,1646,3691.31,5634.76,9233.94
+2025,MS,infrastructure and support,Automation systems analyst,62,4639.08,7598.41,12738.35
+2025,MS,infrastructure and support,Computer operator,505,1847.48,2141.30,2672.95
+2025,MS,infrastructure and support,Computer support analyst,741,2628.25,3707.77,5308.87
+2025,MS,infrastructure and support,Help desk technician,808,2102.70,2695.07,3362.92
+2025,MS,infrastructure and support,Network administrator,66,4881.32,6537.31,8995.26
+2025,MS,infrastructure and support,Network analyst,242,3725.31,4911.63,7523.10
+2025,MS,infrastructure and support,Operating systems administrator,48,3957.18,7213.63,9008.44
+2025,MS,infrastructure and support,all,2472,2197.29,2962.07,4614.00
+2025,MS,management,IT production manager,43,4289.05,6926.56,10079.18
+2025,MS,management,IT project manager,80,6537.80,9978.83,16870.36
+2025,MS,management,IT technical support manager,95,5134.48,7284.94,10611.96
+2025,MS,management,Network manager,47,5180.55,8241.36,10656.30
+2025,MS,management,Systems development manager,38,6847.29,9042.07,17699.72
+2025,MS,management,all,317,5413.45,8511.95,13398.38
+2025,MT,data,Database administrator,32,6001.99,8646.08,12346.27
+2025,MT,data,all,69,5425.50,8216.36,12340.72
+2025,MT,development,IT test analyst,43,2780.30,3851.81,5155.30
+2025,MT,development,Information systems programmer,486,2767.24,4028.07,6117.36
+2025,MT,development,Internet programmer,53,2855.38,3331.10,4476.16
+2025,MT,development,Systems development analyst,1364,4714.90,8249.62,13197.10
+2025,MT,development,all,1993,3847.69,6248.18,11505.30
+2025,MT,infrastructure and support,Automation systems analyst,80,3829.93,7849.77,12126.35
+2025,MT,infrastructure and support,Computer operator,276,2167.46,2645.34,3402.94
+2025,MT,infrastructure and support,Computer support analyst,1218,2929.98,4346.27,5255.91
+2025,MT,infrastructure and support,Help desk technician,1266,2290.45,3012.08,3853.81
+2025,MT,infrastructure and support,Network administrator,59,3912.84,5875.89,8154.76
+2025,MT,infrastructure and support,Network analyst,512,3348.59,5101.00,7881.40
+2025,MT,infrastructure and support,Operating systems administrator,57,3901.86,4882.79,9117.26
+2025,MT,infrastructure and support,all,3468,2561.52,3592.75,4987.56
+2025,MT,management,IT production manager,75,7246.59,9401.82,15334.44
+2025,MT,management,IT project manager,100,7695.06,12126.27,16578.63
+2025,MT,management,IT technical support manager,130,4183.18,7254.22,11147.42
+2025,MT,management,Network manager,85,5505.81,9224.60,12453.69
+2025,MT,management,Systems development manager,55,8186.24,10132.05,14691.89
+2025,MT,management,all,467,5971.08,9050.18,14210.25
+2025,MT,security,Information security administrator,40,4134.64,7587.14,12616.25
+2025,MT,security,all,40,4134.64,7587.14,12616.25
+2025,PA,data,Database administrator,59,3086.57,5789.02,10005.99
+2025,PA,data,all,90,3351.94,5309.71,10146.33
+2025,PA,development,Information systems programmer,384,2220.25,3392.90,5746.19
+2025,PA,development,Multimedia programmer,32,1841.91,2100.41,2788.94
+2025,PA,development,Systems development analyst,1193,3844.48,6470.55,11981.23
+2025,PA,development,all,1696,3142.11,5322.37,10520.55
+2025,PA,infrastructure and support,Automation systems analyst,99,4685.40,9076.88,13533.21
+2025,PA,infrastructure and support,Computer operator,671,1627.30,1852.92,2486.45
+2025,PA,infrastructure and support,Computer support analyst,1133,2202.40,3213.62,5512.36
+2025,PA,infrastructure and support,Help desk technician,1276,1870.29,2351.58,2986.56
+2025,PA,infrastructure and support,Network administrator,84,2889.00,4387.74,6907.78
+2025,PA,infrastructure and support,Network analyst,388,2931.89,4683.49,6757.03
+2025,PA,infrastructure and support,Operating systems administrator,70,3970.27,7943.65,18075.70
+2025,PA,infrastructure and support,all,3721,1924.92,2613.27,4230.34
+2025,PA,management,IT production manager,50,5353.06,7854.12,14536.92
+2025,PA,management,IT project manager,107,5191.31,7286.78,12590.65
+2025,PA,management,IT technical support manager,121,3713.62,5665.54,9723.57
+2025,PA,management,Network manager,104,2936.78,4803.09,11156.94
+2025,PA,management,Systems development manager,37,6003.91,13788.83,17926.28
+2025,PA,management,all,434,3932.10,6835.35,12488.73
+2025,PA,security,Information security administrator,31,5478.93,8180.47,12978.14
+2025,PA,security,all,31,5478.93,8180.47,12978.14
+2025,PB,data,Database administrator,43,3435.36,4277.45,5940.31
+2025,PB,data,all,67,3787.01,5773.74,10582.44
+2025,PB,development,Application engineer,50,4576.20,6423.15,10434.79
+2025,PB,development,IT test analyst,142,3501.48,5234.16,7312.49
+2025,PB,development,Information systems programmer,572,2402.03,3860.46,5897.59
+2025,PB,development,Operating systems engineer,52,9184.23,15201.90,20531.29
+2025,PB,development,Systems development analyst,1456,4626.41,7383.27,11400.80
+2025,PB,development,all,2306,3709.30,6032.28,10582.44
+2025,PB,infrastructure and support,Automation systems analyst,91,2736.61,3528.56,7065.74
+2025,PB,infrastructure and support,Computer operator,422,1699.90,2096.71,2597.87
+2025,PB,infrastructure and support,Computer support analyst,559,2431.79,3191.79,4588.57
+2025,PB,infrastructure and support,Help desk technician,628,1778.05,2204.25,2866.78
+2025,PB,infrastructure and support,Network administrator,75,3245.18,4380.83,5439.55
+2025,PB,infrastructure and support,Network analyst,254,2296.74,3387.55,5063.39
+2025,PB,infrastructure and support,Operating systems administrator,93,3273.74,5406.77,7984.62
+2025,PB,infrastructure and support,all,2122,1986.45,2608.24,3872.68
+2025,PB,management,IT production manager,44,5776.32,10549.44,13220.04
+2025,PB,management,IT project manager,121,8769.32,11581.98,18588.64
+2025,PB,management,IT technical support manager,100,3158.77,4821.41,7535.46
+2025,PB,management,Network manager,42,3632.80,5365.88,8113.00
+2025,PB,management,Systems development manager,48,5046.72,11935.59,19875.36
+2025,PB,management,all,372,4552.00,8270.52,14210.09
+2025,PE,data,Data scientist,65,5426.57,7553.27,13153.68
+2025,PE,data,Database administrator,96,4042.13,7093.81,12815.19
+2025,PE,data,all,181,4730.82,7145.12,11783.95
+2025,PE,development,Application engineer,934,7280.57,10621.18,15112.03
+2025,PE,development,Computer equipment engineer,48,7853.40,8586.55,13498.37
+2025,PE,development,IT solutions architect,206,9629.67,12451.00,15620.13
+2025,PE,development,IT test analyst,437,3836.49,5581.29,8281.90
+2025,PE,development,Information systems programmer,1801,2885.09,4500.60,8820.38
+2025,PE,development,Internet programmer,85,2440.07,3876.41,4768.51
+2025,PE,development,Multimedia programmer,71,5269.96,7950.30,11067.93
+2025,PE,development,Operating systems engineer,239,5476.45,8252.65,10711.47
+2025,PE,development,Systems development analyst,6427,4579.51,7517.56,11981.23
+2025,PE,development,all,10248,4251.84,7286.78,11814.17
+2025,PE,infrastructure and support,Automation systems analyst,236,2583.09,4174.96,6877.15
+2025,PE,infrastructure and support,Computer operator,690,1837.20,2403.68,3179.34
+2025,PE,infrastructure and support,Computer support analyst,1899,2676.63,3533.82,5113.72
+2025,PE,infrastructure and support,Help desk technician,2501,1888.15,2359.57,3114.28
+2025,PE,infrastructure and support,Network administrator,186,2990.88,4848.74,8978.31
+2025,PE,infrastructure and support,Network analyst,1005,3043.39,4472.03,6879.43
+2025,PE,infrastructure and support,Operating systems administrator,256,3434.68,5168.35,9105.73
+2025,PE,infrastructure and support,all,6773,2186.85,3015.06,4531.78
+2025,PE,management,IT director,43,8134.99,21964.44,38313.60
+2025,PE,management,IT production manager,179,6320.48,12588.07,17082.18
+2025,PE,management,IT project manager,552,7417.31,11221.97,15905.64
+2025,PE,management,IT security manager,35,9856.29,15860.76,26393.56
+2025,PE,management,IT technical support manager,340,3789.21,6217.54,10351.15
+2025,PE,management,Network manager,175,4194.80,8379.80,14194.94
+2025,PE,management,Systems development manager,265,10431.55,16863.47,21378.28
+2025,PE,management,all,1589,5936.86,10673.52,17115.99
+2025,PE,security,Information security administrator,372,4320.70,7110.55,10950.63
+2025,PE,security,all,372,4320.70,7110.55,10950.63
+2025,PI,data,all,40,1800.69,2329.71,3548.05
+2025,PI,development,Information systems programmer,229,2261.80,3018.81,4841.69
+2025,PI,development,Systems development analyst,326,3160.46,4749.03,9117.23
+2025,PI,development,all,618,2593.41,3973.96,7856.20
+2025,PI,infrastructure and support,Computer operator,639,1701.55,2102.87,2343.25
+2025,PI,infrastructure and support,Computer support analyst,315,1980.68,2687.16,4233.75
+2025,PI,infrastructure and support,Help desk technician,520,1896.23,2448.33,3022.97
+2025,PI,infrastructure and support,Network administrator,130,2867.98,2867.98,3724.17
+2025,PI,infrastructure and support,Network analyst,165,2203.18,3287.05,4701.50
+2025,PI,infrastructure and support,all,1797,1902.22,2343.25,3022.97
+2025,PI,management,IT technical support manager,57,3285.30,4424.53,8300.53
+2025,PI,management,Systems development manager,45,6709.59,17697.75,23272.19
+2025,PI,management,all,183,3955.68,6242.12,15018.41
+2025,PR,data,Data scientist,104,4382.27,8498.21,13280.29
+2025,PR,data,Database administrator,302,6236.29,9352.84,13680.48
+2025,PR,data,Statistician,127,4115.76,5935.60,9944.37
+2025,PR,data,all,551,4908.33,8327.75,12820.47
+2025,PR,development,Application engineer,237,7905.36,10968.83,14930.29
+2025,PR,development,Computer equipment engineer,38,8976.78,12539.81,14079.22
+2025,PR,development,IT solutions architect,189,8285.51,13068.27,19018.76
+2025,PR,development,IT test analyst,545,3361.68,4593.69,6500.44
+2025,PR,development,Information systems programmer,6096,3394.97,4955.31,7795.17
+2025,PR,development,Internet programmer,510,3134.61,4874.73,7495.91
+2025,PR,development,Multimedia programmer,120,3073.52,4714.41,9313.69
+2025,PR,development,Operating systems engineer,398,9711.34,13802.40,17150.04
+2025,PR,development,Systems development analyst,16754,5536.39,9228.14,14277.95
+2025,PR,development,all,24887,4590.67,7679.22,12749.72
+2025,PR,infrastructure and support,Automation systems analyst,699,4605.94,6713.76,9659.37
+2025,PR,infrastructure and support,Computer operator,1131,2188.83,2684.23,3500.10
+2025,PR,infrastructure and support,Computer support analyst,6406,2846.99,4066.32,6297.81
+2025,PR,infrastructure and support,Help desk technician,4868,2240.00,2816.60,3660.26
+2025,PR,infrastructure and support,Network administrator,417,3228.54,4768.22,8050.80
+2025,PR,infrastructure and support,Network analyst,2753,3647.21,5265.14,7925.93
+2025,PR,infrastructure and support,Operating systems administrator,442,4416.86,8027.74,15671.92
+2025,PR,infrastructure and support,all,16716,2604.37,3669.93,5898.50
+2025,PR,management,IT director,118,12033.67,33176.65,46237.55
+2025,PR,management,IT production manager,411,7256.64,13516.15,20211.33
+2025,PR,management,IT project manager,1189,8497.43,12889.52,18884.23
+2025,PR,management,IT security manager,75,10581.92,16580.55,23008.32
+2025,PR,management,IT technical support manager,623,5562.17,8566.29,13778.64
+2025,PR,management,Network manager,402,6096.85,11142.55,18212.52
+2025,PR,management,Systems development manager,1232,14904.08,19751.86,24216.10
+2025,PR,management,all,4050,8574.44,14671.78,21248.39
+2025,PR,security,Information security administrator,490,4806.77,8369.39,12854.17
+2025,PR,security,all,490,4806.77,8369.39,12854.17
+2025,RJ,data,Data scientist,295,6272.58,9681.01,13117.11
+2025,RJ,data,Database administrator,528,5606.09,9064.41,14373.06
+2025,RJ,data,Statistician,270,5997.98,9442.44,15196.91
+2025,RJ,data,all,1114,5970.84,9442.44,14162.70
+2025,RJ,development,Application engineer,543,7273.71,10138.31,15094.36
+2025,RJ,development,Computer equipment engineer,36,14452.50,19727.68,25912.42
+2025,RJ,development,IT solutions architect,417,12260.66,15032.26,18921.61
+2025,RJ,development,IT test analyst,554,4215.11,6574.64,8848.13
+2025,RJ,development,Information systems programmer,4471,3413.46,5729.07,10143.64
+2025,RJ,development,Internet programmer,317,2927.52,4450.86,8501.92
+2025,RJ,development,Multimedia programmer,91,3007.38,4680.13,8569.06
+2025,RJ,development,Operating systems engineer,349,9796.15,15169.26,20507.08
+2025,RJ,development,Systems development analyst,20467,6372.59,10419.58,15823.27
+2025,RJ,development,all,27245,5608.28,9608.14,14974.09
+2025,RJ,infrastructure and support,Automation systems analyst,1003,5573.85,8402.13,11488.68
+2025,RJ,infrastructure and support,Computer operator,2488,2007.29,2570.37,3506.60
+2025,RJ,infrastructure and support,Computer support analyst,6571,3105.95,4684.36,8069.16
+2025,RJ,infrastructure and support,Help desk technician,6620,2057.75,2584.80,3512.86
+2025,RJ,infrastructure and support,Network administrator,513,4044.64,6031.64,11200.26
+2025,RJ,infrastructure and support,Network analyst,4687,3906.64,6258.01,10086.44
+2025,RJ,infrastructure and support,Operating systems administrator,648,6509.59,11616.76,17045.20
+2025,RJ,infrastructure and support,all,22530,2522.31,3857.89,7359.75
+2025,RJ,management,IT director,278,22457.90,33143.70,51017.08
+2025,RJ,management,IT production manager,674,11052.64,18356.45,25650.33
+2025,RJ,management,IT project manager,1809,9904.67,15393.33,23198.80
+2025,RJ,management,IT security manager,159,15722.73,21191.00,27656.70
+2025,RJ,management,IT technical support manager,702,5659.66,11665.10,19077.86
+2025,RJ,management,Network manager,724,6875.76,15372.55,22652.53
+2025,RJ,management,Systems development manager,1008,13899.16,19320.21,24642.46
+2025,RJ,management,all,5354,9924.48,17175.98,24438.52
+2025,RJ,security,Information security administrator,990,5476.95,8784.22,13246.63
+2025,RJ,security,all,990,5476.95,8784.22,13246.63
+2025,RN,data,all,62,3384.33,4636.52,7725.93
+2025,RN,development,IT test analyst,32,1965.39,2700.38,3679.10
+2025,RN,development,Information systems programmer,461,2399.78,3643.39,4857.85
+2025,RN,development,Systems development analyst,802,3786.23,6555.74,11843.82
+2025,RN,development,all,1372,3060.45,4692.62,10004.77
+2025,RN,infrastructure and support,Automation systems analyst,41,3093.84,4734.72,6549.74
+2025,RN,infrastructure and support,Computer operator,233,1629.12,2056.03,2702.13
+2025,RN,infrastructure and support,Computer support analyst,394,2102.47,2847.54,4031.92
+2025,RN,infrastructure and support,Help desk technician,708,1794.01,2125.47,2865.23
+2025,RN,infrastructure and support,Network administrator,46,3819.63,5051.08,6744.86
+2025,RN,infrastructure and support,Network analyst,210,2394.80,3595.33,5560.10
+2025,RN,infrastructure and support,Operating systems administrator,52,4611.10,7090.09,9236.69
+2025,RN,infrastructure and support,all,1684,1874.92,2467.91,3654.50
+2025,RN,management,IT project manager,60,4684.63,9735.30,14682.66
+2025,RN,management,IT technical support manager,94,3040.49,4832.47,8025.81
+2025,RN,management,Network manager,34,4432.05,6971.32,8716.28
+2025,RN,management,Systems development manager,34,5106.03,7222.66,12441.80
+2025,RN,management,all,260,3946.63,6721.89,10783.20
+2025,RO,development,Information systems programmer,173,2062.05,3122.91,5204.84
+2025,RO,development,Systems development analyst,178,3178.12,5178.18,7702.62
+2025,RO,development,all,374,2579.07,3949.80,6835.94
+2025,RO,infrastructure and support,Computer operator,121,1873.74,2342.18,3240.97
+2025,RO,infrastructure and support,Computer support analyst,309,1996.60,2732.53,4352.68
+2025,RO,infrastructure and support,Help desk technician,338,1871.43,2257.51,2931.22
+2025,RO,infrastructure and support,Network analyst,132,2648.00,3856.62,6278.77
+2025,RO,infrastructure and support,all,947,1966.47,2601.43,3984.91
+2025,RO,management,IT technical support manager,57,3091.94,4189.64,5680.34
+2025,RO,management,Network manager,47,3518.31,5181.71,9027.63
+2025,RO,management,all,184,3587.02,5490.75,10053.26
+2025,RO,security,Information security administrator,34,5314.71,6794.57,9819.93
+2025,RO,security,all,34,5314.71,6794.57,9819.93
+2025,RR,development,Systems development analyst,67,2038.57,3091.68,4896.97
+2025,RR,development,all,98,2081.94,2972.77,4807.68
+2025,RR,infrastructure and support,Computer support analyst,40,1625.12,2763.85,3999.87
+2025,RR,infrastructure and support,Help desk technician,68,1830.69,2183.80,2883.84
+2025,RR,infrastructure and support,all,153,1910.64,2602.42,3622.87
+2025,RR,management,all,32,3931.50,5802.46,9608.23
+2025,RS,data,Data scientist,101,4884.65,7786.44,13494.66
+2025,RS,data,Database administrator,421,6691.81,11421.65,18015.83
+2025,RS,data,Statistician,406,6938.35,9394.11,12994.13
+2025,RS,data,all,968,6418.06,9851.73,15287.12
+2025,RS,development,Application engineer,354,9141.44,13743.40,19706.71
+2025,RS,development,Computer equipment engineer,32,8023.61,12586.66,17830.55
+2025,RS,development,IT solutions architect,243,9991.32,14619.37,21572.00
+2025,RS,development,IT test analyst,1037,4631.99,6823.93,10237.80
+2025,RS,development,Information systems programmer,9760,3892.62,6314.82,9690.14
+2025,RS,development,Internet programmer,474,3325.30,5100.57,7530.42
+2025,RS,development,Multimedia programmer,123,3593.28,5456.09,8517.57
+2025,RS,development,Operating systems engineer,481,7630.04,12233.95,19303.78
+2025,RS,development,Systems development analyst,14745,7097.91,11481.78,17574.60
+2025,RS,development,all,27249,5221.00,8983.59,14326.70
+2025,RS,infrastructure and support,Automation systems analyst,680,4216.39,6357.73,9259.06
+2025,RS,infrastructure and support,Computer operator,1727,2413.50,3177.34,5305.79
+2025,RS,infrastructure and support,Computer support analyst,6965,3140.98,4609.33,8283.60
+2025,RS,infrastructure and support,Help desk technician,5620,2366.82,2918.41,3872.06
+2025,RS,infrastructure and support,Network administrator,328,3859.20,5670.43,9890.27
+2025,RS,infrastructure and support,Network analyst,2377,3932.82,6042.50,8806.32
+2025,RS,infrastructure and support,Operating systems administrator,734,6042.07,12415.75,18016.45
+2025,RS,infrastructure and support,all,18431,2760.75,4005.98,6903.57
+2025,RS,management,IT director,156,17264.98,45283.16,63232.02
+2025,RS,management,IT production manager,355,9787.98,17907.05,26708.74
+2025,RS,management,IT project manager,1302,9259.05,14063.40,20747.96
+2025,RS,management,IT security manager,57,11040.25,18579.64,24366.52
+2025,RS,management,IT technical support manager,821,5478.62,8311.50,14735.53
+2025,RS,management,Network manager,396,7274.04,12620.26,18386.02
+2025,RS,management,Systems development manager,858,12537.04,20784.94,30877.60
+2025,RS,management,all,3945,8311.50,14498.49,24052.87
+2025,RS,security,Information security administrator,892,5940.96,9058.63,13894.20
+2025,RS,security,all,892,5940.96,9058.63,13894.20
+2025,SC,data,Data scientist,96,5263.95,8651.62,12110.66
+2025,SC,data,Database administrator,411,6870.40,10409.68,13927.82
+2025,SC,data,Statistician,75,4089.78,6946.69,10582.44
+2025,SC,data,all,590,6027.19,9638.76,13397.89
+2025,SC,development,Application engineer,361,9949.75,18216.95,23274.24
+2025,SC,development,Computer equipment engineer,64,10663.70,11975.95,15506.98
+2025,SC,development,IT solutions architect,290,10374.68,14628.18,18441.47
+2025,SC,development,IT test analyst,999,4395.23,5916.51,7990.23
+2025,SC,development,Information systems programmer,9253,4410.58,6607.03,9594.92
+2025,SC,development,Internet programmer,301,3253.44,4811.59,6703.65
+2025,SC,development,Multimedia programmer,159,3410.31,5280.99,7390.65
+2025,SC,development,Operating systems engineer,273,10393.28,13161.12,16888.95
+2025,SC,development,Systems development analyst,14057,6752.36,10999.66,15614.53
+2025,SC,development,all,25757,5337.57,8723.38,13532.59
+2025,SC,infrastructure and support,Automation systems analyst,841,4239.14,7286.78,10976.66
+2025,SC,infrastructure and support,Computer operator,1801,2140.03,2631.85,3545.57
+2025,SC,infrastructure and support,Computer support analyst,7929,3194.47,4400.66,6322.00
+2025,SC,infrastructure and support,Help desk technician,6848,2508.60,3231.15,4362.11
+2025,SC,infrastructure and support,Network administrator,233,5051.16,7290.83,10505.94
+2025,SC,infrastructure and support,Network analyst,1994,3732.66,5490.89,8168.61
+2025,SC,infrastructure and support,Operating systems administrator,406,4154.43,6735.61,10154.20
+2025,SC,infrastructure and support,all,20052,2780.88,3923.49,5873.19
+2025,SC,management,IT director,109,11818.47,28045.91,46881.43
+2025,SC,management,IT production manager,295,9633.03,15476.69,19637.61
+2025,SC,management,IT project manager,1175,7779.19,11658.85,17652.46
+2025,SC,management,IT security manager,50,12728.74,16543.51,30082.31
+2025,SC,management,IT technical support manager,709,6503.45,9784.54,15458.21
+2025,SC,management,Network manager,294,7292.82,11521.61,17263.69
+2025,SC,management,Systems development manager,1051,14110.03,20572.93,34472.19
+2025,SC,management,all,3683,8532.62,14040.96,21503.89
+2025,SC,security,Information security administrator,1223,12417.59,25814.23,29288.02
+2025,SC,security,all,1223,12417.59,25814.23,29288.02
+2025,SE,development,IT test analyst,33,3042.92,4119.11,4523.29
+2025,SE,development,Information systems programmer,493,2252.80,2990.42,4107.05
+2025,SE,development,Operating systems engineer,62,8214.33,11445.70,15145.96
+2025,SE,development,Systems development analyst,763,4342.94,6912.03,11221.74
+2025,SE,development,all,1392,2976.31,4772.58,8694.41
+2025,SE,infrastructure and support,Computer operator,262,1769.65,1947.61,2479.48
+2025,SE,infrastructure and support,Computer support analyst,443,2304.25,3224.23,4369.59
+2025,SE,infrastructure and support,Help desk technician,576,1934.32,2421.87,3271.06
+2025,SE,infrastructure and support,Network administrator,58,1774.31,2129.18,4348.30
+2025,SE,infrastructure and support,Network analyst,133,2856.37,4194.58,5731.69
+2025,SE,infrastructure and support,Operating systems administrator,72,3560.88,3751.69,5180.49
+2025,SE,infrastructure and support,all,1565,1971.25,2658.75,3837.93
+2025,SE,management,IT project manager,71,4582.15,7006.06,12542.31
+2025,SE,management,IT technical support manager,72,3962.79,4885.82,7352.25
+2025,SE,management,Systems development manager,38,4825.65,10334.59,20080.33
+2025,SE,management,all,243,4114.12,6245.81,11307.52
+2025,SP,data,Applied statistician,193,5650.48,9889.20,17696.46
+2025,SP,data,Data scientist,1495,8344.69,12697.19,17917.07
+2025,SP,data,Database administrator,5341,6870.39,11308.46,16311.85
+2025,SP,data,Statistician,2041,7679.22,11511.65,18879.27
+2025,SP,data,Theoretical statistician,76,6203.13,7967.34,10116.24
+2025,SP,data,all,9146,7305.65,11502.96,17061.06
+2025,SP,development,Application engineer,7511,11016.76,16408.25,26190.09
+2025,SP,development,Computer equipment engineer,472,10538.30,15936.84,24234.43
+2025,SP,development,IT solutions architect,3801,13216.59,17838.24,23378.64
+2025,SP,development,IT test analyst,6400,4792.05,7144.93,10061.73
+2025,SP,development,Information systems programmer,30416,4163.87,7197.85,11497.14
+2025,SP,development,Internet programmer,1890,3507.80,5804.13,10655.44
+2025,SP,development,Multimedia programmer,836,3634.78,6471.76,11114.21
+2025,SP,development,Operating systems engineer,8936,10409.68,17175.98,25858.71
+2025,SP,development,Systems development analyst,141982,6528.51,10482.95,15502.26
+2025,SP,development,all,202244,6204.17,10257.09,15614.53
+2025,SP,infrastructure and support,Automation systems analyst,4057,4719.50,7286.78,11088.14
+2025,SP,infrastructure and support,Computer operator,6449,2408.55,3037.03,4003.12
+2025,SP,infrastructure and support,Computer support analyst,48939,3155.27,4702.91,7858.48
+2025,SP,infrastructure and support,Help desk technician,23321,2443.39,2947.29,3949.52
+2025,SP,infrastructure and support,Network administrator,2904,4668.49,8366.35,14304.72
+2025,SP,infrastructure and support,Network analyst,23175,4402.27,7017.83,11901.82
+2025,SP,infrastructure and support,Operating systems administrator,5011,6849.69,13155.04,18742.55
+2025,SP,infrastructure and support,all,113856,2989.91,4615.68,8424.44
+2025,SP,management,IT director,2526,30574.14,43324.99,59397.09
+2025,SP,management,IT production manager,4128,12673.53,19889.32,27335.39
+2025,SP,management,IT project manager,16868,12142.42,17556.10,24627.82
+2025,SP,management,IT security manager,1433,16412.24,21943.43,28995.54
+2025,SP,management,IT technical support manager,4851,7723.99,14408.24,22822.29
+2025,SP,management,Network manager,4279,11455.75,18256.84,25600.15
+2025,SP,management,Systems development manager,12872,17078.03,22021.67,28211.77
+2025,SP,management,all,46957,13220.85,19778.40,27502.39
+2025,SP,security,Information security administrator,8093,6141.71,9798.13,15272.14
+2025,SP,security,all,8093,6141.71,9798.13,15272.14
+2025,TO,development,Information systems programmer,167,2546.75,3540.89,5300.74
+2025,TO,development,Multimedia programmer,39,3249.48,4372.07,5100.75
+2025,TO,development,Systems development analyst,138,3313.36,4571.65,6429.34
+2025,TO,development,all,375,2707.69,3893.23,5711.93
+2025,TO,infrastructure and support,Automation systems analyst,32,3449.06,6244.21,8634.33
+2025,TO,infrastructure and support,Computer operator,143,2029.45,2715.17,3398.55
+2025,TO,infrastructure and support,Computer support analyst,266,2190.44,2866.86,3869.39
+2025,TO,infrastructure and support,Help desk technician,243,1890.28,2596.13,3188.59
+2025,TO,infrastructure and support,Network analyst,155,2313.33,3319.21,4571.83
+2025,TO,infrastructure and support,all,865,2166.85,2887.12,3903.85
+2025,TO,management,IT technical support manager,30,3711.70,4850.09,9052.75
+2025,TO,management,all,92,3528.74,5684.44,10042.69

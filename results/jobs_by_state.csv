@@ -1,0 +1,136 @@
+family,state,jobs_2020,jobs_2025
+data,AC,4,9
+data,AL,13,26
+data,AM,51,153
+data,AP,8,15
+data,BA,148,482
+data,CE,191,681
+data,DF,526,1170
+data,ES,66,185
+data,GO,143,513
+data,MA,28,76
+data,MG,619,1504
+data,MS,28,62
+data,MT,42,118
+data,PA,107,335
+data,PB,58,107
+data,PE,210,516
+data,PI,15,60
+data,PR,326,759
+data,RJ,1604,2729
+data,RN,290,404
+data,RO,12,64
+data,RR,8,12
+data,RS,386,1194
+data,SC,256,733
+data,SE,18,38
+data,SP,3805,9992
+data,TO,15,22
+development,AC,131,244
+development,AL,803,952
+development,AM,2354,3648
+development,AP,131,267
+development,BA,4841,7280
+development,CE,5783,7465
+development,DF,11968,20239
+development,ES,3557,5685
+development,GO,3354,5078
+development,MA,894,1242
+development,MG,25114,36859
+development,MS,1516,2043
+development,MT,1944,2389
+development,PA,1745,2444
+development,PB,1832,2788
+development,PE,6167,11087
+development,PI,576,1008
+development,PR,19920,26531
+development,RJ,25883,29728
+development,RN,1283,1675
+development,RO,43769,838
+development,RR,116,238
+development,RS,18033,28915
+development,SC,15492,27407
+development,SE,1032,1646
+development,SP,130746,209996
+development,TO,553,868
+infrastructure and support,AC,237,377
+infrastructure and support,AL,1173,1625
+infrastructure and support,AM,1685,2626
+infrastructure and support,AP,344,534
+infrastructure and support,BA,6328,8398
+infrastructure and support,CE,7503,10305
+infrastructure and support,DF,10389,12001
+infrastructure and support,ES,3819,5133
+infrastructure and support,GO,4719,6687
+infrastructure and support,MA,1624,2367
+infrastructure and support,MG,22625,28461
+infrastructure and support,MS,2360,2984
+infrastructure and support,MT,2640,4203
+infrastructure and support,PA,3120,4663
+infrastructure and support,PB,1869,2835
+infrastructure and support,PE,5105,7844
+infrastructure and support,PI,1442,2313
+infrastructure and support,PR,13324,18458
+infrastructure and support,RJ,20628,24982
+infrastructure and support,RN,1570,2134
+infrastructure and support,RO,829,1281
+infrastructure and support,RR,128,279
+infrastructure and support,RS,16035,20449
+infrastructure and support,SC,14912,21502
+infrastructure and support,SE,1227,1963
+infrastructure and support,SP,99301,121069
+infrastructure and support,TO,689,1138
+management,AC,29,45
+management,AL,150,225
+management,AM,230,451
+management,AP,45,68
+management,BA,761,1365
+management,CE,839,1598
+management,DF,1077,2289
+management,ES,558,1010
+management,GO,866,1221
+management,MA,179,310
+management,MG,3833,6871
+management,MS,210,334
+management,MT,351,548
+management,PA,324,496
+management,PB,279,435
+management,PE,978,1725
+management,PI,138,227
+management,PR,2466,4232
+management,RJ,3823,5671
+management,RN,237,329
+management,RO,114,220
+management,RR,29,36
+management,RS,2557,4076
+management,SC,2024,3834
+management,SE,148,264
+management,SP,25484,48370
+management,TO,75,165
+security,AC,2,5
+security,AL,3,12
+security,AM,15,49
+security,AP,1,5
+security,BA,19,159
+security,CE,128,331
+security,DF,172,652
+security,ES,348,299
+security,GO,38,86
+security,MA,9,19
+security,MG,274,864
+security,MS,18,26
+security,MT,18,43
+security,PA,6,35
+security,PB,10,28
+security,PE,125,374
+security,PI,5,17
+security,PR,194,499
+security,RJ,369,1010
+security,RN,3,25
+security,RO,3,37
+security,RR,3,7
+security,RS,178,905
+security,SC,109,1229
+security,SE,11,8
+security,SP,3190,8401
+security,TO,3,4

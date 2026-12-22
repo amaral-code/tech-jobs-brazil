@@ -1,0 +1,1827 @@
+year,quarter,family,state,hired,median
+2021,1,data,BR,828,8234.39
+2021,1,data,DF,75,10280.14
+2021,1,data,MG,53,6052.51
+2021,1,data,RJ,59,6790.27
+2021,1,data,RS,33,6157.50
+2021,1,data,SP,490,9234.77
+2021,1,development,AL,52,2455.87
+2021,1,development,AM,198,4233.24
+2021,1,development,BA,551,4892.39
+2021,1,development,BR,33788,6221.13
+2021,1,development,CE,685,5059.20
+2021,1,development,DF,1211,8224.11
+2021,1,development,ES,369,4112.05
+2021,1,development,GO,343,3483.83
+2021,1,development,MA,67,3426.71
+2021,1,development,MG,3298,5431.00
+2021,1,development,MS,117,3426.71
+2021,1,development,MT,177,3456.18
+2021,1,development,PA,102,2819.64
+2021,1,development,PB,204,4204.10
+2021,1,development,PE,709,5049.33
+2021,1,development,PI,38,2175.67
+2021,1,development,PR,2189,4838.65
+2021,1,development,RJ,2338,6242.73
+2021,1,development,RN,84,3395.14
+2021,1,development,RS,1985,5432.22
+2021,1,development,SC,1790,4797.40
+2021,1,development,SE,100,2716.11
+2021,1,development,SP,17122,7834.02
+2021,1,infrastructure and support,AL,117,2001.20
+2021,1,infrastructure and support,AM,158,2444.50
+2021,1,infrastructure and support,AP,34,1507.75
+2021,1,infrastructure and support,BA,418,1998.00
+2021,1,infrastructure and support,BR,24470,2590.03
+2021,1,infrastructure and support,CE,676,2168.93
+2021,1,infrastructure and support,DF,735,2322.55
+2021,1,infrastructure and support,ES,396,2378.40
+2021,1,infrastructure and support,GO,567,2073.71
+2021,1,infrastructure and support,MA,134,1726.86
+2021,1,infrastructure and support,MG,2292,2467.23
+2021,1,infrastructure and support,MS,209,2242.15
+2021,1,infrastructure and support,MT,356,1980.15
+2021,1,infrastructure and support,PA,264,2037.08
+2021,1,infrastructure and support,PB,150,1926.17
+2021,1,infrastructure and support,PE,432,2073.71
+2021,1,infrastructure and support,PI,97,2037.08
+2021,1,infrastructure and support,PR,1676,2488.45
+2021,1,infrastructure and support,RJ,1515,2388.91
+2021,1,infrastructure and support,RN,137,1873.41
+2021,1,infrastructure and support,RO,100,1628.55
+2021,1,infrastructure and support,RS,1458,2580.89
+2021,1,infrastructure and support,SC,2178,2402.84
+2021,1,infrastructure and support,SE,103,1797.21
+2021,1,infrastructure and support,SP,10164,3041.44
+2021,1,infrastructure and support,TO,71,1713.36
+2021,1,management,BR,3651,13580.55
+2021,1,management,CE,41,8148.33
+2021,1,management,DF,87,10055.18
+2021,1,management,ES,39,5321.00
+2021,1,management,GO,54,7504.03
+2021,1,management,MG,324,9094.50
+2021,1,management,PE,57,8066.73
+2021,1,management,PR,194,10480.69
+2021,1,management,RJ,226,11040.90
+2021,1,management,RS,167,10691.34
+2021,1,management,SC,143,8294.84
+2021,1,management,SP,2155,16296.66
+2021,1,security,BR,713,7806.82
+2021,1,security,MG,49,6185.12
+2021,1,security,RJ,54,6512.74
+2021,1,security,RS,35,6790.27
+2021,1,security,SP,438,9506.38
+2021,2,data,BR,1098,9072.82
+2021,2,data,DF,64,9398.99
+2021,2,data,MG,60,6010.36
+2021,2,data,PR,48,6962.87
+2021,2,data,RJ,72,8828.48
+2021,2,data,SC,44,8740.85
+2021,2,data,SP,721,9768.64
+2021,2,development,AL,86,3358.13
+2021,2,development,AM,267,5415.43
+2021,2,development,BA,764,5342.54
+2021,2,development,BR,42218,6955.26
+2021,2,development,CE,775,4874.13
+2021,2,development,DF,1382,7397.16
+2021,2,development,ES,398,5147.53
+2021,2,development,GO,370,4169.43
+2021,2,development,MA,41,2457.35
+2021,2,development,MG,3948,5686.20
+2021,2,development,MS,152,3530.67
+2021,2,development,MT,192,3067.75
+2021,2,development,PA,145,2671.27
+2021,2,development,PB,260,4028.85
+2021,2,development,PE,792,5634.70
+2021,2,development,PI,37,2582.15
+2021,2,development,PR,2396,5342.54
+2021,2,development,RJ,2604,7345.99
+2021,2,development,RN,142,3370.71
+2021,2,development,RO,37,3009.34
+2021,2,development,RS,2461,5737.41
+2021,2,development,SC,2297,5342.54
+2021,2,development,SE,123,3005.18
+2021,2,development,SP,22496,8681.63
+2021,2,infrastructure and support,AL,93,2014.07
+2021,2,infrastructure and support,AM,213,2148.34
+2021,2,infrastructure and support,AP,44,1489.24
+2021,2,infrastructure and support,BA,547,2014.07
+2021,2,infrastructure and support,BR,26497,2685.43
+2021,2,infrastructure and support,CE,794,2254.43
+2021,2,infrastructure and support,DF,689,2421.40
+2021,2,infrastructure and support,ES,442,2115.73
+2021,2,infrastructure and support,GO,568,2361.13
+2021,2,infrastructure and support,MA,95,1895.40
+2021,2,infrastructure and support,MG,2381,2504.64
+2021,2,infrastructure and support,MS,227,2030.79
+2021,2,infrastructure and support,MT,377,2084.94
+2021,2,infrastructure and support,PA,281,1967.87
+2021,2,infrastructure and support,PB,160,2112.86
+2021,2,infrastructure and support,PE,424,2045.69
+2021,2,infrastructure and support,PI,117,2003.45
+2021,2,infrastructure and support,PR,1810,2458.20
+2021,2,infrastructure and support,RJ,1459,2595.04
+2021,2,infrastructure and support,RN,155,1824.08
+2021,2,infrastructure and support,RO,80,1661.91
+2021,2,infrastructure and support,RS,1768,2687.28
+2021,2,infrastructure and support,SC,2088,2551.16
+2021,2,infrastructure and support,SE,87,2404.14
+2021,2,infrastructure and support,SP,11505,3339.09
+2021,2,infrastructure and support,TO,63,1624.63
+2021,2,management,BA,47,6713.57
+2021,2,management,BR,4278,13725.16
+2021,2,management,CE,60,8887.61
+2021,2,management,DF,98,10459.13
+2021,2,management,ES,33,7229.45
+2021,2,management,GO,60,6360.19
+2021,2,management,MG,398,9689.38
+2021,2,management,MT,31,4688.75
+2021,2,management,PE,70,8035.04
+2021,2,management,PR,188,10685.08
+2021,2,management,RJ,259,13356.35
+2021,2,management,RS,150,12127.70
+2021,2,management,SC,170,9747.13
+2021,2,management,SP,2602,16546.80
+2021,2,security,BR,1105,8013.81
+2021,2,security,DF,32,8644.18
+2021,2,security,ES,130,2978.49
+2021,2,security,MG,68,8043.93
+2021,2,security,PR,34,6982.11
+2021,2,security,RJ,71,8013.81
+2021,2,security,RS,32,7044.92
+2021,2,security,SP,662,9477.01
+2021,3,data,BR,1110,9060.85
+2021,3,data,DF,66,10537.83
+2021,3,data,MG,64,5670.34
+2021,3,data,PR,33,8427.15
+2021,3,data,RJ,58,8603.99
+2021,3,data,RS,45,7213.38
+2021,3,data,SC,41,8731.37
+2021,3,data,SP,706,9367.63
+2021,3,development,AL,73,2934.72
+2021,3,development,AM,325,5949.07
+2021,3,development,BA,880,5268.92
+2021,3,development,BR,46994,6691.53
+2021,3,development,CE,916,4590.33
+2021,3,development,DF,1491,7869.15
+2021,3,development,ES,521,5185.94
+2021,3,development,GO,418,3370.86
+2021,3,development,MA,90,2804.96
+2021,3,development,MG,4350,5291.74
+2021,3,development,MS,173,3500.51
+2021,3,development,MT,228,3447.09
+2021,3,development,PA,155,3214.26
+2021,3,development,PB,267,4205.33
+2021,3,development,PE,916,5483.97
+2021,3,development,PI,35,2747.73
+2021,3,development,PR,2661,5291.74
+2021,3,development,RJ,2982,6978.56
+2021,3,development,RN,120,3025.21
+2021,3,development,RS,2665,5403.75
+2021,3,development,SC,2463,5246.10
+2021,3,development,SE,109,2645.87
+2021,3,development,SP,25075,8393.75
+2021,3,development,TO,39,3278.81
+2021,3,infrastructure and support,AL,99,2074.38
+2021,3,infrastructure and support,AM,239,2098.44
+2021,3,infrastructure and support,AP,52,1455.23
+2021,3,infrastructure and support,BA,592,1991.02
+2021,3,infrastructure and support,BR,29094,2645.87
+2021,3,infrastructure and support,CE,916,2179.30
+2021,3,infrastructure and support,DF,772,2657.82
+2021,3,infrastructure and support,ES,580,2116.70
+2021,3,infrastructure and support,GO,690,2181.57
+2021,3,infrastructure and support,MA,111,1784.56
+2021,3,infrastructure and support,MG,2557,2454.10
+2021,3,infrastructure and support,MS,211,2314.23
+2021,3,infrastructure and support,MT,422,2226.06
+2021,3,infrastructure and support,PA,323,1896.52
+2021,3,infrastructure and support,PB,182,2070.54
+2021,3,infrastructure and support,PE,495,2204.02
+2021,3,infrastructure and support,PI,105,1946.85
+2021,3,infrastructure and support,PR,1818,2413.82
+2021,3,infrastructure and support,RJ,1596,2681.04
+2021,3,infrastructure and support,RN,156,1834.02
+2021,3,infrastructure and support,RO,106,1638.09
+2021,3,infrastructure and support,RS,1785,2678.54
+2021,3,infrastructure and support,SC,2182,2592.97
+2021,3,infrastructure and support,SE,118,1999.56
+2021,3,infrastructure and support,SP,12873,3131.92
+2021,3,infrastructure and support,TO,92,1720.31
+2021,3,management,BA,48,5563.31
+2021,3,management,BR,4608,13613.09
+2021,3,management,CE,84,9836.43
+2021,3,management,DF,113,9922.01
+2021,3,management,ES,37,9723.64
+2021,3,management,GO,57,5246.10
+2021,3,management,MG,424,11129.51
+2021,3,management,PE,78,6134.44
+2021,3,management,PR,191,12382.67
+2021,3,management,RJ,268,13334.22
+2021,3,management,RS,191,10583.48
+2021,3,management,SC,178,9128.03
+2021,3,management,SP,2796,16424.04
+2021,3,security,BR,1129,7869.15
+2021,3,security,DF,37,6801.02
+2021,3,security,ES,42,2885.35
+2021,3,security,MG,56,6671.03
+2021,3,security,PR,38,9508.55
+2021,3,security,RJ,129,7260.32
+2021,3,security,SC,48,7578.06
+2021,3,security,SP,690,9260.54
+2021,4,data,BR,1113,8592.58
+2021,4,data,DF,55,9912.72
+2021,4,data,MG,71,5492.14
+2021,4,data,PR,32,7424.16
+2021,4,data,RJ,49,7042.63
+2021,4,data,RS,42,5607.38
+2021,4,data,SP,761,9513.22
+2021,4,development,AL,44,3186.13
+2021,4,development,AM,341,5328.99
+2021,4,development,BA,594,4936.73
+2021,4,development,BR,40631,6976.36
+2021,4,development,CE,697,5378.01
+2021,4,development,DF,1457,8879.00
+2021,4,development,ES,398,5666.56
+2021,4,development,GO,458,3777.71
+2021,4,development,MA,47,2536.86
+2021,4,development,MG,3554,5666.56
+2021,4,development,MS,190,3365.30
+2021,4,development,MT,152,3237.61
+2021,4,development,PA,92,3058.69
+2021,4,development,PB,199,4774.10
+2021,4,development,PE,835,5023.78
+2021,4,development,PR,2345,5378.01
+2021,4,development,RJ,2490,7059.98
+2021,4,development,RN,97,3251.43
+2021,4,development,RS,2325,6088.46
+2021,4,development,SC,1858,5121.92
+2021,4,development,SE,92,2582.41
+2021,4,development,SP,22285,8185.04
+2021,4,infrastructure and support,AL,86,2282.43
+2021,4,infrastructure and support,AM,209,2346.59
+2021,4,infrastructure and support,AP,36,1408.53
+2021,4,infrastructure and support,BA,748,1920.72
+2021,4,infrastructure and support,BR,27588,2536.86
+2021,4,infrastructure and support,CE,789,2140.70
+2021,4,infrastructure and support,DF,819,2697.28
+2021,4,infrastructure and support,ES,469,2283.17
+2021,4,infrastructure and support,GO,614,2126.58
+2021,4,infrastructure and support,MA,124,1916.38
+2021,4,infrastructure and support,MG,2206,2304.86
+2021,4,infrastructure and support,MS,190,2090.17
+2021,4,infrastructure and support,MT,313,2055.58
+2021,4,infrastructure and support,PA,251,1868.85
+2021,4,infrastructure and support,PB,149,1971.60
+2021,4,infrastructure and support,PE,548,2172.33
+2021,4,infrastructure and support,PI,81,2304.86
+2021,4,infrastructure and support,PR,1641,2464.51
+2021,4,infrastructure and support,RJ,1659,2560.96
+2021,4,infrastructure and support,RN,140,1888.85
+2021,4,infrastructure and support,RO,73,1590.35
+2021,4,infrastructure and support,RS,1729,2620.57
+2021,4,infrastructure and support,SC,2710,1990.16
+2021,4,infrastructure and support,SE,116,1920.72
+2021,4,infrastructure and support,SP,11796,3044.23
+2021,4,infrastructure and support,TO,72,1731.41
+2021,4,management,BA,42,7005.50
+2021,4,management,BR,4081,14085.27
+2021,4,management,CE,69,10147.43
+2021,4,management,DF,79,10703.51
+2021,4,management,ES,42,9407.21
+2021,4,management,GO,60,5877.40
+2021,4,management,MG,347,10499.93
+2021,4,management,PE,72,7521.45
+2021,4,management,PR,157,11962.75
+2021,4,management,RJ,204,12744.54
+2021,4,management,RS,162,11230.67
+2021,4,management,SC,145,9465.84
+2021,4,management,SP,2581,16489.58
+2021,4,security,BR,1106,7767.40
+2021,4,security,DF,33,8067.02
+2021,4,security,MG,69,6376.42
+2021,4,security,PR,32,6817.71
+2021,4,security,RJ,103,7042.63
+2021,4,security,RS,35,4865.82
+2021,4,security,SP,731,8879.00
+2022,1,data,BR,1243,8679.65
+2022,1,data,DF,70,11634.44
+2022,1,data,MG,60,6073.45
+2022,1,data,PR,56,9358.98
+2022,1,data,RJ,89,7931.19
+2022,1,data,RS,42,7315.70
+2022,1,data,SP,813,9093.79
+2022,1,development,AL,64,3294.74
+2022,1,development,AM,284,6270.57
+2022,1,development,BA,575,4091.83
+2022,1,development,BR,40434,6695.73
+2022,1,development,CE,674,4859.99
+2022,1,development,DF,1415,8059.67
+2022,1,development,ES,485,4383.66
+2022,1,development,GO,437,3531.97
+2022,1,development,MA,82,2479.90
+2022,1,development,MG,3537,5084.95
+2022,1,development,MS,159,3638.31
+2022,1,development,MT,174,3223.87
+2022,1,development,PA,127,2962.60
+2022,1,development,PB,129,4711.81
+2022,1,development,PE,674,5484.43
+2022,1,development,PI,35,2259.37
+2022,1,development,PR,2344,5207.79
+2022,1,development,RJ,2447,7149.12
+2022,1,development,RN,128,2858.37
+2022,1,development,RS,2366,5441.36
+2022,1,development,SC,1994,5002.75
+2022,1,development,SE,81,2479.90
+2022,1,development,SP,22145,7970.07
+2022,1,development,TO,37,2479.90
+2022,1,infrastructure and support,AL,105,2016.96
+2022,1,infrastructure and support,AM,184,2172.30
+2022,1,infrastructure and support,AP,71,1518.00
+2022,1,infrastructure and support,BA,660,1735.93
+2022,1,infrastructure and support,BR,28941,2504.95
+2022,1,infrastructure and support,CE,751,2042.59
+2022,1,infrastructure and support,DF,905,2564.03
+2022,1,infrastructure and support,ES,537,2169.68
+2022,1,infrastructure and support,GO,675,2107.91
+2022,1,infrastructure and support,MA,155,1620.57
+2022,1,infrastructure and support,MG,2448,2321.19
+2022,1,infrastructure and support,MS,232,2079.61
+2022,1,infrastructure and support,MT,402,2170.80
+2022,1,infrastructure and support,PA,282,1845.34
+2022,1,infrastructure and support,PB,140,1830.52
+2022,1,infrastructure and support,PE,444,2107.91
+2022,1,infrastructure and support,PI,117,1878.71
+2022,1,infrastructure and support,PR,1810,2377.27
+2022,1,infrastructure and support,RJ,1689,2655.56
+2022,1,infrastructure and support,RN,157,1778.51
+2022,1,infrastructure and support,RO,94,1664.09
+2022,1,infrastructure and support,RS,1819,2489.06
+2022,1,infrastructure and support,SC,2663,2125.27
+2022,1,infrastructure and support,SE,99,1708.26
+2022,1,infrastructure and support,SP,12376,2955.14
+2022,1,infrastructure and support,TO,93,1797.67
+2022,1,management,AM,34,12201.83
+2022,1,management,BA,74,7439.70
+2022,1,management,BR,4408,13887.44
+2022,1,management,CE,62,9580.97
+2022,1,management,DF,124,11215.90
+2022,1,management,ES,41,8141.08
+2022,1,management,GO,64,7097.02
+2022,1,management,MG,307,9919.60
+2022,1,management,PE,54,6757.72
+2022,1,management,PR,172,9919.60
+2022,1,management,RJ,210,14786.40
+2022,1,management,RS,203,11514.17
+2022,1,management,SC,175,8841.33
+2022,1,management,SP,2784,16378.73
+2022,1,security,BR,988,7514.84
+2022,1,security,MG,45,6188.16
+2022,1,security,PR,31,7717.66
+2022,1,security,RJ,84,7514.84
+2022,1,security,RS,47,6565.80
+2022,1,security,SP,665,8141.08
+2022,2,data,BR,1159,8356.17
+2022,2,data,DF,58,9613.89
+2022,2,data,MG,101,6406.57
+2022,2,data,PR,36,7340.89
+2022,2,data,RJ,104,7268.97
+2022,2,data,RS,31,4536.21
+2022,2,data,SP,689,9241.85
+2022,2,development,AL,62,2860.62
+2022,2,development,AM,371,6142.69
+2022,2,development,BA,603,4206.08
+2022,2,development,BR,38340,7002.83
+2022,2,development,CE,726,5302.81
+2022,2,development,DF,1498,8369.70
+2022,2,development,ES,453,4251.62
+2022,2,development,GO,399,3581.21
+2022,2,development,MA,80,2763.99
+2022,2,development,MG,3291,5371.82
+2022,2,development,MS,140,4162.12
+2022,2,development,MT,206,3169.06
+2022,2,development,PA,94,3398.52
+2022,2,development,PB,157,4229.70
+2022,2,development,PE,696,4818.24
+2022,2,development,PR,2206,5023.04
+2022,2,development,RJ,2350,7210.42
+2022,2,development,RN,101,3018.46
+2022,2,development,RS,2294,5834.87
+2022,2,development,SC,1969,4837.76
+2022,2,development,SE,106,2673.43
+2022,2,development,SP,20431,8412.15
+2022,2,development,TO,32,2341.44
+2022,2,infrastructure and support,AL,149,2009.76
+2022,2,infrastructure and support,AM,209,1956.87
+2022,2,infrastructure and support,AP,58,1463.35
+2022,2,infrastructure and support,BA,606,1757.21
+2022,2,infrastructure and support,BR,28118,2498.84
+2022,2,infrastructure and support,CE,859,1974.36
+2022,2,infrastructure and support,DF,862,2414.77
+2022,2,infrastructure and support,ES,549,2283.30
+2022,2,infrastructure and support,GO,708,1967.66
+2022,2,infrastructure and support,MA,139,1790.61
+2022,2,infrastructure and support,MG,2495,2366.35
+2022,2,infrastructure and support,MS,217,1840.38
+2022,2,infrastructure and support,MT,428,2173.29
+2022,2,infrastructure and support,PA,262,1811.08
+2022,2,infrastructure and support,PB,154,1823.71
+2022,2,infrastructure and support,PE,434,2130.92
+2022,2,infrastructure and support,PI,107,1852.11
+2022,2,infrastructure and support,PR,1861,2387.48
+2022,2,infrastructure and support,RJ,1699,2884.17
+2022,2,infrastructure and support,RN,200,1895.87
+2022,2,infrastructure and support,RO,106,1642.04
+2022,2,infrastructure and support,RR,36,1890.03
+2022,2,infrastructure and support,RS,1813,2529.24
+2022,2,infrastructure and support,SC,2510,2294.03
+2022,2,infrastructure and support,SE,119,2363.55
+2022,2,infrastructure and support,SP,11446,2984.35
+2022,2,infrastructure and support,TO,67,1770.49
+2022,2,management,BA,96,6036.92
+2022,2,management,BR,4405,14166.09
+2022,2,management,CE,77,13281.23
+2022,2,management,DF,141,8412.15
+2022,2,management,GO,62,7450.45
+2022,2,management,MG,335,9549.91
+2022,2,management,PE,41,7266.90
+2022,2,management,PR,175,10769.83
+2022,2,management,RJ,242,13249.14
+2022,2,management,RS,167,10300.60
+2022,2,management,SC,174,6565.56
+2022,2,management,SP,2722,16824.31
+2022,2,security,BR,1204,7811.29
+2022,2,security,DF,39,4779.06
+2022,2,security,ES,36,7546.14
+2022,2,security,MG,91,6121.44
+2022,2,security,RJ,85,7162.43
+2022,2,security,RS,40,7126.34
+2022,2,security,SP,802,8412.15
+2022,3,data,BR,1104,8603.83
+2022,3,data,DF,62,10779.40
+2022,3,data,MG,68,5514.59
+2022,3,data,PR,38,5744.06
+2022,3,data,RJ,72,9046.90
+2022,3,data,RS,39,7451.85
+2022,3,data,SP,714,9073.22
+2022,3,development,AL,68,2859.70
+2022,3,development,AM,291,4893.45
+2022,3,development,BA,602,3313.46
+2022,3,development,BR,37306,6914.71
+2022,3,development,CE,543,4839.05
+2022,3,development,DF,1569,8653.76
+2022,3,development,ES,347,4234.17
+2022,3,development,GO,332,3629.29
+2022,3,development,MA,130,2460.17
+2022,3,development,MG,3131,5322.76
+2022,3,development,MS,174,4807.64
+2022,3,development,MT,173,3024.41
+2022,3,development,PA,116,2834.70
+2022,3,development,PB,116,4194.07
+2022,3,development,PE,633,4562.19
+2022,3,development,PI,31,2334.10
+2022,3,development,PR,2209,4807.64
+2022,3,development,RJ,2303,7211.47
+2022,3,development,RN,101,2999.23
+2022,3,development,RO,30,2403.82
+2022,3,development,RS,2028,6031.27
+2022,3,development,SC,1896,5048.03
+2022,3,development,SE,101,4159.38
+2022,3,development,SP,20331,8413.38
+2022,3,infrastructure and support,AL,160,2176.66
+2022,3,infrastructure and support,AM,179,2260.51
+2022,3,infrastructure and support,AP,122,1574.99
+2022,3,infrastructure and support,BA,662,1809.38
+2022,3,infrastructure and support,BR,27866,2470.56
+2022,3,infrastructure and support,CE,706,2092.80
+2022,3,infrastructure and support,DF,977,2654.42
+2022,3,infrastructure and support,ES,483,2138.58
+2022,3,infrastructure and support,GO,605,2103.34
+2022,3,infrastructure and support,MA,165,1802.87
+2022,3,infrastructure and support,MG,3162,2059.54
+2022,3,infrastructure and support,MS,248,2043.25
+2022,3,infrastructure and support,MT,383,2403.82
+2022,3,infrastructure and support,PA,241,1902.17
+2022,3,infrastructure and support,PB,156,1802.28
+2022,3,infrastructure and support,PE,427,2171.26
+2022,3,infrastructure and support,PI,99,1706.98
+2022,3,infrastructure and support,PR,1867,2447.78
+2022,3,infrastructure and support,RJ,1649,2746.16
+2022,3,infrastructure and support,RN,147,1767.43
+2022,3,infrastructure and support,RO,102,1651.36
+2022,3,infrastructure and support,RS,1642,2568.35
+2022,3,infrastructure and support,SC,2221,2255.69
+2022,3,infrastructure and support,SE,124,2248.60
+2022,3,infrastructure and support,SP,11253,3004.78
+2022,3,infrastructure and support,TO,50,1777.15
+2022,3,management,BA,50,6983.24
+2022,3,management,BR,4075,14517.14
+2022,3,management,CE,48,9342.29
+2022,3,management,DF,139,9678.10
+2022,3,management,ES,33,9650.03
+2022,3,management,GO,52,9331.74
+2022,3,management,MG,282,11309.25
+2022,3,management,PE,55,8443.78
+2022,3,management,PR,164,13221.02
+2022,3,management,RJ,208,12841.62
+2022,3,management,RS,174,12097.62
+2022,3,management,SC,171,8443.78
+2022,3,management,SP,2571,16826.76
+2022,3,security,BR,1118,7258.57
+2022,3,security,DF,58,6473.44
+2022,3,security,ES,31,6610.51
+2022,3,security,MG,65,5675.42
+2022,3,security,PR,30,7129.80
+2022,3,security,RJ,74,6603.59
+2022,3,security,RS,50,4910.87
+2022,3,security,SP,726,8468.33
+2022,4,data,BR,947,8927.81
+2022,4,data,DF,97,11019.35
+2022,4,data,MG,57,6288.22
+2022,4,data,PR,32,7876.71
+2022,4,data,RJ,48,8532.86
+2022,4,data,RS,47,7633.08
+2022,4,data,SP,596,9020.00
+2022,4,development,AL,78,3827.12
+2022,4,development,AM,207,5210.24
+2022,4,development,BA,406,3809.94
+2022,4,development,BR,27039,7186.53
+2022,4,development,CE,458,4889.20
+2022,4,development,DF,1252,8791.48
+2022,4,development,ES,277,5911.76
+2022,4,development,GO,285,3367.47
+2022,4,development,MA,55,3571.13
+2022,4,development,MG,2254,5261.60
+2022,4,development,MS,104,3858.86
+2022,4,development,MT,125,3608.00
+2022,4,development,PA,80,3000.53
+2022,4,development,PB,102,4081.99
+2022,4,development,PE,404,5629.96
+2022,4,development,PR,1565,4761.50
+2022,4,development,RJ,1700,7215.64
+2022,4,development,RN,95,2948.88
+2022,4,development,RS,1553,5878.51
+2022,4,development,SC,1300,5051.20
+2022,4,development,SE,51,2635.06
+2022,4,development,SP,14628,8504.06
+2022,4,infrastructure and support,AL,101,2178.03
+2022,4,infrastructure and support,AM,135,2164.80
+2022,4,infrastructure and support,AP,120,1565.75
+2022,4,infrastructure and support,BA,459,1976.30
+2022,4,infrastructure and support,BR,22841,2536.50
+2022,4,infrastructure and support,CE,641,2171.58
+2022,4,infrastructure and support,DF,1035,3593.27
+2022,4,infrastructure and support,ES,414,2104.44
+2022,4,infrastructure and support,GO,478,2164.80
+2022,4,infrastructure and support,MA,122,1868.55
+2022,4,infrastructure and support,MG,1905,2380.75
+2022,4,infrastructure and support,MS,218,1924.55
+2022,4,infrastructure and support,MT,319,2424.81
+2022,4,infrastructure and support,PA,241,1888.76
+2022,4,infrastructure and support,PB,177,1713.80
+2022,4,infrastructure and support,PE,361,2164.80
+2022,4,infrastructure and support,PI,88,2014.71
+2022,4,infrastructure and support,PR,1438,2443.04
+2022,4,infrastructure and support,RJ,1340,2737.69
+2022,4,infrastructure and support,RN,107,1699.96
+2022,4,infrastructure and support,RO,81,1676.86
+2022,4,infrastructure and support,RS,1321,2542.86
+2022,4,infrastructure and support,SC,1960,2208.62
+2022,4,infrastructure and support,SE,92,1895.53
+2022,4,infrastructure and support,SP,9596,2975.94
+2022,4,infrastructure and support,TO,56,1900.39
+2022,4,management,BA,40,5260.56
+2022,4,management,BR,2915,13830.66
+2022,4,management,CE,54,8332.63
+2022,4,management,DF,143,9582.04
+2022,4,management,GO,56,9523.00
+2022,4,management,MG,189,9621.33
+2022,4,management,PE,38,9115.96
+2022,4,management,PR,100,10824.00
+2022,4,management,RJ,164,12002.11
+2022,4,management,RS,100,13229.33
+2022,4,management,SC,99,10180.92
+2022,4,management,SP,1798,16070.06
+2022,4,security,BR,955,7817.33
+2022,4,security,DF,36,6614.66
+2022,4,security,ES,34,6747.54
+2022,4,security,MG,44,8335.70
+2022,4,security,PR,33,5988.78
+2022,4,security,RJ,74,6144.17
+2022,4,security,RS,44,6779.05
+2022,4,security,SP,625,8418.66
+2023,1,data,BR,855,7639.59
+2023,1,data,DF,56,10866.56
+2023,1,data,MG,62,5480.01
+2023,1,data,RJ,76,5645.28
+2023,1,data,RS,31,6201.47
+2023,1,data,SP,516,8219.65
+2023,1,development,AL,42,3493.46
+2023,1,development,AM,249,5390.97
+2023,1,development,BA,357,3497.87
+2023,1,development,BR,25691,6412.77
+2023,1,development,CE,455,4931.79
+2023,1,development,DF,1299,8851.32
+2023,1,development,ES,282,5465.48
+2023,1,development,GO,349,3522.71
+2023,1,development,MA,47,2448.51
+2023,1,development,MG,2215,4736.40
+2023,1,development,MS,116,3436.28
+2023,1,development,MT,118,2947.92
+2023,1,development,PA,81,3031.49
+2023,1,development,PB,79,4476.84
+2023,1,development,PE,418,4144.35
+2023,1,development,PI,42,2610.31
+2023,1,development,PR,1442,4409.47
+2023,1,development,RJ,1602,7104.60
+2023,1,development,RN,75,2844.39
+2023,1,development,RS,1487,5920.50
+2023,1,development,SC,1350,4696.94
+2023,1,development,SE,114,5181.17
+2023,1,development,SP,13390,7657.50
+2023,1,development,TO,38,2358.34
+2023,1,infrastructure and support,AL,112,2121.26
+2023,1,infrastructure and support,AM,174,2348.47
+2023,1,infrastructure and support,BA,515,2113.62
+2023,1,infrastructure and support,BR,24860,2511.69
+2023,1,infrastructure and support,CE,618,2028.54
+2023,1,infrastructure and support,DF,879,2876.88
+2023,1,infrastructure and support,ES,487,2220.15
+2023,1,infrastructure and support,GO,640,2098.72
+2023,1,infrastructure and support,MA,136,1904.13
+2023,1,infrastructure and support,MG,2252,2331.92
+2023,1,infrastructure and support,MS,293,1995.21
+2023,1,infrastructure and support,MT,440,2113.62
+2023,1,infrastructure and support,PA,275,2089.91
+2023,1,infrastructure and support,PB,132,1964.26
+2023,1,infrastructure and support,PE,367,2098.79
+2023,1,infrastructure and support,PI,87,2031.22
+2023,1,infrastructure and support,PR,1631,2331.92
+2023,1,infrastructure and support,RJ,1565,2696.02
+2023,1,infrastructure and support,RN,131,1721.71
+2023,1,infrastructure and support,RO,111,1678.98
+2023,1,infrastructure and support,RS,1461,2568.90
+2023,1,infrastructure and support,SC,2314,2185.79
+2023,1,infrastructure and support,SE,128,1812.61
+2023,1,infrastructure and support,SP,9989,2793.19
+2023,1,infrastructure and support,TO,66,2113.62
+2023,1,management,BA,42,6179.58
+2023,1,management,BR,2978,13151.44
+2023,1,management,CE,52,10903.60
+2023,1,management,DF,136,11434.69
+2023,1,management,ES,44,7958.15
+2023,1,management,GO,51,7736.83
+2023,1,management,MG,272,9930.64
+2023,1,management,MT,32,4491.85
+2023,1,management,PE,43,5920.50
+2023,1,management,PR,113,9188.40
+2023,1,management,RJ,169,11659.58
+2023,1,management,RS,119,13325.24
+2023,1,management,SC,115,10845.06
+2023,1,management,SP,1689,16323.41
+2023,1,security,BR,766,7546.67
+2023,1,security,DF,40,7490.05
+2023,1,security,MG,37,8161.70
+2023,1,security,RJ,49,5246.81
+2023,1,security,RS,31,6412.77
+2023,1,security,SP,494,8288.70
+2023,2,data,BR,848,7822.81
+2023,2,data,DF,57,11500.63
+2023,2,data,MG,73,4812.46
+2023,2,data,RJ,56,6948.13
+2023,2,data,RS,45,8093.60
+2023,2,data,SP,499,8671.72
+2023,2,development,AL,39,2543.70
+2023,2,development,AM,212,6021.71
+2023,2,development,BA,482,4984.45
+2023,2,development,BR,25503,6937.37
+2023,2,development,CE,449,4172.00
+2023,2,development,DF,1332,9271.11
+2023,2,development,ES,367,4659.60
+2023,2,development,GO,315,3601.64
+2023,2,development,MA,72,2420.34
+2023,2,development,MG,2167,5215.00
+2023,2,development,MS,125,4624.92
+2023,2,development,MT,142,3646.24
+2023,2,development,PA,110,3638.66
+2023,2,development,PB,90,2895.05
+2023,2,development,PE,414,4799.09
+2023,2,development,PI,31,2317.78
+2023,2,development,PR,1591,4635.55
+2023,2,development,RJ,1597,7637.22
+2023,2,development,RN,66,3029.63
+2023,2,development,RS,1506,5656.06
+2023,2,development,SC,1277,5322.91
+2023,2,development,SE,69,2794.64
+2023,2,development,SP,12979,8100.08
+2023,2,infrastructure and support,AC,32,1794.15
+2023,2,infrastructure and support,AL,116,2023.11
+2023,2,infrastructure and support,AM,169,2164.43
+2023,2,infrastructure and support,BA,511,1904.33
+2023,2,infrastructure and support,BR,24523,2496.47
+2023,2,infrastructure and support,CE,957,1967.16
+2023,2,infrastructure and support,DF,808,2545.74
+2023,2,infrastructure and support,ES,400,2114.09
+2023,2,infrastructure and support,GO,615,2086.00
+2023,2,infrastructure and support,MA,178,1842.36
+2023,2,infrastructure and support,MG,2092,2314.31
+2023,2,infrastructure and support,MS,270,1971.32
+2023,2,infrastructure and support,MT,397,2261.11
+2023,2,infrastructure and support,PA,286,2074.27
+2023,2,infrastructure and support,PB,165,1962.77
+2023,2,infrastructure and support,PE,386,2082.88
+2023,2,infrastructure and support,PI,101,2002.03
+2023,2,infrastructure and support,PR,1585,2499.86
+2023,2,infrastructure and support,RJ,1565,2559.97
+2023,2,infrastructure and support,RN,125,1738.33
+2023,2,infrastructure and support,RO,79,1735.73
+2023,2,infrastructure and support,RS,1508,2586.21
+2023,2,infrastructure and support,SC,2130,2312.46
+2023,2,infrastructure and support,SE,139,1912.17
+2023,2,infrastructure and support,SP,9786,2883.37
+2023,2,infrastructure and support,TO,90,1738.33
+2023,2,management,BA,49,5975.17
+2023,2,management,BR,3070,13874.75
+2023,2,management,CE,44,9345.28
+2023,2,management,DF,132,9344.40
+2023,2,management,GO,54,9144.18
+2023,2,management,MG,242,10414.39
+2023,2,management,PE,59,9271.11
+2023,2,management,PR,136,11580.22
+2023,2,management,RJ,173,12718.52
+2023,2,management,RS,117,10414.39
+2023,2,management,SC,104,8774.40
+2023,2,management,SP,1803,16803.88
+2023,2,security,BR,864,7057.63
+2023,2,security,DF,74,5957.82
+2023,2,security,MG,42,8175.12
+2023,2,security,RJ,67,7284.24
+2023,2,security,RS,56,5137.33
+2023,2,security,SP,514,8100.08
+2023,3,data,BR,906,8377.91
+2023,3,data,DF,76,10954.60
+2023,3,data,MG,71,5778.84
+2023,3,data,PR,38,9035.38
+2023,3,data,RJ,79,5778.84
+2023,3,data,RS,38,6917.68
+2023,3,data,SP,513,9320.71
+2023,3,development,AL,50,3545.44
+2023,3,development,AM,240,6342.14
+2023,3,development,BA,405,3672.63
+2023,3,development,BR,25661,6553.41
+2023,3,development,CE,441,4265.87
+2023,3,development,DF,1344,9201.00
+2023,3,development,ES,314,5598.12
+2023,3,development,GO,305,3753.77
+2023,3,development,MA,47,3055.76
+2023,3,development,MG,2185,5215.96
+2023,3,development,MS,108,3903.69
+2023,3,development,MT,139,3716.88
+2023,3,development,PA,112,2938.15
+2023,3,development,PB,112,3460.27
+2023,3,development,PE,390,4035.90
+2023,3,development,PI,39,2484.90
+2023,3,development,PR,1590,4544.29
+2023,3,development,RJ,1719,6900.75
+2023,3,development,RN,86,2661.41
+2023,3,development,RS,1468,5765.58
+2023,3,development,SC,1292,4600.50
+2023,3,development,SE,89,3182.60
+2023,3,development,SP,13099,8050.88
+2023,3,development,TO,37,2283.17
+2023,3,infrastructure and support,AL,86,1979.32
+2023,3,infrastructure and support,AM,220,2403.09
+2023,3,infrastructure and support,BA,580,1962.55
+2023,3,infrastructure and support,BR,23954,2491.84
+2023,3,infrastructure and support,CE,686,2195.37
+2023,3,infrastructure and support,DF,705,2465.36
+2023,3,infrastructure and support,ES,411,2239.43
+2023,3,infrastructure and support,GO,581,2123.80
+2023,3,infrastructure and support,MA,173,1837.40
+2023,3,infrastructure and support,MG,2115,2306.23
+2023,3,infrastructure and support,MS,251,2007.77
+2023,3,infrastructure and support,MT,368,2306.23
+2023,3,infrastructure and support,PA,247,2070.23
+2023,3,infrastructure and support,PB,161,1862.33
+2023,3,infrastructure and support,PE,398,2081.25
+2023,3,infrastructure and support,PI,114,2311.54
+2023,3,infrastructure and support,PR,1780,2205.52
+2023,3,infrastructure and support,RJ,1812,2447.97
+2023,3,infrastructure and support,RN,156,1871.06
+2023,3,infrastructure and support,RO,100,1744.00
+2023,3,infrastructure and support,RS,1395,2714.03
+2023,3,infrastructure and support,SC,2026,2300.25
+2023,3,infrastructure and support,SE,133,2030.11
+2023,3,infrastructure and support,SP,9312,2882.79
+2023,3,infrastructure and support,TO,91,1794.30
+2023,3,management,BA,45,6356.72
+2023,3,management,BR,2855,13869.21
+2023,3,management,CE,68,9201.00
+2023,3,management,DF,132,10376.52
+2023,3,management,ES,36,8717.38
+2023,3,management,GO,48,6837.91
+2023,3,management,MG,211,11501.25
+2023,3,management,PE,31,5606.03
+2023,3,management,PR,142,10707.51
+2023,3,management,RJ,170,13869.21
+2023,3,management,RS,86,12529.09
+2023,3,management,SC,105,8386.49
+2023,3,management,SP,1650,16874.16
+2023,3,security,BR,902,8050.88
+2023,3,security,DF,49,7265.34
+2023,3,security,MG,39,6900.75
+2023,3,security,RJ,75,8167.22
+2023,3,security,RS,35,7475.81
+2023,3,security,SC,32,9533.93
+2023,3,security,SP,557,9109.61
+2023,4,data,BR,820,8167.83
+2023,4,data,DF,77,10922.84
+2023,4,data,MG,54,8608.73
+2023,4,data,RJ,54,7311.12
+2023,4,data,RS,48,6865.01
+2023,4,data,SP,448,8834.26
+2023,4,development,AL,46,3517.68
+2023,4,development,AM,167,5736.86
+2023,4,development,BA,316,5026.89
+2023,4,development,BR,22571,6970.04
+2023,4,development,CE,347,4629.62
+2023,4,development,DF,1194,9048.65
+2023,4,development,ES,355,9432.31
+2023,4,development,GO,280,3691.58
+2023,4,development,MA,42,3723.35
+2023,4,development,MG,1980,5507.38
+2023,4,development,MS,90,3620.76
+2023,4,development,MT,111,3740.80
+2023,4,development,PA,94,3341.70
+2023,4,development,PB,80,3733.38
+2023,4,development,PE,538,6537.72
+2023,4,development,PI,33,2983.17
+2023,4,development,PR,1333,5148.76
+2023,4,development,RJ,1344,7437.09
+2023,4,development,RN,90,2462.48
+2023,4,development,RS,1364,6826.78
+2023,4,development,SC,1079,5120.08
+2023,4,development,SE,64,3027.55
+2023,4,development,SP,11554,8031.60
+2023,4,infrastructure and support,AL,77,1811.59
+2023,4,infrastructure and support,AM,125,2288.34
+2023,4,infrastructure and support,BA,519,2059.50
+2023,4,infrastructure and support,BR,21537,2483.20
+2023,4,infrastructure and support,CE,493,1965.59
+2023,4,infrastructure and support,DF,674,2330.03
+2023,4,infrastructure and support,ES,382,2419.43
+2023,4,infrastructure and support,GO,552,2074.68
+2023,4,infrastructure and support,MA,151,1774.96
+2023,4,infrastructure and support,MG,1910,2295.63
+2023,4,infrastructure and support,MS,198,2010.57
+2023,4,infrastructure and support,MT,350,2365.43
+2023,4,infrastructure and support,PA,369,1789.69
+2023,4,infrastructure and support,PB,123,1838.86
+2023,4,infrastructure and support,PE,352,2281.96
+2023,4,infrastructure and support,PI,115,2010.01
+2023,4,infrastructure and support,PR,1420,2402.75
+2023,4,infrastructure and support,RJ,1541,2730.71
+2023,4,infrastructure and support,RN,134,1806.18
+2023,4,infrastructure and support,RO,102,1721.06
+2023,4,infrastructure and support,RS,1376,2586.01
+2023,4,infrastructure and support,SC,1940,2136.12
+2023,4,infrastructure and support,SE,111,1786.65
+2023,4,infrastructure and support,SP,8428,2746.00
+2023,4,infrastructure and support,TO,65,1803.68
+2023,4,management,BA,51,6041.21
+2023,4,management,BR,2658,13730.02
+2023,4,management,CE,40,6561.44
+2023,4,management,DF,117,11473.72
+2023,4,management,ES,57,8533.47
+2023,4,management,GO,51,8384.99
+2023,4,management,MG,195,10297.51
+2023,4,management,PE,35,8613.88
+2023,4,management,PR,116,13653.56
+2023,4,management,RJ,208,14656.25
+2023,4,management,RS,117,9702.31
+2023,4,management,SC,111,10240.17
+2023,4,management,SP,1440,17066.94
+2023,4,security,BR,868,7964.57
+2023,4,security,DF,46,7229.76
+2023,4,security,ES,40,4933.28
+2023,4,security,MG,37,7395.68
+2023,4,security,RJ,67,6940.51
+2023,4,security,RS,40,8996.02
+2023,4,security,SP,529,8581.26
+2024,1,data,BR,929,7853.41
+2024,1,data,DF,57,9536.28
+2024,1,data,MG,82,5098.67
+2024,1,data,PR,37,5048.62
+2024,1,data,RJ,70,7218.47
+2024,1,data,RS,37,6882.73
+2024,1,data,SC,37,7978.74
+2024,1,data,SP,518,8975.33
+2024,1,development,AL,54,2353.78
+2024,1,development,AM,208,5663.78
+2024,1,development,BA,387,4501.56
+2024,1,development,BR,25631,6594.62
+2024,1,development,CE,466,5618.55
+2024,1,development,DF,1117,8979.13
+2024,1,development,ES,316,4723.99
+2024,1,development,GO,369,3377.28
+2024,1,development,MA,67,3168.29
+2024,1,development,MG,2368,5325.28
+2024,1,development,MS,132,3604.06
+2024,1,development,MT,156,2829.32
+2024,1,development,PA,125,3926.70
+2024,1,development,PB,113,3728.55
+2024,1,development,PE,497,5438.58
+2024,1,development,PI,53,2809.28
+2024,1,development,PR,1595,4775.77
+2024,1,development,RJ,1441,6731.49
+2024,1,development,RN,95,3622.40
+2024,1,development,RO,31,1699.56
+2024,1,development,RS,1548,6094.70
+2024,1,development,SC,1619,5048.62
+2024,1,development,SE,133,2266.08
+2024,1,development,SP,12672,7811.41
+2024,1,development,TO,41,3059.09
+2024,1,infrastructure and support,AL,87,1812.86
+2024,1,infrastructure and support,AM,225,2100.19
+2024,1,infrastructure and support,BA,555,1818.63
+2024,1,infrastructure and support,BR,24267,2468.21
+2024,1,infrastructure and support,CE,680,2063.94
+2024,1,infrastructure and support,DF,732,2644.98
+2024,1,infrastructure and support,ES,532,2442.12
+2024,1,infrastructure and support,GO,612,2065.79
+2024,1,infrastructure and support,MA,137,1802.32
+2024,1,infrastructure and support,MG,2195,2308.88
+2024,1,infrastructure and support,MS,237,2039.47
+2024,1,infrastructure and support,MT,397,2247.42
+2024,1,infrastructure and support,PA,553,1795.07
+2024,1,infrastructure and support,PB,167,2026.40
+2024,1,infrastructure and support,PE,458,2020.96
+2024,1,infrastructure and support,PI,106,2372.45
+2024,1,infrastructure and support,PR,1678,2355.11
+2024,1,infrastructure and support,RJ,1486,2449.48
+2024,1,infrastructure and support,RN,118,1747.80
+2024,1,infrastructure and support,RO,131,1699.56
+2024,1,infrastructure and support,RS,1457,2468.21
+2024,1,infrastructure and support,SC,2080,2283.65
+2024,1,infrastructure and support,SE,149,1666.22
+2024,1,infrastructure and support,SP,9346,2733.19
+2024,1,infrastructure and support,TO,102,1858.51
+2024,1,management,BA,44,6457.75
+2024,1,management,BR,2930,13484.53
+2024,1,management,CE,56,6723.66
+2024,1,management,DF,92,11274.77
+2024,1,management,ES,33,6009.72
+2024,1,management,GO,54,9614.38
+2024,1,management,MG,228,10141.77
+2024,1,management,PE,42,10097.24
+2024,1,management,PR,159,11219.16
+2024,1,management,RJ,177,13566.41
+2024,1,management,RS,131,10090.06
+2024,1,management,SC,99,8989.69
+2024,1,management,SP,1665,16451.13
+2024,1,security,BR,896,6798.23
+2024,1,security,DF,41,7073.35
+2024,1,security,MG,36,6289.19
+2024,1,security,PR,30,6152.01
+2024,1,security,RJ,66,6458.31
+2024,1,security,RS,42,6216.22
+2024,1,security,SC,40,9065.89
+2024,1,security,SP,560,7292.45
+2024,2,data,BR,1256,8493.65
+2024,2,data,DF,138,10188.19
+2024,2,data,MG,90,5382.66
+2024,2,data,PR,57,4917.74
+2024,2,data,RJ,102,6887.05
+2024,2,data,RS,51,6904.45
+2024,2,data,SC,39,6130.15
+2024,2,data,SP,657,9015.51
+2024,2,development,AL,56,4462.78
+2024,2,development,AM,244,5562.75
+2024,2,development,BA,418,3885.77
+2024,2,development,BR,27874,7225.85
+2024,2,development,CE,450,4738.91
+2024,2,development,DF,1211,9199.17
+2024,2,development,ES,281,5029.51
+2024,2,development,GO,410,4009.56
+2024,2,development,MA,73,3156.30
+2024,2,development,MG,2474,6045.21
+2024,2,development,MS,121,3688.47
+2024,2,development,MT,176,3330.66
+2024,2,development,PA,106,3337.65
+2024,2,development,PB,127,4518.28
+2024,2,development,PE,526,5375.09
+2024,2,development,PI,61,2905.94
+2024,2,development,PR,1782,5551.10
+2024,2,development,RJ,1559,7787.86
+2024,2,development,RN,101,3184.68
+2024,2,development,RO,30,1788.27
+2024,2,development,RS,1620,6230.28
+2024,2,development,SC,1665,5618.15
+2024,2,development,SE,107,2813.28
+2024,2,development,SP,14217,8344.13
+2024,2,development,TO,32,2336.36
+2024,2,infrastructure and support,AL,75,1998.39
+2024,2,infrastructure and support,AM,212,2123.57
+2024,2,infrastructure and support,BA,635,1853.61
+2024,2,infrastructure and support,BR,24924,2532.14
+2024,2,infrastructure and support,CE,664,2041.67
+2024,2,infrastructure and support,DF,773,2785.72
+2024,2,infrastructure and support,ES,546,2492.44
+2024,2,infrastructure and support,GO,641,2225.10
+2024,2,infrastructure and support,MA,165,1802.36
+2024,2,infrastructure and support,MG,2204,2300.28
+2024,2,infrastructure and support,MS,239,2198.23
+2024,2,infrastructure and support,MT,406,2241.08
+2024,2,infrastructure and support,PA,361,1810.06
+2024,2,infrastructure and support,PB,179,1998.39
+2024,2,infrastructure and support,PE,503,2098.31
+2024,2,infrastructure and support,PI,288,2086.30
+2024,2,infrastructure and support,PR,1716,2535.09
+2024,2,infrastructure and support,RJ,1662,2540.40
+2024,2,infrastructure and support,RN,150,1729.58
+2024,2,infrastructure and support,RO,102,1788.27
+2024,2,infrastructure and support,RS,1395,2630.79
+2024,2,infrastructure and support,SC,1963,2586.59
+2024,2,infrastructure and support,SE,156,1992.92
+2024,2,infrastructure and support,SP,9749,2814.86
+2024,2,infrastructure and support,TO,89,1788.27
+2024,2,management,BA,43,4712.77
+2024,2,management,BR,3384,13906.89
+2024,2,management,CE,62,11670.13
+2024,2,management,DF,119,12052.94
+2024,2,management,ES,32,10049.34
+2024,2,management,GO,40,7779.70
+2024,2,management,MG,249,11125.51
+2024,2,management,PE,54,8438.51
+2024,2,management,PR,173,9991.97
+2024,2,management,RJ,193,14461.65
+2024,2,management,RS,145,10569.23
+2024,2,management,SC,131,9516.17
+2024,2,management,SP,1987,16653.29
+2024,2,security,BR,1002,8121.62
+2024,2,security,DF,38,8705.90
+2024,2,security,MG,45,6188.98
+2024,2,security,PR,41,5117.73
+2024,2,security,RJ,53,8093.50
+2024,2,security,RS,52,4623.43
+2024,2,security,SC,70,27089.35
+2024,2,security,SP,638,8531.18
+2024,3,data,BR,1319,8677.99
+2024,3,data,DF,51,10128.36
+2024,3,data,MG,105,7190.55
+2024,3,data,PR,33,7743.66
+2024,3,data,RJ,131,8716.17
+2024,3,data,RS,56,8794.66
+2024,3,data,SC,64,10750.89
+2024,3,data,SP,764,8825.45
+2024,3,development,AL,53,2212.03
+2024,3,development,AM,239,5506.96
+2024,3,development,BA,398,3854.87
+2024,3,development,BR,31015,7368.96
+2024,3,development,CE,515,4915.51
+2024,3,development,DF,1091,8811.13
+2024,3,development,ES,418,4791.03
+2024,3,development,GO,349,4202.86
+2024,3,development,MA,71,2423.06
+2024,3,development,MG,2625,5723.01
+2024,3,development,MS,156,3839.86
+2024,3,development,MT,169,4427.59
+2024,3,development,PA,101,3318.05
+2024,3,development,PB,146,5165.85
+2024,3,development,PE,591,5404.00
+2024,3,development,PI,46,3311.11
+2024,3,development,PR,1782,5530.08
+2024,3,development,RJ,1744,7636.36
+2024,3,development,RN,86,3254.79
+2024,3,development,RS,2220,7543.00
+2024,3,development,SC,1808,6083.09
+2024,3,development,SE,91,2231.06
+2024,3,development,SP,16239,8551.20
+2024,3,infrastructure and support,AL,87,1982.50
+2024,3,infrastructure and support,AM,220,2212.48
+2024,3,infrastructure and support,BA,587,1990.83
+2024,3,infrastructure and support,BR,24892,2560.94
+2024,3,infrastructure and support,CE,632,2143.21
+2024,3,infrastructure and support,DF,709,2423.06
+2024,3,infrastructure and support,ES,459,2460.84
+2024,3,infrastructure and support,GO,580,2212.48
+2024,3,infrastructure and support,MA,169,1842.99
+2024,3,infrastructure and support,MG,2172,2423.06
+2024,3,infrastructure and support,MS,239,2092.64
+2024,3,infrastructure and support,MT,428,2307.81
+2024,3,infrastructure and support,PA,339,1946.56
+2024,3,infrastructure and support,PB,193,2152.25
+2024,3,infrastructure and support,PE,507,1991.23
+2024,3,infrastructure and support,PI,70,2069.71
+2024,3,infrastructure and support,PR,1679,2543.84
+2024,3,infrastructure and support,RJ,1701,2609.49
+2024,3,infrastructure and support,RN,142,1803.68
+2024,3,infrastructure and support,RO,103,1773.24
+2024,3,infrastructure and support,RS,1487,2624.70
+2024,3,infrastructure and support,SC,2185,2483.50
+2024,3,infrastructure and support,SE,166,2212.48
+2024,3,infrastructure and support,SP,9890,2931.53
+2024,3,infrastructure and support,TO,87,1830.71
+2024,3,management,BA,53,5506.96
+2024,3,management,BR,3466,13795.50
+2024,3,management,CE,52,9381.55
+2024,3,management,DF,130,11125.10
+2024,3,management,ES,45,8466.53
+2024,3,management,GO,51,6608.35
+2024,3,management,MG,263,11248.57
+2024,3,management,PE,44,5519.07
+2024,3,management,PR,175,11060.16
+2024,3,management,RJ,204,13972.45
+2024,3,management,RS,160,11037.04
+2024,3,management,SC,129,10162.83
+2024,3,management,SP,2034,16520.87
+2024,3,security,BR,1128,7396.47
+2024,3,security,DF,92,5506.96
+2024,3,security,MG,52,6458.56
+2024,3,security,PE,35,4177.48
+2024,3,security,PR,43,6057.65
+2024,3,security,RJ,69,6608.35
+2024,3,security,RS,55,6898.02
+2024,3,security,SC,65,26433.40
+2024,3,security,SP,645,8166.77
+2024,4,data,BR,1056,8672.96
+2024,4,data,DF,60,10170.38
+2024,4,data,MG,86,6529.09
+2024,4,data,RJ,70,8119.07
+2024,4,data,RS,44,7637.02
+2024,4,data,SC,40,7924.67
+2024,4,data,SP,624,9533.76
+2024,4,development,AL,40,2553.88
+2024,4,development,AM,243,5476.29
+2024,4,development,BA,370,4341.44
+2024,4,development,BR,26539,7597.52
+2024,4,development,CE,423,5363.85
+2024,4,development,DF,1162,8892.27
+2024,4,development,ES,285,5680.13
+2024,4,development,GO,321,3273.01
+2024,4,development,MA,46,2607.57
+2024,4,development,MG,2302,6512.16
+2024,4,development,MS,126,3331.57
+2024,4,development,MT,128,3808.63
+2024,4,development,PA,106,3536.20
+2024,4,development,PB,179,4475.87
+2024,4,development,PE,566,6285.69
+2024,4,development,PI,36,2876.20
+2024,4,development,PR,1493,5476.29
+2024,4,development,RJ,1426,7119.18
+2024,4,development,RN,67,2957.20
+2024,4,development,RS,1775,7228.70
+2024,4,development,SC,1565,7557.28
+2024,4,development,SE,88,2948.10
+2024,4,development,SP,13714,8588.89
+2024,4,infrastructure and support,AL,70,2186.14
+2024,4,infrastructure and support,AM,185,2276.50
+2024,4,infrastructure and support,AP,39,2400.21
+2024,4,infrastructure and support,BA,528,1861.94
+2024,4,infrastructure and support,BR,22165,2604.86
+2024,4,infrastructure and support,CE,685,2205.58
+2024,4,infrastructure and support,DF,999,4634.48
+2024,4,infrastructure and support,ES,415,2436.63
+2024,4,infrastructure and support,GO,545,2170.72
+2024,4,infrastructure and support,MA,160,2078.73
+2024,4,infrastructure and support,MG,1805,2387.79
+2024,4,infrastructure and support,MS,195,2062.18
+2024,4,infrastructure and support,MT,329,2300.04
+2024,4,infrastructure and support,PA,264,1819.39
+2024,4,infrastructure and support,PB,178,1967.64
+2024,4,infrastructure and support,PE,440,2455.52
+2024,4,infrastructure and support,PI,88,2050.19
+2024,4,infrastructure and support,PR,1406,2458.85
+2024,4,infrastructure and support,RJ,1569,2519.09
+2024,4,infrastructure and support,RN,154,1858.32
+2024,4,infrastructure and support,RO,103,1752.41
+2024,4,infrastructure and support,RS,1439,2628.62
+2024,4,infrastructure and support,SC,1926,2562.05
+2024,4,infrastructure and support,SE,183,2541.20
+2024,4,infrastructure and support,SP,8337,2923.42
+2024,4,infrastructure and support,TO,86,1713.05
+2024,4,management,BA,37,8140.20
+2024,4,management,BR,3032,14238.36
+2024,4,management,CE,64,13849.66
+2024,4,management,DF,128,11796.50
+2024,4,management,GO,36,8271.23
+2024,4,management,MG,237,12757.41
+2024,4,management,PE,54,10614.40
+2024,4,management,PR,149,10466.12
+2024,4,management,RJ,147,15596.98
+2024,4,management,RS,148,11477.87
+2024,4,management,SC,126,7637.02
+2024,4,management,SP,1764,17365.75
+2024,4,security,BR,908,7666.81
+2024,4,security,DF,55,6571.55
+2024,4,security,MG,42,6321.07
+2024,4,security,RJ,58,7666.81
+2024,4,security,RS,62,7054.84
+2024,4,security,SC,45,25093.07
+2024,4,security,SP,528,8227.24
+2025,1,data,BR,1206,7933.94
+2025,1,data,DF,61,7445.60
+2025,1,data,MG,78,5959.02
+2025,1,data,PR,47,5959.94
+2025,1,data,RJ,65,8022.10
+2025,1,data,RS,45,5765.22
+2025,1,data,SC,46,6116.03
+2025,1,data,SP,729,9360.18
+2025,1,development,AL,56,2400.99
+2025,1,development,AM,201,4984.68
+2025,1,development,BA,396,3296.06
+2025,1,development,BR,27831,6417.68
+2025,1,development,CE,425,4278.45
+2025,1,development,DF,1081,8043.49
+2025,1,development,ES,335,5172.08
+2025,1,development,GO,369,3563.60
+2025,1,development,MA,75,2435.51
+2025,1,development,MG,2325,5318.29
+2025,1,development,MS,122,3628.77
+2025,1,development,MT,155,3190.97
+2025,1,development,PA,138,3250.88
+2025,1,development,PB,142,3607.92
+2025,1,development,PE,661,5348.07
+2025,1,development,PI,55,2383.98
+2025,1,development,PR,1678,4785.33
+2025,1,development,RJ,1462,6221.84
+2025,1,development,RN,86,2233.68
+2025,1,development,RO,43,1764.86
+2025,1,development,RS,1722,5561.49
+2025,1,development,SC,1817,4962.39
+2025,1,development,SE,134,2245.73
+2025,1,development,SP,14275,7752.70
+2025,1,development,TO,55,3076.81
+2025,1,infrastructure and support,AC,31,2528.41
+2025,1,infrastructure and support,AL,154,2497.22
+2025,1,infrastructure and support,AM,204,2125.29
+2025,1,infrastructure and support,BA,639,1914.58
+2025,1,infrastructure and support,BR,25854,2515.83
+2025,1,infrastructure and support,CE,788,2153.93
+2025,1,infrastructure and support,DF,710,2420.25
+2025,1,infrastructure and support,ES,496,2308.65
+2025,1,infrastructure and support,GO,734,2167.25
+2025,1,infrastructure and support,MA,140,1996.25
+2025,1,infrastructure and support,MG,2138,2303.87
+2025,1,infrastructure and support,MS,288,2127.31
+2025,1,infrastructure and support,MT,377,2246.19
+2025,1,infrastructure and support,PA,359,1837.68
+2025,1,infrastructure and support,PB,285,2038.14
+2025,1,infrastructure and support,PE,511,2366.58
+2025,1,infrastructure and support,PI,141,2167.25
+2025,1,infrastructure and support,PR,1898,2406.63
+2025,1,infrastructure and support,RJ,1826,2334.92
+2025,1,infrastructure and support,RN,209,1784.34
+2025,1,infrastructure and support,RO,82,1829.04
+2025,1,infrastructure and support,RS,1515,2565.52
+2025,1,infrastructure and support,SC,2150,2492.34
+2025,1,infrastructure and support,SE,144,1930.53
+2025,1,infrastructure and support,SP,9855,2843.16
+2025,1,infrastructure and support,TO,133,1845.76
+2025,1,management,BA,35,6417.68
+2025,1,management,BR,3157,12835.47
+2025,1,management,CE,50,8398.10
+2025,1,management,DF,98,11138.70
+2025,1,management,ES,40,7520.29
+2025,1,management,GO,54,6571.78
+2025,1,management,MG,236,11647.96
+2025,1,management,PE,66,9255.14
+2025,1,management,PR,149,9923.92
+2025,1,management,RJ,163,12300.56
+2025,1,management,RS,166,11701.69
+2025,1,management,SC,149,9752.63
+2025,1,management,SP,1782,16079.31
+2025,1,security,BR,843,7563.71
+2025,1,security,DF,55,7447.72
+2025,1,security,MG,37,5304.16
+2025,1,security,PR,39,5788.73
+2025,1,security,RJ,51,7557.68
+2025,1,security,SC,42,14778.20
+2025,1,security,SP,498,8342.99
+2025,2,data,BR,1425,8430.62
+2025,2,data,DF,73,9703.59
+2025,2,data,MG,117,6422.73
+2025,2,data,PR,40,8477.45
+2025,2,data,RJ,87,7327.54
+2025,2,data,RS,72,6330.55
+2025,2,data,SC,57,8703.33
+2025,2,data,SP,830,9175.38
+2025,2,development,AL,56,2324.22
+2025,2,development,AM,271,5295.52
+2025,2,development,BA,402,4305.92
+2025,2,development,BR,30569,7290.87
+2025,2,development,CE,561,4942.68
+2025,2,development,DF,1147,8430.62
+2025,2,development,ES,427,6010.41
+2025,2,development,GO,359,3365.30
+2025,2,development,MA,72,2107.65
+2025,2,development,MG,2594,5736.27
+2025,2,development,MS,124,3706.86
+2025,2,development,MT,159,3697.25
+2025,2,development,PA,120,3107.52
+2025,2,development,PB,118,4586.18
+2025,2,development,PE,675,5299.39
+2025,2,development,PI,69,2330.03
+2025,2,development,PR,1781,5058.37
+2025,2,development,RJ,1751,7304.66
+2025,2,development,RN,104,3040.03
+2025,2,development,RS,1914,6884.17
+2025,2,development,SC,2076,6364.13
+2025,2,development,SE,115,2979.52
+2025,2,development,SP,15570,8454.42
+2025,2,development,TO,47,3177.31
+2025,2,infrastructure and support,AL,101,2066.18
+2025,2,infrastructure and support,AM,207,2323.98
+2025,2,infrastructure and support,BA,559,1848.62
+2025,2,infrastructure and support,BR,26406,2545.38
+2025,2,infrastructure and support,CE,816,2194.07
+2025,2,infrastructure and support,DF,889,2683.66
+2025,2,infrastructure and support,ES,475,2467.14
+2025,2,infrastructure and support,GO,712,2218.58
+2025,2,infrastructure and support,MA,140,1842.32
+2025,2,infrastructure and support,MG,2349,2429.62
+2025,2,infrastructure and support,MS,236,2118.21
+2025,2,infrastructure and support,MT,421,2318.42
+2025,2,infrastructure and support,PA,311,1868.84
+2025,2,infrastructure and support,PB,239,1959.86
+2025,2,infrastructure and support,PE,589,2280.74
+2025,2,infrastructure and support,PI,119,2133.97
+2025,2,infrastructure and support,PR,1743,2551.19
+2025,2,infrastructure and support,RJ,1584,2423.09
+2025,2,infrastructure and support,RN,174,1903.13
+2025,2,infrastructure and support,RO,97,1828.29
+2025,2,infrastructure and support,RS,1604,2529.19
+2025,2,infrastructure and support,SC,2032,2535.26
+2025,2,infrastructure and support,SE,122,1906.39
+2025,2,infrastructure and support,SP,10710,2823.44
+2025,2,infrastructure and support,TO,114,1864.87
+2025,2,management,BA,42,5968.41
+2025,2,management,BR,3656,13699.76
+2025,2,management,CE,80,12220.75
+2025,2,management,DF,143,11592.10
+2025,2,management,GO,50,8389.55
+2025,2,management,MG,307,11619.92
+2025,2,management,PE,71,8497.64
+2025,2,management,PR,153,8483.55
+2025,2,management,RJ,184,13420.96
+2025,2,management,RS,144,12676.28
+2025,2,management,SC,149,10508.33
+2025,2,management,SP,2174,15914.37
+2025,2,security,BR,978,7848.71
+2025,2,security,DF,54,6610.47
+2025,2,security,MG,56,7025.80
+2025,2,security,PR,34,5825.07
+2025,2,security,RJ,69,7394.50
+2025,2,security,RS,68,6338.79
+2025,2,security,SC,64,27024.93
+2025,2,security,SP,560,8061.44
+2025,3,data,BR,1343,8408.76
+2025,3,data,DF,59,9369.35
+2025,3,data,MG,91,7334.77
+2025,3,data,PR,43,4991.20
+2025,3,data,RJ,74,8171.44
+2025,3,data,RS,83,6839.64
+2025,3,data,SC,51,5781.02
+2025,3,data,SP,805,9843.65
+2025,3,development,AL,40,3156.76
+2025,3,development,AM,200,6062.37
+2025,3,development,BA,457,4524.68
+2025,3,development,BR,32651,7330.58
+2025,3,development,CE,492,5807.34
+2025,3,development,DF,1248,8587.25
+2025,3,development,ES,398,6913.49
+2025,3,development,GO,378,3724.45
+2025,3,development,MA,74,2308.15
+2025,3,development,MG,2688,5886.13
+2025,3,development,MS,119,3294.36
+2025,3,development,MT,183,4103.78
+2025,3,development,PA,91,3213.58
+2025,3,development,PB,147,3701.94
+2025,3,development,PE,732,5468.70
+2025,3,development,PI,68,2588.54
+2025,3,development,PR,1880,5228.14
+2025,3,development,RJ,1841,6728.40
+2025,3,development,RN,128,2943.06
+2025,3,development,RO,38,3036.20
+2025,3,development,RS,2088,7357.66
+2025,3,development,SC,1966,6310.04
+2025,3,development,SE,94,2865.08
+2025,3,development,SP,17224,8377.80
+2025,3,development,TO,47,3762.85
+2025,3,infrastructure and support,AL,83,1891.97
+2025,3,infrastructure and support,AM,209,2367.57
+2025,3,infrastructure and support,BA,624,2094.65
+2025,3,infrastructure and support,BR,26647,2618.06
+2025,3,infrastructure and support,CE,796,2209.78
+2025,3,infrastructure and support,DF,855,2417.52
+2025,3,infrastructure and support,ES,494,2467.72
+2025,3,infrastructure and support,GO,696,2163.24
+2025,3,infrastructure and support,MA,161,1828.90
+2025,3,infrastructure and support,MG,2585,2356.26
+2025,3,infrastructure and support,MS,223,2094.45
+2025,3,infrastructure and support,MT,628,3153.28
+2025,3,infrastructure and support,PA,417,1894.05
+2025,3,infrastructure and support,PB,217,2102.19
+2025,3,infrastructure and support,PE,596,2232.03
+2025,3,infrastructure and support,PI,146,2123.33
+2025,3,infrastructure and support,PR,1661,2575.71
+2025,3,infrastructure and support,RJ,1658,2618.06
+2025,3,infrastructure and support,RN,157,1806.74
+2025,3,infrastructure and support,RO,99,1866.45
+2025,3,infrastructure and support,RS,1636,2590.49
+2025,3,infrastructure and support,SC,2149,2627.74
+2025,3,infrastructure and support,SE,123,1910.89
+2025,3,infrastructure and support,SP,10273,2946.31
+2025,3,infrastructure and support,TO,108,1993.40
+2025,3,management,BA,52,7348.17
+2025,3,management,BR,3539,13679.28
+2025,3,management,CE,64,8561.07
+2025,3,management,DF,137,9996.39
+2025,3,management,ES,44,10710.65
+2025,3,management,GO,53,5255.47
+2025,3,management,MG,286,12065.34
+2025,3,management,PE,79,9817.03
+2025,3,management,PR,154,10491.60
+2025,3,management,RJ,174,12603.67
+2025,3,management,RS,152,11651.85
+2025,3,management,SC,166,10105.72
+2025,3,management,SP,2038,17197.48
+2025,3,security,BR,1164,7212.86
+2025,3,security,DF,38,7693.62
+2025,3,security,MG,66,5888.70
+2025,3,security,PR,49,4483.17
+2025,3,security,RJ,64,5547.59
+2025,3,security,RS,64,6806.96
+2025,3,security,SC,63,26306.30
+2025,3,security,SP,697,7365.76
+2025,4,data,BR,1311,8954.10
+2025,4,data,CE,38,14346.35
+2025,4,data,DF,55,10826.07
+2025,4,data,MG,88,8746.88
+2025,4,data,PR,59,8146.35
+2025,4,data,RJ,56,6012.19
+2025,4,data,RS,80,6599.91
+2025,4,data,SC,44,7833.03
+2025,4,data,SP,784,9675.97
+2025,4,development,AL,45,3133.21
+2025,4,development,AM,174,5580.35
+2025,4,development,BA,436,5810.89
+2025,4,development,BR,27435,7323.99
+2025,4,development,CE,487,5951.26
+2025,4,development,DF,967,8564.11
+2025,4,development,ES,367,7443.25
+2025,4,development,GO,300,3828.66
+2025,4,development,MA,52,2240.88
+2025,4,development,MG,2368,6238.14
+2025,4,development,MS,112,3436.29
+2025,4,development,MT,181,3296.29
+2025,4,development,PA,81,3035.74
+2025,4,development,PB,119,3759.85
+2025,4,development,PE,771,6245.81
+2025,4,development,PI,55,2519.14
+2025,4,development,PR,1386,5231.42
+2025,4,development,RJ,1476,6860.85
+2025,4,development,RN,83,3766.62
+2025,4,development,RO,30,1896.46
+2025,4,development,RS,1688,7310.83
+2025,4,development,SC,1604,6788.62
+2025,4,development,SE,96,2702.96
+2025,4,development,SP,14481,8370.27
+2025,4,development,TO,37,3029.12
+2025,4,infrastructure and support,AL,79,1952.52
+2025,4,infrastructure and support,AM,198,2922.15
+2025,4,infrastructure and support,BA,560,2004.36
+2025,4,infrastructure and support,BR,23318,2615.71
+2025,4,infrastructure and support,CE,653,2280.41
+2025,4,infrastructure and support,DF,865,2929.59
+2025,4,infrastructure and support,ES,373,2378.93
+2025,4,infrastructure and support,GO,583,2092.57
+2025,4,infrastructure and support,MA,130,1932.18
+2025,4,infrastructure and support,MG,2003,2406.45
+2025,4,infrastructure and support,MS,212,2301.82
+2025,4,infrastructure and support,MT,336,2498.32
+2025,4,infrastructure and support,PA,299,2255.01
+2025,4,infrastructure and support,PB,155,2092.57
+2025,4,infrastructure and support,PE,699,2615.71
+2025,4,infrastructure and support,PI,123,2113.61
+2025,4,infrastructure and support,PR,1544,2611.01
+2025,4,infrastructure and support,RJ,1506,2603.67
+2025,4,infrastructure and support,RN,162,1879.93
+2025,4,infrastructure and support,RO,110,1832.44
+2025,4,infrastructure and support,RS,1459,2591.34
+2025,4,infrastructure and support,SC,1677,2631.92
+2025,4,infrastructure and support,SE,120,1959.69
+2025,4,infrastructure and support,SP,9332,3056.28
+2025,4,infrastructure and support,TO,86,2027.26
+2025,4,management,BA,38,6800.09
+2025,4,management,BR,3223,13907.95
+2025,4,management,CE,61,8765.09
+2025,4,management,DF,123,11129.76
+2025,4,management,ES,35,11138.36
+2025,4,management,GO,47,8355.23
+2025,4,management,MG,218,11479.89
+2025,4,management,PE,80,9612.38
+2025,4,management,PR,145,10462.84
+2025,4,management,RJ,145,13532.59
+2025,4,management,RS,146,12373.27
+2025,4,management,SC,110,11509.12
+2025,4,management,SP,1964,16465.72
+2025,4,security,BR,1108,7505.21
+2025,4,security,DF,59,7533.24
+2025,4,security,MG,65,7026.54
+2025,4,security,PR,36,8194.91
+2025,4,security,RJ,76,6586.88
+2025,4,security,RS,74,6699.34
+2025,4,security,SC,70,16077.34
+2025,4,security,SP,639,7735.54
+2026,1,data,BR,1271,8491.95
+2026,1,data,DF,57,10509.39
+2026,1,data,MG,81,8300.36
+2026,1,data,PE,30,7882.67
+2026,1,data,PR,51,7781.58
+2026,1,data,RJ,71,8300.36
+2026,1,data,RS,78,7754.54
+2026,1,data,SC,59,6709.44
+2026,1,data,SP,735,9272.99
+2026,1,development,AL,62,2590.19
+2026,1,development,AM,247,5683.31
+2026,1,development,BA,515,4469.41
+2026,1,development,BR,27728,6697.16
+2026,1,development,CE,488,4668.95
+2026,1,development,DF,1263,8448.72
+2026,1,development,ES,535,8375.02
+2026,1,development,GO,365,3297.06
+2026,1,development,MA,91,2581.53
+2026,1,development,MG,2275,5187.72
+2026,1,development,MS,100,3112.63
+2026,1,development,MT,176,3256.92
+2026,1,development,PA,92,2641.65
+2026,1,development,PB,102,3364.74
+2026,1,development,PE,770,4903.44
+2026,1,development,PI,79,3064.03
+2026,1,development,PR,1585,4800.32
+2026,1,development,RJ,1458,6773.82
+2026,1,development,RN,91,2884.93
+2026,1,development,RO,35,2290.70
+2026,1,development,RS,1727,6077.56
+2026,1,development,SC,1635,5423.70
+2026,1,development,SE,113,3574.71
+2026,1,development,SP,13842,8092.85
+2026,1,infrastructure and support,AC,32,1751.56
+2026,1,infrastructure and support,AL,91,2022.26
+2026,1,infrastructure and support,AM,200,2463.58
+2026,1,infrastructure and support,BA,705,2072.68
+2026,1,infrastructure and support,BR,25676,2553.36
+2026,1,infrastructure and support,CE,748,2075.09
+2026,1,infrastructure and support,DF,832,2697.62
+2026,1,infrastructure and support,ES,436,2347.35
+2026,1,infrastructure and support,GO,694,2158.33
+2026,1,infrastructure and support,MA,156,1854.40
+2026,1,infrastructure and support,MG,2189,2365.60
+2026,1,infrastructure and support,MS,231,2144.82
+2026,1,infrastructure and support,MT,475,2451.23
+2026,1,infrastructure and support,PA,359,1909.10
+2026,1,infrastructure and support,PB,178,2209.05
+2026,1,infrastructure and support,PE,783,2022.54
+2026,1,infrastructure and support,PI,149,2369.76
+2026,1,infrastructure and support,PR,1682,2553.36
+2026,1,infrastructure and support,RJ,1482,2254.97
+2026,1,infrastructure and support,RN,173,1957.63
+2026,1,infrastructure and support,RO,108,1832.29
+2026,1,infrastructure and support,RS,1555,2593.86
+2026,1,infrastructure and support,SC,2113,2575.83
+2026,1,infrastructure and support,SE,153,1867.58
+2026,1,infrastructure and support,SP,9996,2852.93
+2026,1,infrastructure and support,TO,111,2060.66
+2026,1,management,BA,76,8440.65
+2026,1,management,BR,3350,13545.60
+2026,1,management,CE,51,5382.49
+2026,1,management,DF,141,12664.67
+2026,1,management,ES,70,12776.12
+2026,1,management,GO,37,6553.43
+2026,1,management,MG,226,11030.52
+2026,1,management,PE,84,13651.90
+2026,1,management,PR,132,9232.55
+2026,1,management,RJ,177,13643.84
+2026,1,management,RS,146,12353.33
+2026,1,management,SC,153,9788.16
+2026,1,management,SP,1899,16600.71
+2026,1,security,BR,1121,7282.95
+2026,1,security,DF,46,6954.74
+2026,1,security,MG,54,6329.46
+2026,1,security,PE,41,7149.41
+2026,1,security,PR,44,5146.60
+2026,1,security,RJ,78,6957.83
+2026,1,security,RS,61,4636.50
+2026,1,security,SC,50,12565.40
+2026,1,security,SP,688,8170.76
+2026,2,data,BR,1197,8623.65
+2026,2,data,DF,81,9778.18
+2026,2,data,MG,79,7925.93
+2026,2,data,PR,44,5317.85
+2026,2,data,RJ,69,6442.14
+2026,2,data,RS,45,6815.95
+2026,2,data,SC,33,8258.10
+2026,2,data,SP,721,10070.85
+2026,2,development,AL,62,3026.09
+2026,2,development,AM,246,5043.48
+2026,2,development,BA,359,4565.46
+2026,2,development,BR,27741,7101.83
+2026,2,development,CE,500,4575.59
+2026,2,development,DF,1188,8319.29
+2026,2,development,ES,428,7748.82
+2026,2,development,GO,385,3701.04
+2026,2,development,MA,59,2630.64
+2026,2,development,MG,2381,6057.64
+2026,2,development,MS,88,3437.21
+2026,2,development,MT,144,3771.25
+2026,2,development,PA,93,2819.84
+2026,2,development,PB,102,3256.39
+2026,2,development,PE,828,4968.24
+2026,2,development,PI,50,2517.71
+2026,2,development,PR,1418,4834.01
+2026,2,development,RJ,1537,6546.05
+2026,2,development,RN,82,3526.10
+2026,2,development,RS,1847,6874.14
+2026,2,development,SC,1552,6052.18
+2026,2,development,SE,79,3231.77
+2026,2,development,SP,14218,8428.25
+2026,2,development,TO,41,3441.07
+2026,2,infrastructure and support,AL,132,2229.85
+2026,2,infrastructure and support,AM,191,2215.59
+2026,2,infrastructure and support,BA,677,1923.58
+2026,2,infrastructure and support,BR,25464,2536.37
+2026,2,infrastructure and support,CE,782,2109.14
+2026,2,infrastructure and support,DF,861,2785.57
+2026,2,infrastructure and support,ES,503,2357.71
+2026,2,infrastructure and support,GO,658,2237.03
+2026,2,infrastructure and support,MA,152,1875.03
+2026,2,infrastructure and support,MG,2271,2367.43
+2026,2,infrastructure and support,MS,220,2118.26
+2026,2,infrastructure and support,MT,418,2544.93
+2026,2,infrastructure and support,PA,383,1845.46
+2026,2,infrastructure and support,PB,168,2084.83
+2026,2,infrastructure and support,PE,682,2032.83
+2026,2,infrastructure and support,PI,138,2141.53
+2026,2,infrastructure and support,PR,1671,2532.02
+2026,2,infrastructure and support,RJ,1624,2423.79
+2026,2,infrastructure and support,RN,162,1856.70
+2026,2,infrastructure and support,RO,88,1828.18
+2026,2,infrastructure and support,RS,1585,2521.74
+2026,2,infrastructure and support,SC,2078,2622.61
+2026,2,infrastructure and support,SE,156,1810.97
+2026,2,infrastructure and support,SP,9716,3009.64
+2026,2,infrastructure and support,TO,84,2130.24
+2026,2,management,BA,40,4689.59
+2026,2,management,BR,3393,14203.66
+2026,2,management,CE,45,8056.68
+2026,2,management,DF,131,12070.74
+2026,2,management,ES,42,8321.75
+2026,2,management,GO,52,7075.71
+2026,2,management,MG,265,12085.02
+2026,2,management,PE,66,7060.88
+2026,2,management,PR,146,12211.51
+2026,2,management,RJ,203,14203.66
+2026,2,management,RS,144,12909.29
+2026,2,management,SC,174,12028.34
+2026,2,management,SP,1957,17247.30
+2026,2,security,BR,1176,8160.71
+2026,2,security,DF,45,7477.51
+2026,2,security,MG,66,8583.12
+2026,2,security,PE,41,5673.52
+2026,2,security,PR,51,7913.47
+2026,2,security,RJ,64,6171.07
+2026,2,security,RS,44,8023.12
+2026,2,security,SC,60,12598.84
+2026,2,security,SP,741,8928.01
+2026,3,data,BR,1373,8511.90
+2026,3,data,CE,40,11042.79
+2026,3,data,DF,97,9684.72
+2026,3,data,MG,96,7939.33
+2026,3,data,PR,53,5007.00
+2026,3,data,RJ,67,8066.19
+2026,3,data,RS,69,7447.22
+2026,3,data,SC,38,9066.03
+2026,3,data,SP,802,9552.57
+2026,3,development,AL,78,3513.62
+2026,3,development,AM,278,5031.90
+2026,3,development,BA,365,4866.80
+2026,3,development,BR,27290,7067.28
+2026,3,development,CE,539,6396.06
+2026,3,development,DF,1407,8278.81
+2026,3,development,ES,388,6505.93
+2026,3,development,GO,318,4015.56
+2026,3,development,MA,63,2221.15
+2026,3,development,MG,2381,5930.96
+2026,3,development,MS,92,3536.04
+2026,3,development,MT,267,5050.48
+2026,3,development,PA,108,3238.82
+2026,3,development,PB,105,3028.83
+2026,3,development,PE,870,4798.39
+2026,3,development,PI,70,2727.97
+2026,3,development,PR,1568,5333.82
+2026,3,development,RJ,1585,6541.47
+2026,3,development,RN,69,2515.95
+2026,3,development,RS,1639,6853.30
+2026,3,development,SC,1344,6008.40
+2026,3,development,SE,88,2858.91
+2026,3,development,SP,13567,8340.33
+2026,3,development,TO,38,3352.64
+2026,3,infrastructure and support,AC,43,3014.77
+2026,3,infrastructure and support,AL,118,2015.99
+2026,3,infrastructure and support,AM,197,2435.74
+2026,3,infrastructure and support,AP,43,2319.71
+2026,3,infrastructure and support,BA,649,1954.87
+2026,3,infrastructure and support,BR,26006,2579.36
+2026,3,infrastructure and support,CE,884,2228.95
+2026,3,infrastructure and support,DF,968,2826.91
+2026,3,infrastructure and support,ES,452,2323.84
+2026,3,infrastructure and support,GO,568,2314.33
+2026,3,infrastructure and support,MA,154,1804.99
+2026,3,infrastructure and support,MG,2163,2351.56
+2026,3,infrastructure and support,MS,245,2214.04
+2026,3,infrastructure and support,MT,406,2530.05
+2026,3,infrastructure and support,PA,317,1840.60
+2026,3,infrastructure and support,PB,168,2019.22
+2026,3,infrastructure and support,PE,618,2400.59
+2026,3,infrastructure and support,PI,148,2160.29
+2026,3,infrastructure and support,PR,1620,2597.05
+2026,3,infrastructure and support,RJ,1527,2524.03
+2026,3,infrastructure and support,RN,181,1809.28
+2026,3,infrastructure and support,RO,109,2012.76
+2026,3,infrastructure and support,RS,1465,2670.93
+2026,3,infrastructure and support,SC,2645,2465.63
+2026,3,infrastructure and support,SE,146,2012.76
+2026,3,infrastructure and support,SP,10057,3004.26
+2026,3,infrastructure and support,TO,94,2274.47
+2026,3,management,BA,47,6541.47
+2026,3,management,BR,3411,14520.30
+2026,3,management,CE,72,10038.90
+2026,3,management,DF,145,11983.42
+2026,3,management,ES,39,10768.27
+2026,3,management,MG,239,12216.30
+2026,3,management,PE,61,9057.43
+2026,3,management,PR,156,10155.20
+2026,3,management,RJ,175,13124.95
+2026,3,management,RS,141,12115.34
+2026,3,management,SC,151,11445.57
+2026,3,management,SP,2036,17023.80
+2026,3,security,BR,1249,8437.50
+2026,3,security,DF,58,7579.25
+2026,3,security,MG,53,7939.81
+2026,3,security,PE,54,7460.95
+2026,3,security,PR,50,9073.78
+2026,3,security,RJ,86,7976.62
+2026,3,security,RS,60,8021.69
+2026,3,security,SC,43,8697.76
+2026,3,security,SP,766,8974.63
+2026,4,data,BR,444,8765.17
+2026,4,data,SP,293,9500.00
+2026,4,development,AM,97,5788.98
+2026,4,development,BA,110,3000.00
+2026,4,development,BR,8113,7075.00
+2026,4,development,CE,121,5600.00
+2026,4,development,DF,351,8000.00
+2026,4,development,ES,99,5500.00
+2026,4,development,GO,99,4000.00
+2026,4,development,MG,648,5800.00
+2026,4,development,MT,51,3500.00
+2026,4,development,PB,40,2687.50
+2026,4,development,PE,252,5056.00
+2026,4,development,PR,455,5200.00
+2026,4,development,RJ,520,7500.00
+2026,4,development,RN,42,2700.00
+2026,4,development,RS,376,6000.00
+2026,4,development,SC,413,5486.40
+2026,4,development,SP,4285,8500.00
+2026,4,infrastructure and support,AM,61,2351.25
+2026,4,infrastructure and support,BA,217,2140.51
+2026,4,infrastructure and support,BR,7435,2541.00
+2026,4,infrastructure and support,CE,231,2094.30
+2026,4,infrastructure and support,DF,276,2322.88
+2026,4,infrastructure and support,ES,110,2297.46
+2026,4,infrastructure and support,GO,169,2100.00
+2026,4,infrastructure and support,MA,43,1783.12
+2026,4,infrastructure and support,MG,707,2415.00
+2026,4,infrastructure and support,MS,57,2300.00
+2026,4,infrastructure and support,MT,103,2570.00
+2026,4,infrastructure and support,PA,76,2158.60
+2026,4,infrastructure and support,PB,51,2060.94
+2026,4,infrastructure and support,PE,175,2200.00
+2026,4,infrastructure and support,PI,40,2100.00
+2026,4,infrastructure and support,PR,455,2470.63
+2026,4,infrastructure and support,RJ,478,2806.07
+2026,4,infrastructure and support,RN,63,2000.00
+2026,4,infrastructure and support,RO,30,1880.83
+2026,4,infrastructure and support,RS,418,2500.00
+2026,4,infrastructure and support,SC,598,2597.56
+2026,4,infrastructure and support,SE,40,2191.31
+2026,4,infrastructure and support,SP,2945,2972.70
+2026,4,management,BR,1044,15000.00
+2026,4,management,MG,75,14000.00
+2026,4,management,PR,51,10440.70
+2026,4,management,RJ,60,12500.00
+2026,4,management,SC,39,10000.00
+2026,4,management,SP,654,17000.00
+2026,4,security,BR,370,8000.00
+2026,4,security,SP,229,8106.00
