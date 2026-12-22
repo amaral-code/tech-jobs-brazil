@@ -1,0 +1,16 @@
+query,item,bigquery
+02_jobs_and_pay,jobs data 2020,8977
+02_jobs_and_pay,jobs development 2020,329537
+02_jobs_and_pay,jobs data 2025,21959
+02_jobs_and_pay,jobs development 2025,438560
+02_jobs_and_pay,median data 2020,9840
+02_jobs_and_pay,median data 2025,10359
+02_jobs_and_pay,median development 2025,9150
+03_flow,net 2021,71332
+03_flow,net 2022,54495
+03_flow,net 2023,12540
+03_flow,net 2024,21648
+03_flow,net 2025,16580
+03_flow,net 2026,3788
+04_same_profile,percent PE,-21.6
+04_same_profile,percent BA,-22.4

@@ -33,3 +33,5 @@
 ## Cost in BigQuery
 
 Billing is by bytes of the columns read, before compression: 8 bytes for each number, 2 plus the length for each text. Partition by year. US$ 6.25 per TiB, with the first TiB of the month free. `select *` assumes the 60 and 28 original columns with 8 bytes each. A real table may have other types, so take it as an order of magnitude.
+
+The free sandbox keeps 10 GB, so only the 29 technology occupations were loaded: 1,515,871 rows of RAIS and 2,793,743 of CAGED. The rule above gives 44.7 MB for the query of CAGED (two columns of 8 bytes), and BigQuery reported 44.7 MB. The measured use of each query is in `results/bigquery.csv`. Medians come from `approx_quantiles` and differ from the exact ones by less than 0.1%. Tables of the sandbox expire after 60 days; `bigquery/` has what is needed to create them again.

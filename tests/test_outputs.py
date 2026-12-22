@@ -62,3 +62,23 @@ def test_states_add_up_to_the_country():
 )
 def test_readme_numbers_come_from_the_results(text):
     assert text in README
+
+
+def test_bigquery_gives_the_same_answers():
+    """bigquery_answers.csv was copied from the BigQuery console; the other side is DuckDB."""
+    a = pd.read_csv(ROOT / "results/bigquery_answers.csv").set_index("item").bigquery
+    for item, value in a.items():
+        kind, *name, last = item.split()
+        if kind == "jobs":
+            assert value == JOBS[name[0]][last]
+        elif kind == "median":
+            assert value == pytest.approx(PAY[name[0]]["BR"][last], rel=0.001)
+        elif kind == "net":
+            assert value == NET[last]["technology"]
+        else:
+            assert value == pytest.approx(SAME[last]["percent"], abs=0.06)
+
+
+def test_readme_has_the_real_bigquery_bill():
+    b = pd.read_csv(ROOT / "results/bigquery.csv")
+    assert f"{b.bytes_processed.sum() / 1e6:.0f} MB" in README

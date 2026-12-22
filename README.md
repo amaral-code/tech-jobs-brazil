@@ -31,7 +31,9 @@ Nine commented files in [`sql/`](sql), one question each.
 | [`08_check`](sql/08_check.sql) | Do the two sources agree? |
 | [`09_same_profile_by_state`](sql/09_same_profile_by_state.sql) | What does the same profile cost in another state? |
 
-**Cost.** The queries run on DuckDB, on this computer, in about 10 seconds. I also estimated what they would cost in BigQuery, which charges for the columns and partitions read: 79 GB and US$ 0.45 for the nine, against 715 GB and US$ 4.07 with `select *`. This is a calculation from column types and row counts ([`query_cost.csv`](results/query_cost.csv)); nothing was run in BigQuery.
+**Cost.** The queries run on DuckDB, on this computer, in about 10 seconds. I also estimated what they would cost in BigQuery, which charges for the columns and partitions read: 79 GB and US$ 0.45 for the nine, against 715 GB and US$ 4.07 with `select *`. This is a calculation from column types and row counts ([`query_cost.csv`](results/query_cost.csv)); that part was not run in BigQuery.
+
+**In BigQuery.** The technology part (4.3 million rows) does run there, in the free sandbox: [`bigquery/`](bigquery). Three queries gave the same answers as DuckDB and read 212 MB. One lesson: the sandbox deletes date partitions older than 60 days, with no error. My first table lost 83% of its rows, and only a row count showed it. The table is now clustered by month, without partitions.
 
 ## How it works
 
@@ -46,6 +48,7 @@ Python 3.13 and `bsdtar` (already in Windows; `libarchive-tools` on Ubuntu), no 
 ```
 pip install -r requirements.txt
 python run.py
+python -m bigquery.export      # optional: the two files to load in BigQuery
 pytest          # the same SQL on a small lake with known answers, no download
 ```
 
@@ -71,4 +74,4 @@ pytest          # the same SQL on a small lake with known answers, no download
 
 **Recomendação:** abrir as próximas vagas de desenvolvimento em Pernambuco, onde o mesmo perfil ganha 22% menos que em São Paulo. Para um time de 50 pessoas, são cerca de R$ 1,5 milhão por ano em salários, sem contar encargos.
 
-São 434 milhões de registros oficiais, consultados em SQL com DuckDB. O custo no BigQuery é uma estimativa; nada foi rodado lá.
+São 434 milhões de registros oficiais, consultados em SQL com DuckDB. A parte de tecnologia (4,3 milhões de linhas) também rodou no BigQuery, com as mesmas respostas; o custo da base inteira é uma estimativa.
