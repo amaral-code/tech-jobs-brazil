@@ -6,3 +6,4 @@ data/raw/
 data/lake/
 data/tmp/
 *.duckdb
+data/bigquery/
